@@ -1,0 +1,3160 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ngoại Cơ Sở 1 • Bài 9: Hội Chứng Viêm Phúc Mạc — ĐHYD Cần Thơ</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+    button, [role="button"] {
+      touch-action: manipulation;
+    }
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col selection:bg-sky-100 selection:text-sky-900">
+
+  <!-- 2-TIER STICKY HEADER -->
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-xs">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-2.5 sm:py-3">
+      <!-- Row 1: Brand & Mobile Drawer Trigger -->
+      <div class="flex items-start sm:items-center justify-between gap-3">
+        <div class="flex items-start sm:items-center gap-3 min-w-0">
+          <!-- 40x40 Medical Cross Rounded Icon -->
+          <div class="w-10 h-10 rounded-xl bg-sky-600 text-white flex items-center justify-center shrink-0 shadow-xs mt-0.5 sm:mt-0">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 5v14M5 12h14" />
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-x-2 gap-y-1">
+              <h1 class="text-base sm:text-lg font-bold text-slate-900 leading-snug">
+                Ngoại Cơ Sở 1 • Bài 9: Hội Chứng Viêm Phúc Mạc
+              </h1>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-sky-50 text-sky-700 border border-sky-200 whitespace-nowrap">
+                • 66 Câu Chuẩn Giáo Trình
+              </span>
+            </div>
+            <p class="hidden sm:block text-xs text-slate-500 mt-0.5">
+              Giáo trình Ngoại cơ sở Tập 1 — ĐHYD Cần Thơ (2023)
+            </p>
+          </div>
+        </div>
+
+        <!-- Mobile Drawer Button -->
+        <button
+          id="mobileDrawerBtn"
+          type="button"
+          class="lg:hidden inline-flex items-center justify-center gap-1.5 min-h-[44px] px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 active:bg-slate-300 text-slate-800 text-xs sm:text-sm font-semibold border border-slate-200 shrink-0 transition"
+          aria-label="Mở bảng điều hướng câu hỏi"
+        >
+          <span>≡ Bảng câu</span>
+          <span id="mobileAnsweredBadge" class="px-1.5 py-0.5 rounded-md bg-sky-600 text-white text-xs font-bold">0/66</span>
+        </button>
+      </div>
+
+      <!-- Row 2: Segmented Controls (Main Tabs + Mode Toggle) -->
+      <div class="mt-2.5 pt-2.5 border-t border-slate-100 flex flex-col md:flex-row md:items-center justify-between gap-2">
+        <!-- Main Tabs -->
+        <div class="inline-flex p-1 rounded-xl bg-slate-100 border border-slate-200/80 w-full md:w-auto" role="tablist">
+          <button
+            id="tabPracticeBtn"
+            type="button"
+            role="tab"
+            aria-selected="true"
+            class="flex-1 md:flex-initial min-h-[40px] px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-1.5 bg-white text-slate-900 shadow-xs"
+          >
+            <svg class="w-4 h-4 text-sky-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 11l3 3L22 4" />
+              <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+            </svg>
+            <span>Luyện tập &amp; Thi thử</span>
+          </button>
+          <button
+            id="tabErrataBtn"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            class="flex-1 md:flex-initial min-h-[40px] px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900"
+          >
+            <svg class="w-4 h-4 text-rose-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+              <line x1="12" y1="9" x2="12" y2="13" />
+              <line x1="12" y1="17" x2="12.01" y2="17" />
+            </svg>
+            <span>Tổng hợp Bẫy &amp; Lỗi đề cũ (Errata)</span>
+          </button>
+        </div>
+
+        <!-- Mode Toggle (Visible only in Practice Tab) -->
+        <div id="modeToggleContainer" class="inline-flex p-1 rounded-xl bg-slate-100 border border-slate-200/80 w-full md:w-auto">
+          <button
+            id="modeInstantBtn"
+            type="button"
+            class="flex-1 md:flex-initial min-h-[40px] px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-1.5 bg-sky-600 text-white shadow-xs"
+          >
+            <span>⚡ Làm từng câu (Tức thì)</span>
+          </button>
+          <button
+            id="modeExamBtn"
+            type="button"
+            class="flex-1 md:flex-initial min-h-[40px] px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900"
+          >
+            <span>📋 Thi thử (Nộp 1 lượt)</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN WORKSPACE -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 py-4 sm:py-6">
+
+    <!-- TAB 1: PRACTICE & EXAM VIEW -->
+    <div id="practiceTabView" class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+
+      <!-- LEFT COLUMN: EXAM BANNER, FILTERS, QUESTION CARD, BOTTOM NAV -->
+      <section class="lg:col-span-8 space-y-4">
+
+        <!-- Exam Mode Banner (Shown only in Exam mode) -->
+        <div id="examBanner" class="hidden bg-white rounded-2xl border border-teal-200 p-4 sm:p-5 shadow-xs">
+          <!-- Pre-submit state -->
+          <div id="examPreSubmit" class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-teal-50 text-teal-700 border border-teal-200 mb-1">
+                <span>📋 Chế độ Thi thử toàn bài (66 câu)</span>
+              </div>
+              <p class="text-sm text-slate-700">
+                Đã chọn <strong id="examSelectedCount" class="text-teal-700">0</strong> / 66 câu. Đáp án và giải thích chi tiết sẽ hiển thị đồng loạt sau khi nộp bài.
+              </p>
+            </div>
+            <button
+              id="bannerSubmitExamBtn"
+              type="button"
+              class="min-h-[44px] px-5 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 active:bg-teal-800 text-white text-sm font-semibold shadow-xs transition shrink-0"
+            >
+              Nộp bài &amp; Chấm điểm
+            </button>
+          </div>
+
+          <!-- Post-submit scoreboard state -->
+          <div id="examPostSubmit" class="hidden space-y-3">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-slate-100">
+              <div>
+                <span class="text-xs font-semibold uppercase tracking-wider text-teal-700">Kết quả chấm điểm Thi thử</span>
+                <div class="flex items-baseline gap-3 mt-0.5">
+                  <span id="examScore10" class="text-2xl sm:text-3xl font-extrabold text-slate-900">0.00 / 10</span>
+                  <span id="examPercent" class="text-sm font-semibold px-2.5 py-0.5 rounded-full bg-teal-50 text-teal-700 border border-teal-200">0%</span>
+                </div>
+              </div>
+              <div class="flex flex-wrap items-center gap-2">
+                <button
+                  id="bannerRetryWrongBtn"
+                  type="button"
+                  class="min-h-[44px] px-3.5 py-2 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-300 text-xs sm:text-sm font-semibold transition"
+                >
+                  ↻ Làm lại câu sai
+                </button>
+                <button
+                  id="bannerRestartExamBtn"
+                  type="button"
+                  class="min-h-[44px] px-3.5 py-2 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs sm:text-sm font-semibold transition"
+                >
+                  Thi lại từ đầu
+                </button>
+              </div>
+            </div>
+            <div class="grid grid-cols-3 gap-2 sm:gap-3 text-center">
+              <div class="p-2.5 rounded-xl bg-emerald-50 border border-emerald-200">
+                <div class="text-xs text-emerald-700 font-medium">Câu đúng</div>
+                <div id="examCorrectCount" class="text-lg font-bold text-emerald-700">0</div>
+              </div>
+              <div class="p-2.5 rounded-xl bg-rose-50 border border-rose-200">
+                <div class="text-xs text-rose-700 font-medium">Câu sai</div>
+                <div id="examWrongCount" class="text-lg font-bold text-rose-700">0</div>
+              </div>
+              <div class="p-2.5 rounded-xl bg-slate-100 border border-slate-200">
+                <div class="text-xs text-slate-600 font-medium">Bỏ trống</div>
+                <div id="examBlankCount" class="text-lg font-bold text-slate-700">66</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wrapping Category Filter Pills -->
+        <div id="filterBar" class="flex flex-wrap gap-2" role="group" aria-label="Bộ lọc phân loại câu hỏi">
+          <!-- Rendered dynamically by JS -->
+        </div>
+
+        <!-- Empty Filter Fallback -->
+        <div id="emptyFilterCard" class="hidden bg-white rounded-2xl border border-slate-200 p-8 text-center space-y-3">
+          <div class="w-12 h-12 rounded-2xl bg-slate-100 text-slate-500 flex items-center justify-center mx-auto text-xl">
+            ✓
+          </div>
+          <h2 class="text-base font-bold text-slate-900">Không có câu hỏi nào trong bộ lọc này</h2>
+          <p class="text-sm text-slate-600 max-w-md mx-auto">
+            Hiện tại bạn chưa có câu làm sai nào (hoặc bài thi thử chưa được nộp để chấm điểm). Hãy chuyển về danh sách đầy đủ để tiếp tục luyện tập.
+          </p>
+          <button
+            id="resetFilterBtn"
+            type="button"
+            class="min-h-[44px] px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-sm font-semibold transition"
+          >
+            Xem tất cả 66 câu hỏi
+          </button>
+        </div>
+
+        <!-- Question Card -->
+        <article id="questionCard" class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-6 shadow-xs space-y-4">
+          <!-- Top Meta Row -->
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-100">
+            <div class="flex flex-wrap items-center gap-2">
+              <span id="qCounterPill" class="px-3 py-1 rounded-full text-xs font-bold bg-sky-600 text-white">
+                Câu 1 / 66
+              </span>
+              <span id="qSourceBadge" class="px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 border border-slate-200">
+                MinMin gốc • Câu 1
+              </span>
+              <span id="qTrapBadge" class="hidden px-2.5 py-1 rounded-full text-xs font-semibold bg-rose-50 text-rose-700 border border-rose-200">
+                ⚠️ Bẫy đề cũ
+              </span>
+            </div>
+
+            <button
+              id="flagToggleBtn"
+              type="button"
+              class="min-h-[44px] px-3 py-1.5 rounded-xl border text-xs font-semibold transition inline-flex items-center gap-1.5 bg-white border-slate-200 text-slate-600 hover:bg-slate-50"
+            >
+              <span id="flagIcon">⚑</span>
+              <span id="flagLabel">Gắn cờ xem lại</span>
+            </button>
+          </div>
+
+          <!-- Question Stem -->
+          <div>
+            <h2 id="questionText" class="text-base sm:text-lg font-bold text-slate-900 leading-relaxed">
+              <!-- Question stem injected here -->
+            </h2>
+            <p class="text-xs text-slate-400 mt-1 hidden sm:block">
+              Mẹo phím tắt: Nhấn <kbd class="px-1.5 py-0.5 bg-slate-100 border border-slate-200 rounded text-slate-600">A</kbd> <kbd class="px-1.5 py-0.5 bg-slate-100 border border-slate-200 rounded text-slate-600">B</kbd> <kbd class="px-1.5 py-0.5 bg-slate-100 border border-slate-200 rounded text-slate-600">C</kbd> <kbd class="px-1.5 py-0.5 bg-slate-100 border border-slate-200 rounded text-slate-600">D</kbd> (hoặc 1–4) để chọn, <kbd class="px-1.5 py-0.5 bg-slate-100 border border-slate-200 rounded text-slate-600">←</kbd> <kbd class="px-1.5 py-0.5 bg-slate-100 border border-slate-200 rounded text-slate-600">→</kbd> để chuyển câu.
+            </p>
+          </div>
+
+          <!-- 4 Independent Option Cards -->
+          <div id="optionsContainer" class="space-y-3" role="radiogroup" aria-label="Các phương án trả lời">
+            <!-- Option cards A, B, C, D injected here -->
+          </div>
+
+          <!-- TIER 2 ALWAYS-VISIBLE EXPLANATION PANEL (Shown once graded) -->
+          <div id="tier2ExplanationWrapper" class="hidden pt-2 space-y-3">
+            <!-- Status Banner -->
+            <div id="statusBanner" class="p-3.5 rounded-xl border flex items-center gap-2.5 text-sm font-semibold">
+              <!-- Status injected here -->
+            </div>
+
+            <!-- Errata / Trap Alert Box (Shown if isTrap or errataNote exists) -->
+            <div id="errataAlertBox" class="hidden p-4 rounded-xl bg-rose-50 border border-rose-200 text-rose-900 space-y-1">
+              <div class="text-xs font-bold uppercase tracking-wider text-rose-700 flex items-center gap-1.5">
+                <span>⚠️ Cảnh báo Bẫy &amp; Đính chính Đề cũ (Errata)</span>
+              </div>
+              <p id="errataAlertText" class="text-sm leading-relaxed text-rose-900"></p>
+            </div>
+
+            <!-- Textbook Reference Box -->
+            <div class="p-4 rounded-xl bg-sky-50/90 border border-sky-200 space-y-1.5">
+              <div class="text-xs font-bold uppercase tracking-wider text-sky-800 flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-sky-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                </svg>
+                <span>Giải thích &amp; Đối chiếu Giáo trình</span>
+              </div>
+              <p id="mainExplanationText" class="text-sm text-slate-800 leading-relaxed"></p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Bottom Navigation Bar -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-3 sm:p-4 flex items-center justify-between gap-2 shadow-xs">
+          <button
+            id="prevQuestionBtn"
+            type="button"
+            class="min-h-[44px] px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 active:bg-slate-300 disabled:opacity-40 disabled:pointer-events-none text-slate-800 text-xs sm:text-sm font-semibold transition inline-flex items-center gap-1.5"
+          >
+            <span>← Câu trước</span>
+          </button>
+
+          <!-- Center Action Button (Only visible in Exam Mode) -->
+          <div id="bottomCenterActionWrap" class="hidden">
+            <button
+              id="bottomCenterActionBtn"
+              type="button"
+              class="min-h-[44px] px-4 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs sm:text-sm font-semibold shadow-xs transition"
+            >
+              Nộp bài &amp; Chấm điểm
+            </button>
+          </div>
+
+          <button
+            id="nextQuestionBtn"
+            type="button"
+            class="min-h-[44px] px-4 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-700 active:bg-sky-800 disabled:opacity-40 disabled:pointer-events-none text-white text-xs sm:text-sm font-semibold shadow-xs transition inline-flex items-center gap-1.5"
+          >
+            <span>Câu tiếp theo →</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- MOBILE DRAWER BACKDROP -->
+      <div id="drawerBackdrop" class="fixed inset-0 bg-slate-900/40 backdrop-blur-xs z-40 hidden lg:hidden transition-opacity"></div>
+
+      <!-- RIGHT COLUMN: DESKTOP STICKY SIDEBAR / MOBILE SLIDE-OVER DRAWER -->
+      <aside
+        id="navigationDrawer"
+        class="fixed inset-y-0 right-0 z-50 w-[88vw] max-w-sm bg-white border-l border-slate-200 shadow-2xl transform translate-x-full transition-transform duration-200 ease-out flex flex-col lg:static lg:translate-x-0 lg:w-auto lg:max-w-none lg:col-span-4 lg:rounded-2xl lg:border lg:shadow-xs lg:sticky lg:top-28 lg:max-h-[calc(100vh-8rem)]"
+        aria-label="Bảng điều hướng câu hỏi"
+      >
+        <!-- Drawer Header -->
+        <div class="p-4 border-b border-slate-100 flex items-center justify-between gap-2 shrink-0">
+          <div>
+            <h2 class="text-sm sm:text-base font-bold text-slate-900">Bảng Điều Hướng Câu Hỏi</h2>
+            <p class="text-xs text-slate-500">Chạm vào số câu để chuyển nhanh</p>
+          </div>
+          <button
+            id="closeDrawerBtn"
+            type="button"
+            class="lg:hidden min-w-[44px] min-h-[44px] rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center font-bold text-base"
+            aria-label="Đóng bảng điều hướng"
+          >
+            ✕
+          </button>
+        </div>
+
+        <!-- Scrollable Drawer Body -->
+        <div class="p-4 overflow-y-auto flex-1 space-y-4">
+          <!-- 4 KPI Cards -->
+          <div class="grid grid-cols-4 gap-2 text-center">
+            <div class="p-2 rounded-xl bg-sky-50 border border-sky-200">
+              <div class="text-[11px] font-medium text-sky-700">Đã chọn</div>
+              <div id="kpiAnswered" class="text-sm font-extrabold text-sky-800 mt-0.5">0/66</div>
+            </div>
+            <div class="p-2 rounded-xl bg-emerald-50 border border-emerald-200">
+              <div class="text-[11px] font-medium text-emerald-700">Đúng</div>
+              <div id="kpiCorrect" class="text-sm font-extrabold text-emerald-700 mt-0.5">0</div>
+            </div>
+            <div class="p-2 rounded-xl bg-rose-50 border border-rose-200">
+              <div class="text-[11px] font-medium text-rose-700">Sai</div>
+              <div id="kpiWrong" class="text-sm font-extrabold text-rose-700 mt-0.5">0</div>
+            </div>
+            <div class="p-2 rounded-xl bg-amber-50 border border-amber-200">
+              <div class="text-[11px] font-medium text-amber-700">Gắn cờ</div>
+              <div id="kpiFlagged" class="text-sm font-extrabold text-amber-700 mt-0.5">0</div>
+            </div>
+          </div>
+
+          <!-- 5-Color Legend -->
+          <div class="flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[11px] text-slate-600 bg-slate-50 p-2.5 rounded-xl border border-slate-200/70">
+            <span class="inline-flex items-center gap-1"><span class="w-3 h-3 rounded bg-white border border-slate-300 inline-block"></span>Chưa làm</span>
+            <span class="inline-flex items-center gap-1"><span class="w-3 h-3 rounded bg-sky-100 border border-sky-400 inline-block"></span>Đã chọn</span>
+            <span class="inline-flex items-center gap-1"><span class="w-3 h-3 rounded bg-emerald-500 inline-block"></span>Đúng</span>
+            <span class="inline-flex items-center gap-1"><span class="w-3 h-3 rounded bg-rose-500 inline-block"></span>Sai</span>
+            <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-amber-500 inline-block"></span>Gắn cờ</span>
+          </div>
+
+          <!-- 6-Column Question Grid -->
+          <div id="questionGrid" class="grid grid-cols-6 gap-2">
+            <!-- 66 cells rendered by JS -->
+          </div>
+        </div>
+
+        <!-- Bottom Drawer Action Stack (Strict Order) -->
+        <div class="p-3.5 border-t border-slate-200 bg-slate-50/80 space-y-2 shrink-0">
+          <!-- 1. 1-Tap Backup / Restore Row -->
+          <div class="grid grid-cols-2 gap-2">
+            <button
+              id="copyBackupBtn"
+              type="button"
+              class="min-h-[44px] px-2.5 py-2 rounded-xl bg-white hover:bg-slate-100 active:bg-slate-200 text-slate-700 border border-slate-300 text-xs font-semibold transition flex items-center justify-center gap-1"
+            >
+              <span>📋 Sao chép mã</span>
+            </button>
+            <button
+              id="openRestoreModalBtn"
+              type="button"
+              class="min-h-[44px] px-2.5 py-2 rounded-xl bg-white hover:bg-slate-100 active:bg-slate-200 text-slate-700 border border-slate-300 text-xs font-semibold transition flex items-center justify-center gap-1"
+            >
+              <span>📥 Nhập mã tiến độ</span>
+            </button>
+          </div>
+
+          <!-- 2. Retry Wrong Questions -->
+          <button
+            id="retryWrongBtn"
+            type="button"
+            class="w-full min-h-[44px] px-3 py-2 rounded-xl bg-amber-50 hover:bg-amber-100 active:bg-amber-200 border border-amber-300 text-amber-800 text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-1.5"
+          >
+            <span>↻ Làm lại câu sai</span>
+          </button>
+
+          <!-- 3. Clear Progress -->
+          <button
+            id="clearProgressBtn"
+            type="button"
+            class="w-full min-h-[44px] px-3 py-2 rounded-xl bg-white hover:bg-rose-50 active:bg-rose-100 border border-rose-200 text-rose-600 text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-1.5"
+          >
+            <span>🗑 Xóa tiến độ</span>
+          </button>
+        </div>
+      </aside>
+    </div>
+
+    <!-- TAB 2: ERRATA & GOLDEN RULES SUMMARY VIEW -->
+    <div id="errataTabView" class="hidden space-y-6">
+      <!-- Clean White Header Card with Thin Rose Border -->
+      <div class="bg-white rounded-2xl border border-rose-200 p-5 sm:p-6 shadow-xs">
+        <div class="flex flex-wrap items-center gap-2 mb-2">
+          <span class="px-3 py-1 rounded-full text-xs font-bold bg-rose-50 text-rose-700 border border-rose-200">
+            Đối chiếu Học thuật • Ngoại Cơ Sở Tập 1 (2023)
+          </span>
+          <span class="px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-700">
+            Bài 9: Hội Chứng Viêm Phúc Mạc (Tr. 74–83)
+          </span>
+        </div>
+        <h2 class="text-lg sm:text-xl font-extrabold text-slate-900">
+          Tổng hợp Bẫy Đề Cũ (Errata), Câu Trùng Đã Gộp &amp; Quy Tắc Vàng Lâm Sàng
+        </h2>
+        <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+          Tài liệu rà soát toàn bộ 68 câu trắc nghiệm MinMin gốc so với giáo trình chính thức của Bộ môn Ngoại — Trường Đại học Y Dược Cần Thơ. Các câu sai đáp án gốc, câu gài bẫy từ ngữ và 12 nhóm câu trùng lặp đã được chuẩn hóa.
+        </p>
+      </div>
+
+      <!-- Section 1: Detailed Errata & Trap Cards -->
+      <section class="space-y-3">
+        <div class="flex items-center justify-between">
+          <h3 class="text-base sm:text-lg font-bold text-slate-900 flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-rose-600"></span>
+            <span>1. Các câu bẫy &amp; đính chính lỗi sai từ đề cũ (4 câu trọng điểm)</span>
+          </h3>
+        </div>
+        <div id="errataCardsContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Injected by JS -->
+        </div>
+      </section>
+
+      <!-- Section 2: 12 Deduplicated / Merged MinMin Question Pairs -->
+      <section class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-xs space-y-4">
+        <div>
+          <h3 class="text-base sm:text-lg font-bold text-slate-900 flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-sky-600"></span>
+            <span>2. Danh mục 12 nhóm câu trùng lặp trong đề MinMin gốc (68 → 56 câu)</span>
+          </h3>
+          <p class="text-xs sm:text-sm text-slate-500 mt-1">
+            Các câu lặp y nguyên nội dung hoặc chỉ đổi thứ tự đáp án đã được gộp thành 1 câu chuẩn duy nhất để tối ưu thời gian ôn tập.
+          </p>
+        </div>
+
+        <div class="overflow-x-auto rounded-xl border border-slate-200">
+          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead>
+              <tr class="bg-slate-50 border-b border-slate-200 text-slate-700">
+                <th class="py-3 px-3.5 font-bold whitespace-nowrap">Câu chuẩn</th>
+                <th class="py-3 px-3.5 font-bold whitespace-nowrap">Gộp từ đề MinMin</th>
+                <th class="py-3 px-3.5 font-bold">Nội dung cốt lõi &amp; Đáp án chuẩn</th>
+                <th class="py-3 px-3.5 font-bold text-right whitespace-nowrap">Thao tác</th>
+              </tr>
+            </thead>
+            <tbody id="mergedTableBody" class="divide-y divide-slate-100">
+              <!-- Injected by JS -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Section 3: High-Yield Clinical Golden Rules & Numbers -->
+      <section class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-xs space-y-4">
+        <div>
+          <h3 class="text-base sm:text-lg font-bold text-slate-900 flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-teal-600"></span>
+            <span>3. Bảng Quy Tắc Vàng Lâm Sàng &amp; Con Số Cần Nhớ (Tr. 74–82)</span>
+          </h3>
+          <p class="text-xs sm:text-sm text-slate-500 mt-1">
+            Tổng hợp toàn bộ mốc giải phẫu, sinh lý bệnh, xét nghiệm và nguyên tắc điều trị thường xuất hiện trong đề thi kết thúc học phần.
+          </p>
+        </div>
+
+        <div class="overflow-x-auto rounded-xl border border-slate-200">
+          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead>
+              <tr class="bg-teal-50/70 border-b border-teal-200 text-teal-900">
+                <th class="py-3 px-3.5 font-bold w-1/4">Chủ đề / Thông số</th>
+                <th class="py-3 px-3.5 font-bold w-1/4">Giá trị / Quy tắc chuẩn</th>
+                <th class="py-3 px-3.5 font-bold">Ý nghĩa lâm sàng &amp; Bẫy cần tránh (Nguồn Giáo trình)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100 text-slate-700">
+              <tr>
+                <td class="py-3 px-3.5 font-semibold text-slate-900">Tái tạo tế bào trung mô phúc mạc</td>
+                <td class="py-3 px-3.5 font-bold text-sky-700">3 – 5 ngày</td>
+                <td class="py-3 px-3.5">Tế bào trung mô kề cận di chuyển đến bổ sung lành sẹo mà không gây dính ổ bụng (Mục 9.2.1, tr. 75).</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-3.5 font-semibold text-slate-900">Lỗ mở trung mô dưới hoành</td>
+                <td class="py-3 px-3.5 font-bold text-sky-700">Giãn rộng 8 – 12 µm</td>
+                <td class="py-3 px-3.5">Cho phép vi khuẩn (1 – 3 µm) đi vào hệ bạch huyết → ống ngực → tĩnh mạch dưới đòn gây nhiễm trùng huyết rất nhanh (Mục 9.2.2, tr. 75).</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-3.5 font-semibold text-slate-900">Vi khuẩn đặc trưng VPM tiêu hóa</td>
+                <td class="py-3 px-3.5 font-bold text-sky-700">E. coli &amp; B. fragilis</td>
+                <td class="py-3 px-3.5"><em>E. coli</em> (Gram âm hiếu khí) gây VPM toàn thể nặng; <em>Bacteroides fragilis</em> (kỵ khí) gây áp-xe tồn lưu trong xoang bụng (Mục 9.2.3, tr. 76).</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-3.5 font-semibold text-slate-900">Mốc thời gian biến chứng VPM</td>
+                <td class="py-3 px-3.5 font-bold text-sky-700">24–48 giờ / Ngày 7–10</td>
+                <td class="py-3 px-3.5">Viêm ruột thừa vỡ &amp; thủng tử cung nạo phá thai gây VPM sau <strong>24–48 giờ</strong>; thủng hồi tràng thương hàn tại mảng Peyer xảy ra ngày <strong>7–10</strong> (Tr. 76–77).</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-3.5 font-semibold text-slate-900">Co cứng thành bụng vs Cảm ứng PM</td>
+                <td class="py-3 px-3.5 font-bold text-rose-700">Không đồng nghĩa 100%</td>
+                <td class="py-3 px-3.5">Co cứng đặc hiệu nhất nhưng vắng mặt ở người già, trẻ em, phụ nữ mới sanh, đến trễ (thay bằng cảm ứng PM). Gãy xương sườn/chậu cũng có thể gây co cứng giả (Tr. 78, 81).</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-3.5 font-semibold text-slate-900">Ngưỡng Bạch cầu tiên lượng xấu</td>
+                <td class="py-3 px-3.5 font-bold text-rose-700">&gt; 25.000 hoặc &lt; 4.000/mm³</td>
+                <td class="py-3 px-3.5">VPM thường tăng BC 15.000–20.000/mm³ (đa nhân trung tính ưu thế). Khi &gt; 25.000 hoặc tụt &lt; 4.000/mm³ là dấu hiệu suy kiệt miễn dịch, nguy cơ tử vong cao (Mục 9.5.2.1, tr. 80).</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-3.5 font-semibold text-slate-900">Nguyên tắc cấp cứu &amp; Phẫu thuật</td>
+                <td class="py-3 px-3.5 font-bold text-teal-700">Cấm giảm đau sớm &amp; cấm đổ KS vào bụng</td>
+                <td class="py-3 px-3.5">Chưa có chẩn đoán xác định tuyệt đối không tiêm giảm đau làm lu mờ triệu chứng. Mổ gồm 3 bước: Giải quyết nguyên nhân, rửa sạch xoang bụng (NaCl 0,9% ấm), dẫn lưu ổ bụng (Mục 9.7, tr. 82).</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- CUSTOM MODAL: BACKUP / RESTORE CODE -->
+  <div id="backupModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/50 backdrop-blur-xs" role="dialog" aria-modal="true" aria-labelledby="backupModalTitle">
+    <div class="bg-white rounded-2xl border border-slate-200 max-w-lg w-full p-5 sm:p-6 shadow-xl space-y-4">
+      <div class="flex items-start justify-between gap-3">
+        <div>
+          <h3 id="backupModalTitle" class="text-base sm:text-lg font-bold text-slate-900">Sao lưu &amp; Khôi phục Tiến độ Học tập</h3>
+          <p id="backupModalDesc" class="text-xs sm:text-sm text-slate-500 mt-0.5">
+            Dùng mã này để chuyển tiến độ giữa các thiết bị hoặc khôi phục lại bài làm.
+          </p>
+        </div>
+        <button id="closeBackupModalBtn" type="button" class="min-w-[40px] min-h-[40px] rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold">✕</button>
+      </div>
+
+      <div>
+        <label for="backupCodeTextarea" class="block text-xs font-semibold text-slate-700 mb-1.5">Mã tiến độ (JSON / Base64):</label>
+        <textarea
+          id="backupCodeTextarea"
+          rows="4"
+          class="w-full rounded-xl border border-slate-300 p-3 text-xs font-mono text-slate-800 bg-slate-50 focus:outline-none focus:ring-2 focus:ring-sky-600 focus:bg-white"
+          placeholder="Dán mã tiến độ của bạn vào đây..."
+        ></textarea>
+        <p id="backupModalFeedback" class="text-xs mt-1.5 font-medium hidden"></p>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-end gap-2 pt-2">
+        <button
+          id="modalCancelBackupBtn"
+          type="button"
+          class="min-h-[44px] px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs sm:text-sm font-semibold transition"
+        >
+          Đóng
+        </button>
+        <button
+          id="modalCopyCodeBtn"
+          type="button"
+          class="min-h-[44px] px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs sm:text-sm font-semibold transition"
+        >
+          📋 Sao chép mã
+        </button>
+        <button
+          id="modalApplyRestoreBtn"
+          type="button"
+          class="min-h-[44px] px-4 py-2 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs sm:text-sm font-semibold transition"
+        >
+          ✓ Khôi phục tiến độ
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- CUSTOM MODAL: CONFIRMATION DIALOG (REPLACES window.confirm) -->
+  <div id="confirmModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/50 backdrop-blur-xs" role="dialog" aria-modal="true" aria-labelledby="confirmModalTitle">
+    <div class="bg-white rounded-2xl border border-slate-200 max-w-md w-full p-5 sm:p-6 shadow-xl space-y-4">
+      <div class="flex items-start gap-3">
+        <div class="w-10 h-10 rounded-xl bg-rose-50 text-rose-600 border border-rose-200 flex items-center justify-center shrink-0 font-bold text-lg">
+          !
+        </div>
+        <div>
+          <h3 id="confirmModalTitle" class="text-base sm:text-lg font-bold text-slate-900">Xác nhận thao tác</h3>
+          <p id="confirmModalMessage" class="text-sm text-slate-600 mt-1 leading-relaxed">
+            Bạn có chắc chắn muốn thực hiện thao tác này?
+          </p>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-end gap-2 pt-2">
+        <button
+          id="confirmCancelBtn"
+          type="button"
+          class="min-h-[44px] px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs sm:text-sm font-semibold transition"
+        >
+          Hủy bỏ
+        </button>
+        <button
+          id="confirmProceedBtn"
+          type="button"
+          class="min-h-[44px] px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs sm:text-sm font-semibold transition"
+        >
+          Xác nhận
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION (REPLACES window.alert) -->
+  <div id="toastBanner" class="fixed bottom-4 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-2 px-4 py-3 rounded-xl bg-slate-900 text-white text-xs sm:text-sm font-medium shadow-lg max-w-[92vw]">
+    <span id="toastIcon">✓</span>
+    <span id="toastText">Đã lưu tiến độ</span>
+  </div>
+
+  <script>
+    /**
+     * COMPLETE 66-QUESTION DATASET FOR BÀI 9: HỘI CHỨNG VIÊM PHÚC MẠC
+     * Giáo trình Ngoại cơ sở Tập 1 — Bộ môn Ngoại, Trường Đại học Y Dược Cần Thơ (2023)
+     */
+    const QUESTIONS_DATA = [
+      {
+        id: 1,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 1",
+        isTrap: false,
+        errataNote: null,
+        question: "Viêm phúc mạc là tình trạng viêm của:",
+        options: [
+          "Lá thành và lá tạng",
+          "Dạ dày",
+          "Túi mật",
+          "Ruột thừa"
+        ],
+        correctIndex: 0,
+        optionExplanations: [
+          "Đúng: Viêm phúc mạc là tiến trình viêm nhiễm ảnh hưởng đến các lá phúc mạc (lá thành và lá tạng).",
+          "Sai: Viêm dạ dày chỉ khu trú ở niêm mạc hoặc thành dạ dày, chưa lan ra thanh mạc và ổ bụng.",
+          "Sai: Viêm túi mật là tổn thương tại cơ quan đường mật, chỉ gây viêm phúc mạc khi thấm mật hoặc hoại tử thủng.",
+          "Sai: Viêm ruột thừa là nguyên nhân hay gặp nhất dẫn đến viêm phúc mạc thứ phát chứ không phải định nghĩa bệnh."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Đại cương, tr. 74): Viêm phúc mạc là một tiến trình viêm nhiễm ảnh hưởng đến các lá phúc mạc (gồm lá thành lót mặt trong thành bụng và lá tạng bao phủ các nội tạng) do nhiều tác nhân gây bệnh khác nhau."
+      },
+      {
+        id: 2,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 2",
+        isTrap: false,
+        errataNote: null,
+        question: "Nguyên nhân thường gặp của viêm phúc mạc sau mổ?",
+        options: [
+          "Không tuân thủ tuyệt đối khâu vô trùng",
+          "Để sót dị vật, mủ, máu, chất bẩn trong xoang bụng",
+          "Bục hay xì đường khâu",
+          "Dẫn lưu không hiệu quả sau mổ"
+        ],
+        correctIndex: 2,
+        optionExplanations: [
+          "Sai: Không tuân thủ vô trùng có thể gây viêm phúc mạc sau mổ nhưng thực tế lâm sàng ít gặp.",
+          "Sai: Để sót dị vật, mủ, máu bẩn có thể xảy ra nhưng không phải nguyên nhân thường gặp nhất.",
+          "Đúng: Bục hay xì đường khâu (miệng nối ống tiêu hóa) là nguyên nhân hàng đầu đe dọa mọi phẫu thuật viên.",
+          "Sai: Dẫn lưu kém là yếu tố làm nặng thêm ổ tụ dịch chứ không phải nguyên nhân nguyên phát thường gặp nhất."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Mục 9.3.5 Phẫu thuật trong xoang bụng, tr. 77–78): Trong các nguyên nhân gây viêm phúc mạc sau mổ, nguyên nhân do không tuân thủ khâu vô trùng thường ít gặp; nguyên nhân thường gặp và là mối đe dọa lớn nhất cho mọi phẫu thuật viên chính là bục hay xì đường khâu."
+      },
+      {
+        id: 3,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 3",
+        isTrap: false,
+        errataNote: null,
+        question: "Nguyên nhân thường gây viêm phúc mạc tiểu khung:",
+        options: [
+          "Vỡ u trực tràng",
+          "Vỡ áp-xe phần phụ",
+          "Thủng hồi tràng",
+          "Hoại tử túi thừa đại tràng sigma"
+        ],
+        correctIndex: 1,
+        optionExplanations: [
+          "Sai: Vỡ u trực tràng ít gặp hơn và thường gây viêm phúc mạc phân toàn thể nặng nề.",
+          "Đúng: Viêm phần phụ do áp-xe tai vòi vỡ thường khu trú ở vùng chậu gây viêm phúc mạc tiểu khung.",
+          "Sai: Thủng hồi tràng do thương hàn thường đổ dịch ruột non tự do gây viêm phúc mạc toàn thể.",
+          "Sai: Hoại tử thủng túi thừa đại tràng sigma thường gây viêm phúc mạc toàn thể do phân."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Mục 9.3.3.2 Từ tử cung và phần phụ, tr. 77): Viêm phần phụ do áp-xe tai vòi vỡ là nguyên nhân điển hình thường chỉ gây viêm phúc mạc khu trú ở vùng chậu (viêm phúc mạc tiểu khung)."
+      },
+      {
+        id: 4,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 4",
+        isTrap: true,
+        errataNote: "Bẫy kinh điển đề MinMin: Đề gốc gài phương án C ('Giảm đau sớm ngay sau nhập viện') để đánh lừa thí sinh chọn D ('Tất cả đúng'). Thực tế ngoại khoa chống chỉ định dùng thuốc giảm đau sớm khi chưa chẩn đoán xác định vì làm lu mờ triệu chứng co cứng thành bụng và cảm ứng phúc mạc (Mục 9.6, tr. 81). Hồi sức truyền dịch cung cấp năng lượng (A) mới là nguyên tắc cốt lõi ban đầu.",
+        question: "Nguyên tắc điều trị ban đầu viêm phúc mạc:",
+        options: [
+          "Truyền dịch cung cấp năng lượng",
+          "Kháng sinh",
+          "Giảm đau sớm ngay sau nhập viện",
+          "Tất cả đúng"
+        ],
+        correctIndex: 0,
+        optionExplanations: [
+          "Đúng: Hồi sức tích cực bằng truyền dịch, bù điện giải và cung cấp năng lượng là bước xử trí ban đầu cốt lõi.",
+          "Sai: Kháng sinh cần phối hợp nhưng trong đề thi này mục tiêu ưu tiên hồi sức chống sốc và dinh dưỡng ban đầu.",
+          "Sai: Cấm dùng thuốc giảm đau sớm khi chưa xác định chẩn đoán vì làm che lấp triệu chứng thực thể.",
+          "Sai: Vì phương án C sai nguyên tắc ngoại khoa nên không thể chọn 'Tất cả đúng'."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Mục 9.6 tr. 81 & Mục 9.7.1 Điều trị nội khoa tr. 82): Nguyên tắc điều trị nội khoa ban đầu nhằm hồi sức đề phòng/chống sốc tuần hoàn, hô hấp, tiết niệu, cung cấp năng lượng và giảm nhiễm trùng. Tuyệt đối tránh dùng thuốc giảm đau sớm trước khi có chẩn đoán xác định vì sẽ che lấp dấu hiệu co cứng thành bụng."
+      },
+      {
+        id: 5,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 5",
+        isTrap: false,
+        errataNote: null,
+        question: "Vi khuẩn gây ra viêm phúc mạc thứ phát thường gặp nhất là:",
+        options: [
+          "Staphylococcus spp.",
+          "Streptococcus spp.",
+          "Entamoeba histolytica",
+          "Enterobacteriaceae (E. coli)"
+        ],
+        correctIndex: 3,
+        optionExplanations: [
+          "Sai: Tụ cầu (Staphylococcus) chủ yếu gây nhiễm trùng ngoài da, mô mềm hoặc liên quan ống thông.",
+          "Sai: Liên cầu (Streptococcus) hay gặp trong viêm phúc mạc nguyên phát hoặc viêm tấy lan tỏa hơn.",
+          "Sai: Entamoeba histolytica là ký sinh trùng amip gây áp-xe gan vỡ, không phải vi khuẩn thường gặp nhất.",
+          "Đúng: Trực khuẩn đường ruột họ Enterobacteriaceae (điển hình là E. coli) là tác nhân phổ biến nhất."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Đại cương tr. 74 & Mục 9.2.3 Các yếu tố ảnh hưởng tr. 75–76): Phần lớn viêm phúc mạc ngoại khoa là viêm phúc mạc thứ phát do ổ nhiễm trùng đường tiêu hóa, với vi trùng sinh mủ thường gặp nhất là E. coli (thuộc họ Enterobacteriaceae)."
+      },
+      {
+        id: 6,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Gộp Câu 6 & 50",
+        isTrap: false,
+        errataNote: "Câu hỏi này đã được gộp chuẩn hóa từ Câu 6 ('Thủng dạ dày') và Câu 50 ('Thủng tạng rỗng') trong bộ đề MinMin gốc vì cùng bản chất bệnh lý.",
+        question: "Nguyên nhân gây đau bụng đột ngột, đau liên tục, dữ dội vùng thượng vị là:",
+        options: [
+          "Viêm ruột thừa cấp",
+          "Tắc ruột do dính",
+          "Áp xe dưới hoành",
+          "Thủng dạ dày - tá tràng (thủng tạng rỗng)"
+        ],
+        correctIndex: 3,
+        optionExplanations: [
+          "Sai: Viêm ruột thừa cấp thường khởi phát đau âm ỉ vùng thượng vị/quanh rốn rồi khu trú hố chậu phải.",
+          "Sai: Tắc ruột do dính đặc trưng bởi cơn đau quặn bụng từng cơn, không phải đau liên tục dữ dội như dao đâm.",
+          "Sai: Áp-xe dưới hoành thường diễn tiến bán cấp sau mổ hoặc sau nhiễm trùng ổ bụng kèm sốt dao động.",
+          "Đúng: Thủng ổ loét dạ dày - tá tràng làm dịch vị/dịch mật tràn đột ngột gây đau thượng vị dữ dội như dao đâm."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 6 tr. 51 & Bài 9 Mục 9.3.1.2 tr. 76): Thủng dạ dày - tá tràng (nguyên nhân đứng hàng thứ hai gây viêm phúc mạc thứ phát) khởi phát bằng cơn đau đột ngột, dữ dội như dao đâm vùng thượng vị, liên tục và kèm bụng co cứng như gỗ, không tham gia nhịp thở."
+      },
+      {
+        id: 7,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 7",
+        isTrap: false,
+        errataNote: null,
+        question: "Bệnh lý thường gây biểu hiện \"bụng không thở\" rõ:",
+        options: [
+          "Viêm ruột thừa cấp",
+          "Viêm phúc mạc do thủng dạ dày - tá tràng",
+          "Viêm túi mật mạn",
+          "Viêm đường mật do sỏi ống mật chủ"
+        ],
+        correctIndex: 1,
+        optionExplanations: [
+          "Sai: Viêm ruột thừa cấp giai đoạn đầu khu trú ở hố chậu phải nên thành bụng vẫn di động theo nhịp thở.",
+          "Đúng: Thủng dạ dày - tá tràng gây kích thích phúc mạc dữ dội toàn ổ bụng làm bụng không thở rõ nhất.",
+          "Sai: Viêm túi mật mạn tính không gây kích thích phúc mạc cấp tính nên thành bụng di động bình thường.",
+          "Sai: Viêm đường mật chủ yếu biểu hiện tam chứng Charcot, ít khi gây co cứng làm bụng bất động hoàn toàn."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 6, Mục 6.4.1.1 Bụng không thở, tr. 51): Bụng không thở biểu hiện một tình trạng viêm phúc mạc do phúc mạc bị kích thích tăng cảm giác đau khi thành bụng di động, và dấu hiệu này thể hiện rõ nhất trong thủng dạ dày - tá tràng."
+      },
+      {
+        id: 8,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 8",
+        isTrap: false,
+        errataNote: null,
+        question: "Bệnh nhân nam, 24 tuổi vào viện vì đau hố chậu phải kèm ói, bệnh nhân có sốt 38,5°C và mạch nhanh 120 lần/phút, ấn rất đau vùng hố chậu phải và đề kháng. Triệu chứng cơ năng là:",
+        options: [
+          "Đau hố chậu phải và ói",
+          "Đau hố chậu phải và sốt",
+          "Ấn đau hố chậu phải và sốt",
+          "Sốt và mạch nhanh"
+        ],
+        correctIndex: 0,
+        optionExplanations: [
+          "Đúng: Đau bụng (hố chậu phải) và nôn ói là cảm giác chủ quan người bệnh khai báo (triệu chứng cơ năng).",
+          "Sai: Sốt 38,5°C đo được bằng nhiệt kế thuộc nhóm triệu chứng toàn thân, không phải triệu chứng cơ năng.",
+          "Sai: Ấn đau hố chậu phải là triệu chứng thực thể khi thầy thuốc khám, còn sốt là triệu chứng toàn thân.",
+          "Sai: Sốt và mạch nhanh 120 lần/phút đều là các dấu hiệu sinh tồn thuộc nhóm triệu chứng toàn thân."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 1 & Bài 9 Mục 9.4.1): Triệu chứng cơ năng là những cảm giác chủ quan bệnh nhân tự cảm nhận và kể lại (đau hố chậu phải, buồn nôn/ói); sốt và mạch nhanh thuộc triệu chứng toàn thân; ấn đau và đề kháng thành bụng thuộc triệu chứng thực thể."
+      },
+      {
+        id: 9,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 9",
+        isTrap: false,
+        errataNote: null,
+        question: "Chức năng cơ học của lá phúc mạc là:",
+        options: [
+          "Cung cấp chất dinh dưỡng cho ổ bụng",
+          "Giảm ma sát giữa các tạng trong ổ bụng",
+          "Cung cấp oxy máu cho các tạng trong ổ bụng",
+          "Bảo vệ các tạng trong ổ bụng"
+        ],
+        correctIndex: 1,
+        optionExplanations: [
+          "Sai: Phúc mạc có chức năng trao đổi chất và hấp thu dịch chứ không phải nguồn cung cấp dinh dưỡng cho tạng.",
+          "Đúng: Phúc mạc treo giữ các tạng và tiết lớp dịch mỏng giúp các tạng trượt lên nhau dễ dàng, giảm ma sát.",
+          "Sai: Oxy máu được cung cấp qua hệ thống động mạch tạng (thân tạng, mạc treo tràng), không phải do lá phúc mạc.",
+          "Sai: Bảo vệ và khu trú ổ nhiễm trùng (nhờ mạc nối lớn) được xếp riêng vào nhóm chức năng bảo vệ."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.1.1 Chức năng cơ học, tr. 74): Lá phúc mạc treo các tạng vào thành bụng bằng mạc treo, mạc chằng, giữ các tạng với nhau và tiết dịch bôi trơn giúp giảm ma sát khi các tạng nhu động trượt lên nhau."
+      },
+      {
+        id: 10,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Gộp Câu 10 & 21",
+        isTrap: false,
+        errataNote: "Gộp từ Câu 10 ('Schotkin-Blumberg') và Câu 21 ('Tchotkin-Blumberg') trong đề MinMin gốc.",
+        question: "Khám bệnh nhân viêm phúc mạc để tìm dấu hiệu Schotkin-Blumberg (Tchotkin-Blumberg) cần để bệnh nhân ở tư thế:",
+        options: [
+          "Nằm ngửa",
+          "Nằm nghiêng về bên không đau",
+          "Nằm ngửa co hai chân",
+          "Nằm nghiêng co hai chân và gối cao đầu"
+        ],
+        correctIndex: 2,
+        optionExplanations: [
+          "Sai: Nằm ngửa duỗi thẳng hai chân làm căng cơ thẳng bụng, dễ gây nhầm lẫn khi sờ tìm phản ứng dội.",
+          "Sai: Nằm nghiêng chỉ áp dụng khi cần gõ đục vùng thấp hay khám hậu môn trực tràng, không dùng tìm dấu Blumberg.",
+          "Đúng: Tư thế nằm ngửa, đầu gối cao, hai chân co, bàn chân đặt trên giường giúp thành bụng mềm tối đa.",
+          "Sai: Tư thế nằm nghiêng co chân thường dùng để giảm đau tạm thời chứ không phải tư thế chuẩn khám bụng."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 6, Mục 6.3.1 Tư thế bệnh nhân, tr. 51): Khi khám bụng ngoại khoa và tìm dấu hiệu phản ứng dội (Schotkin-Blumberg), bệnh nhân cần nằm ngửa trên giường, đầu gối cao, hai chân co, mặt gan bàn chân đặt trên mặt giường để thành bụng mềm tối đa."
+      },
+      {
+        id: 11,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Gộp Câu 11, 15 & 36",
+        isTrap: false,
+        errataNote: "Gộp từ Câu 11, Câu 15 và Câu 36 trong bộ đề MinMin gốc (cùng hỏi triệu chứng thực thể giá trị nhất của viêm phúc mạc).",
+        question: "Triệu chứng thực thể quan trọng nhất, có giá trị cao nhất để chẩn đoán viêm phúc mạc là:",
+        options: [
+          "Bụng chướng",
+          "Co cứng thành bụng",
+          "Cảm ứng phúc mạc",
+          "Gõ đục vùng thấp"
+        ],
+        correctIndex: 1,
+        optionExplanations: [
+          "Sai: Bụng chướng gặp trong nhiều bệnh lý khác như tắc ruột cơ học, liệt ruột cơ năng hoặc xơ gan cổ trướng.",
+          "Đúng: Co cứng thành bụng là triệu chứng quan trọng nhất, đặc hiệu nhất để quyết định chẩn đoán viêm phúc mạc.",
+          "Sai: Cảm ứng phúc mạc rất có giá trị nhưng chủ yếu thay thế khi thành bụng yếu (người già, trẻ em, đến trễ).",
+          "Sai: Gõ đục vùng thấp chỉ xuất hiện khi lượng dịch tự do ổ bụng nhiều và không phân biệt được dịch báng hay mủ."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.4.1.4 Co cứng thành bụng và cảm ứng PM, tr. 78): 'Co cứng thành bụng: Là triệu chứng quan trọng nhất, đặc hiệu nhất của viêm phúc mạc, là triệu chứng để quyết định chẩn đoán.'"
+      },
+      {
+        id: 12,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 12",
+        isTrap: false,
+        errataNote: null,
+        question: "Người bị viêm phúc mạc có triệu chứng toàn thân là:",
+        options: [
+          "Sốt nhẹ, môi khô, mạch chậm",
+          "Sốt cao, môi khô, mạch chậm",
+          "Sốt nhẹ, lừ đừ, mạch nhanh",
+          "Sốt cao, lừ đừ, mạch nhanh"
+        ],
+        correctIndex: 3,
+        optionExplanations: [
+          "Sai: Viêm phúc mạc gây nhiễm trùng nhiễm độc nặng nên sốt cao và mạch nhanh chứ không sốt nhẹ, mạch chậm.",
+          "Sai: Triệu chứng đi kèm sốt cao là mạch nhanh (nhịp tim tăng theo thân nhiệt và tình trạng giảm thể tích), không mạch chậm.",
+          "Sai: Sốt trong viêm phúc mạc thường sốt cao 39–40°C kèm rét run, không phải sốt nhẹ.",
+          "Đúng: Biểu hiện hội chứng nhiễm trùng - nhiễm độc toàn thân rõ với sốt cao (39–40°C), vẻ mặt lừ đừ, môi khô, mạch nhanh."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.4.1.7 Nhiễm trùng, tr. 79): Tình trạng nhiễm trùng bao giờ cũng có, biểu hiện bằng sốt cao thường 39–40°C, mạch nhanh, vẻ mặt lừ đừ nhiễm độc, môi khô, lưỡi bẩn, thở nhanh nông, hơi thở hôi."
+      },
+      {
+        id: 13,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 13",
+        isTrap: false,
+        errataNote: null,
+        question: "Xoang phúc mạc được chia ra:",
+        options: [
+          "Túi lớn ở trên mạc treo đại tràng ngang",
+          "Túi nhỏ ở dưới gan",
+          "Túi lớn được chia thành nhiều vùng: dưới hoành, rãnh đại tràng, giữa các quai ruột, tiểu khung",
+          "Không câu nào đúng"
+        ],
+        correctIndex: 2,
+        optionExplanations: [
+          "Sai: Túi lớn trải rộng toàn bộ khoang bụng từ dưới cơ hoành xuống tận tiểu khung, không chỉ nằm trên mạc treo đại tràng ngang.",
+          "Sai: Túi nhỏ (hậu cung mạc nối) nằm ở phía sau dạ dày, không phải nằm ở dưới gan.",
+          "Đúng: Xoang phúc mạc gồm túi nhỏ (hậu cung mạc nối) và túi lớn chia thành các khoang dưới hoành, rãnh đại tràng, giữa các quai ruột, tiểu khung.",
+          "Sai: Vì phương án C mô tả chính xác phân khu giải phẫu của xoang phúc mạc."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9 tr. 74 & Bài 11 tr. 95): Xoang phúc mạc chia làm hai phần thông nhau qua lỗ Winslow là túi nhỏ (hậu cung mạc nối) và túi lớn. Túi lớn được chia thành các khoang: vùng dưới hoành (trái/phải), rãnh thành - đại tràng hai bên, vùng giữa các quai ruột và vùng tiểu khung (túi cùng Douglas)."
+      },
+      {
+        id: 14,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 14",
+        isTrap: false,
+        errataNote: null,
+        question: "CHỌN CÂU SAI. Để tránh tình trạng phản ứng thành bụng giả tạo do người khám gây nên thì:",
+        options: [
+          "Bàn tay người khám bệnh phải được làm ấm trước khi khám",
+          "Áp sát toàn bộ bàn tay lên bụng",
+          "Khám từ vùng bụng đau đến không đau",
+          "So sánh tình trạng thành bụng bên đau và bên đối diện"
+        ],
+        correctIndex: 2,
+        optionExplanations: [
+          "Sai (Đúng kỹ thuật): Bàn tay lạnh đột ngột chạm vào da bụng khiến bệnh nhân giật mình gồng cơ tạo phản ứng giả.",
+          "Sai (Đúng kỹ thuật): Áp sát lòng bàn tay nhẹ nhàng giúp phân bố lực đều, tránh dùng đầu ngón tay chọc đột ngột gây đau.",
+          "Đúng (Câu SAI cần chọn): Phải khám từ vùng không đau trước rồi mới tiến dần đến vùng đau để tránh bệnh nhân gồng cơ phòng vệ.",
+          "Sai (Đúng kỹ thuật): Luôn phải so sánh hai bên đối xứng để đánh giá chính xác trương lực cơ thành bụng."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 6, Mục 6.4.2 Sờ nắn, tr. 53–54): Nguyên tắc sờ nắn bụng ngoại khoa là phải làm ấm bàn tay, áp sát lòng bàn tay nhẹ nhàng và luôn khám từ vùng bụng không đau đến vùng đau. Nếu khám ngay vào chỗ đau sẽ kích thích bệnh nhân gồng cơ chủ ý gây phản ứng thành bụng giả tạo."
+      },
+      {
+        id: 15,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 16",
+        isTrap: false,
+        errataNote: null,
+        question: "Chọn phát biểu SAI về viêm phúc mạc thứ phát:",
+        options: [
+          "Chiếm tỷ lệ cao nhất",
+          "Nguyên nhân rất đa dạng",
+          "Các tạng trong ổ bụng không có thương tổn",
+          "Điều trị phải bằng ngoại khoa"
+        ],
+        correctIndex: 2,
+        optionExplanations: [
+          "Sai (Phát biểu đúng): Viêm phúc mạc thứ phát chiếm đại đa số các trường hợp viêm phúc mạc ngoại khoa.",
+          "Sai (Phát biểu đúng): Nguyên nhân rất phong phú từ đường tiêu hóa, gan mật, phụ khoa đến chấn thương, sau mổ.",
+          "Đúng (Phát biểu SAI cần chọn): Trong VPM thứ phát luôn có ổ thương tổn/thủng/vỡ tại các tạng trong hoặc sau phúc mạc; không có thương tổn tạng là VPM nguyên phát.",
+          "Sai (Phát biểu đúng): Nguyên tắc điều trị VPM thứ phát cấp tính bắt buộc phải phẫu thuật loại bỏ nguyên nhân kết hợp hồi sức nội khoa."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Đại cương tr. 74 & Mục 9.3 Nguyên nhân tr. 76): Viêm phúc mạc thứ phát chiếm tỷ lệ cao nhất, bắt nguồn từ một ổ nhiễm trùng hoặc vỡ/thủng các tạng trong ổ bụng. Ngược lại, viêm phúc mạc nguyên phát mới là loại không có tổn thương thực thể các tạng trong ổ bụng."
+      },
+      {
+        id: 16,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 17",
+        isTrap: true,
+        errataNote: "Bẫy phân loại vi khuẩn: Thí sinh dễ nhầm viêm phúc mạc ruột thừa là do 'vi khuẩn đặc hiệu' (C) vì có tên cơ quan cụ thể. Trong ngoại khoa, vi khuẩn đặc hiệu chỉ các tác nhân chuyên biệt như vi trùng lao (Mycobacterium tuberculosis), lậu cầu; còn viêm phúc mạc ruột thừa do hệ tạp khuẩn đường ruột thông thường (E. coli, Bacteroides fragilis) nên xếp vào nhóm vi khuẩn không đặc hiệu (B).",
+        question: "Viêm phúc mạc ruột thừa được xếp vào:",
+        options: [
+          "Viêm phúc mạc tiên phát",
+          "Viêm phúc mạc do vi khuẩn không đặc hiệu",
+          "Viêm phúc mạc do vi khuẩn đặc hiệu",
+          "Viêm phúc mạc hạt"
+        ],
+        correctIndex: 1,
+        optionExplanations: [
+          "Sai: Viêm phúc mạc tiên phát (nguyên phát) thường do vi khuẩn theo đường máu/bạch huyết ở bệnh nhân xơ gan cổ trướng.",
+          "Đúng: Viêm phúc mạc ruột thừa là VPM thứ phát do các vi khuẩn sinh mủ đường ruột thông thường (E. coli, B. fragilis).",
+          "Sai: Viêm phúc mạc do vi khuẩn đặc hiệu chỉ các tác nhân đặc thù như trực khuẩn lao hoặc lậu cầu.",
+          "Sai: Viêm phúc mạc hạt là phản ứng u hạt mạn tính do dị vật (bột talc găng tay, chỉ phẫu thuật), không phải do ruột thừa vỡ."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, tr. 74–76): Xét theo tác nhân vi sinh, viêm phúc mạc ruột thừa thuộc nhóm viêm phúc mạc thứ phát do các vi khuẩn sinh mủ đường ruột không đặc hiệu (như E. coli, Bacteroides fragilis) tràn vào xoang bụng khi ruột thừa viêm hoại tử vỡ."
+      },
+      {
+        id: 17,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 18",
+        isTrap: false,
+        errataNote: null,
+        question: "Trường hợp viêm phúc mạc mà thương tổn bị các cơ quan lân cận bao bọc lại gọi là:",
+        options: [
+          "Viêm phúc mạc toàn thể",
+          "Viêm phúc mạc khu trú",
+          "Viêm phúc mạc nguyên phát",
+          "Viêm phúc mạc thứ phát"
+        ],
+        correctIndex: 1,
+        optionExplanations: [
+          "Sai: Viêm phúc mạc toàn thể là tình trạng dịch bẩn và mủ lan tràn tự do khắp toàn bộ xoang phúc mạc.",
+          "Đúng: Nhờ mạc nối lớn và các quai ruột đến khu trú bao bọc ổ mủ tại một vùng tạo thành viêm phúc mạc khu trú (áp-xe).",
+          "Sai: Viêm phúc mạc nguyên phát là phân loại theo cơ chế nguồn gốc nhiễm khuẩn (không có thủng tạng).",
+          "Sai: Viêm phúc mạc thứ phát chỉ nguồn gốc xuất phát từ tổn thương tạng, có thể diễn tiến thành khu trú hoặc toàn thể."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.1.2 & 9.3.1.1, tr. 74–76): Phân loại theo mức độ lan tràn chia thành viêm phúc mạc khu trú và toàn thể. Khi cơ thể khu trú tốt (nhờ mạc nối lớn và các quai ruột lân cận bao bọc lại), mủ chỉ đọng tại một vùng (ví dụ áp-xe ruột thừa ở hố chậu phải) gọi là viêm phúc mạc khu trú."
+      },
+      {
+        id: 18,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 19",
+        isTrap: false,
+        errataNote: null,
+        question: "Tính chất đau của viêm phúc mạc, NGOẠI TRỪ:",
+        options: [
+          "Đau quặn bụng từng cơn kèm nôn",
+          "Đau khắp bụng liên tục, tăng khi cử động",
+          "Đau liên tục khiến bệnh nhân nằm im không dám xoay trở",
+          "Đau khởi phát tại vùng tổn thương sau đó lan khắp bụng"
+        ],
+        correctIndex: 0,
+        optionExplanations: [
+          "Đúng (Triệu chứng NGOẠI TRỪ): Đau quặn từng cơn là tính chất điển hình của tắc ruột cơ học, không phải của viêm phúc mạc.",
+          "Sai (Tính chất đúng của VPM): Phúc mạc lá thành bị kích thích gây đau liên tục, tăng lên khi ho, thở sâu hoặc cử động.",
+          "Sai (Tính chất đúng của VPM): Bệnh nhân viêm phúc mạc có xu hướng nằm bất động để tránh làm căng phúc mạc gây đau chói.",
+          "Sai (Tính chất đúng của VPM): Đau thường bắt đầu tại vị trí tạng tổn thương (thượng vị, hố chậu phải...) rồi lan khắp ổ bụng."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.4.1.1 Đau bụng tr. 78 & Bài 14 tr. 120): Đau bụng trong viêm phúc mạc là đau liên tục, tăng khi đi lại, ho hoặc hít thở sâu khiến bệnh nhân nằm im không dám xoay trở. Ngược lại, đau quặn bụng từng cơn là đặc trưng của tắc ruột cơ học."
+      },
+      {
+        id: 19,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 20",
+        isTrap: false,
+        errataNote: null,
+        question: "Nguyên nhân chủ yếu gây viêm phúc mạc thứ phát là:",
+        options: [
+          "Đường thận niệu",
+          "Sản phụ khoa",
+          "Đường tiêu hóa",
+          "Đường máu"
+        ],
+        correctIndex: 2,
+        optionExplanations: [
+          "Sai: Tổn thương hệ tiết niệu (vỡ bàng quang trong phúc mạc) chiếm tỷ lệ rất nhỏ.",
+          "Sai: Nguyên nhân sản phụ khoa (áp-xe phần phụ vỡ, thủng tử cung) đứng sau nguyên nhân tiêu hóa.",
+          "Đúng: Đại đa số viêm phúc mạc thứ phát xuất phát từ thủng hoặc hoại tử ống tiêu hóa (viêm ruột thừa, thủng dạ dày - tá tràng).",
+          "Sai: Nhiễm khuẩn theo đường máu vào ổ bụng là cơ chế của viêm phúc mạc nguyên phát (tiên phát)."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Đại cương tr. 74 & Mục 9.3 Nguyên nhân tr. 76): 'Phần lớn viêm phúc mạc ngoại khoa là loại viêm phúc mạc thứ phát, cấp tính, thường do một ổ nhiễm trùng đường tiêu hóa' (như viêm ruột thừa vỡ, thủng dạ dày - tá tràng, thủng hồi tràng, hoại tử đại tràng)."
+      },
+      {
+        id: 20,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Gộp Câu 22 & 42",
+        isTrap: false,
+        errataNote: "Gộp từ Câu 22 và Câu 42 trong đề MinMin gốc (trùng hoàn toàn nội dung).",
+        question: "CHỌN CÂU SAI. Các cận lâm sàng giúp chẩn đoán viêm phúc mạc:",
+        options: [
+          "Siêu âm bụng",
+          "X quang bụng đứng không chuẩn bị",
+          "CT bụng",
+          "Nội soi dạ dày"
+        ],
+        correctIndex: 3,
+        optionExplanations: [
+          "Sai (Có giá trị): Siêu âm bụng giúp phát hiện dịch tự do trong xoang bụng, ổ tụ dịch khu trú và quai ruột giãn.",
+          "Sai (Có giá trị): X quang bụng đứng giúp tìm liềm hơi dưới hoành, bụng mờ đều, dấu hiệu Laurell.",
+          "Sai (Có giá trị): CT scan bụng có độ nhạy và độ đặc hiệu cao nhất giúp xác định cả dịch tự do lẫn nguyên nhân gây VPM.",
+          "Đúng (Câu SAI cần chọn): Nội soi dạ dày bơm hơi vào ống tiêu hóa nên chống chỉ định tuyệt đối khi nghi ngờ thủng tạng rỗng/VPM."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9 Mục 9.4.2 tr. 79–80 & Bài 15 tr. 135): Siêu âm, X quang bụng đứng không chuẩn bị và CT scan bụng là các phương tiện chẩn đoán hình ảnh giá trị. Nội soi đường tiêu hóa chống chỉ định khi có dấu hiệu viêm phúc mạc hoặc nghi ngờ thủng tạng rỗng vì làm hơi và dịch tiêu hóa tràn thêm vào ổ bụng."
+      },
+      {
+        id: 21,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Gộp Câu 23, 44 & 66",
+        isTrap: false,
+        errataNote: "Gộp từ Câu 23, Câu 44 và Câu 66 trong bộ đề MinMin gốc (cùng một câu hỏi lặp lại 3 lần).",
+        question: "Nguyên nhân nào KHÔNG gây viêm phúc mạc thứ phát:",
+        options: [
+          "Viêm phúc mạc do thủng ổ loét dạ dày - tá tràng",
+          "Nhiễm trùng dịch báng",
+          "Viêm phúc mạc ruột thừa",
+          "Hoại tử ruột"
+        ],
+        correctIndex: 1,
+        optionExplanations: [
+          "Sai (Là VPM thứ phát): Thủng ổ loét dạ dày - tá tràng đổ dịch vị vào ổ bụng gây viêm phúc mạc thứ phát.",
+          "Đúng (Không phải VPM thứ phát): Nhiễm trùng dịch báng tự phát ở bệnh nhân xơ gan là viêm phúc mạc nguyên phát (tiên phát).",
+          "Sai (Là VPM thứ phát): Viêm phúc mạc ruột thừa là nguyên nhân hàng đầu gây viêm phúc mạc thứ phát.",
+          "Sai (Là VPM thứ phát): Hoại tử ruột do tắc mạch mạc treo hoặc thắt nghẹt làm vi khuẩn xuyên thành gây VPM thứ phát."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, tr. 74–76): Viêm phúc mạc thứ phát có ổ tổn thương nguyên phát tại tạng (thủng dạ dày, vỡ ruột thừa, hoại tử ruột). Nhiễm trùng dịch báng tự phát (SBP) trên nền xơ gan không có thủng tạng tiêu hóa nên được xếp vào viêm phúc mạc nguyên phát (tiên phát)."
+      },
+      {
+        id: 22,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 24 (Lượng giá Câu 4)",
+        isTrap: false,
+        errataNote: null,
+        question: "Triệu chứng SAI trong viêm phúc mạc:",
+        options: [
+          "Đau quặn từng cơn",
+          "Bụng chướng, kém tham gia nhịp thở",
+          "Cảm ứng phúc mạc",
+          "Co cứng thành bụng"
+        ],
+        correctIndex: 0,
+        optionExplanations: [
+          "Đúng (Triệu chứng SAI): Viêm phúc mạc gây đau bụng liên tục, không đau quặn từng cơn như tắc ruột cơ học.",
+          "Sai (Triệu chứng đúng): Liệt ruột cơ năng gây bụng chướng và kích thích phúc mạc làm bụng kém/không tham gia nhịp thở.",
+          "Sai (Triệu chứng đúng): Ấn nhẹ thành bụng gây đau chói do lá phúc mạc bị viêm kích thích.",
+          "Sai (Triệu chứng đúng): Co cứng thành bụng là dấu hiệu thực thể đặc hiệu nhất của viêm phúc mạc."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Câu hỏi lượng giá Câu 4, tr. 83 & Đáp án tr. 174): Đáp án đúng là A. Bệnh nhân viêm phúc mạc đau bụng liên tục và tăng khi cử động, không có tính chất đau quặn từng cơn."
+      },
+      {
+        id: 23,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 25",
+        isTrap: false,
+        errataNote: null,
+        question: "Nguyên nhân dẫn đến viêm phúc mạc sau mổ, NGOẠI TRỪ:",
+        options: [
+          "Không tuân thủ tuyệt đối khâu vô trùng",
+          "Để sót dị vật, mủ, máu bẩn trong xoang bụng",
+          "Bục hoặc xì đường khâu",
+          "Dẫn lưu không hiệu quả sau mổ"
+        ],
+        correctIndex: 3,
+        optionExplanations: [
+          "Sai (Có nêu trong giáo trình): Vi phạm nguyên tắc vô trùng trong mổ có thể gây nhiễm khuẩn xoang bụng sau mổ.",
+          "Sai (Có nêu trong giáo trình): Để sót dị vật (gạc), mủ, máu, chất bẩn là nguyên nhân trực tiếp gây viêm phúc mạc sau mổ.",
+          "Sai (Có nêu trong giáo trình): Bục hoặc xì đường khâu/miệng nối là nguyên nhân nguy hiểm và phổ biến nhất.",
+          "Đúng (Nguyên nhân NGOẠI TRỪ): Giáo trình liệt kê 3 nguyên nhân chính (A, B, C), không xem dẫn lưu kém là nguyên nhân gây VPM sau mổ."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.3.5 Phẫu thuật trong xoang bụng, tr. 77–78): Giáo trình nêu rõ 3 nguyên nhân của viêm phúc mạc sau mổ gồm: (1) Không tuân thủ tuyệt đối khâu vô trùng; (2) Để sót dị vật, mủ, máu, chất bẩn trong xoang bụng; (3) Do bục hay xì đường khâu."
+      },
+      {
+        id: 24,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 26",
+        isTrap: false,
+        errataNote: null,
+        question: "Các đối tượng khi thăm khám khó phát hiện dấu co cứng thành bụng, NGOẠI TRỪ:",
+        options: [
+          "Bệnh nhân viêm phúc mạc đến sớm",
+          "Phụ nữ mới sanh",
+          "Người lớn tuổi",
+          "Trẻ em"
+        ],
+        correctIndex: 0,
+        optionExplanations: [
+          "Đúng (Đối tượng NGOẠI TRỪ): Bệnh nhân trẻ/trung niên đến sớm có cơ thành bụng khỏe nên dấu co cứng thể hiện rõ rệt nhất.",
+          "Sai (Khó phát hiện co cứng): Phụ nữ mới sanh có thành bụng nhão, yếu nên thường chỉ thấy cảm ứng phúc mạc.",
+          "Sai (Khó phát hiện co cứng): Người lớn tuổi cơ thành bụng teo yếu nên phản xạ co cứng rất mờ nhạt.",
+          "Sai (Khó phát hiện co cứng): Trẻ em thành bụng mỏng yếu và khó hợp tác khi thăm khám."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.4.1.4, tr. 78): 'Ở bệnh nhân có thành bụng mỏng, yếu (trẻ em, người già, phụ nữ mới sanh) hoặc ở bệnh nhân viêm phúc mạc đến trễ, dấu hiệu co cứng thành bụng không rõ rệt, lúc này dấu hiệu cảm ứng PM rõ rệt hơn.' Bệnh nhân đến sớm (thành bụng bình thường) sẽ có co cứng rõ."
+      },
+      {
+        id: 25,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 27",
+        isTrap: true,
+        errataNote: "Bẫy từ ngữ tuyệt đối hóa: Phương án A khẳng định 'Có co cứng thành bụng đồng nghĩa với có viêm phúc mạc' là SAI. Theo Mục 9.6 (tr. 81–82), các tổn thương ngoài phúc mạc như ổ máu tụ ngoài phúc mạc, gãy xương sườn ở bờ sườn, gãy xương chậu không tổn thương tạng cũng có thể gây đau bụng và co cứng cơ thành bụng phản xạ.",
+        question: "Câu nào sau đây là KHÔNG chính xác:",
+        options: [
+          "Có co cứng thành bụng đồng nghĩa với có viêm phúc mạc",
+          "Co cứng thành bụng là triệu chứng đặc hiệu của viêm phúc mạc",
+          "Dấu hiệu Tchotkin-Blumberg là cách dùng để tìm cảm ứng phúc mạc",
+          "Dấu hiệu Tchotkin-Blumberg còn gặp trong tắc ruột, báng bụng cấp tính không phải viêm phúc mạc"
+        ],
+        correctIndex: 0,
+        optionExplanations: [
+          "Đúng (Câu KHÔNG chính xác): Gãy xương sườn thấp, gãy xương chậu hoặc tụ máu sau phúc mạc cũng gây co cứng thành bụng mà không viêm phúc mạc.",
+          "Sai (Phát biểu chính xác): Co cứng thành bụng là dấu hiệu thực thể đặc hiệu nhất của viêm phúc mạc (tr. 78).",
+          "Sai (Phát biểu chính xác): Dấu hiệu Tchotkin-Blumberg (phản ứng dội) được dùng để đánh giá tình trạng kích thích/cảm ứng phúc mạc.",
+          "Sai (Phát biểu chính xác): Căng giãn đột ngột phúc mạc trong tắc ruột hoặc báng bụng căng nhanh cũng có thể gây dương tính giả."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.6 Chẩn đoán nguyên nhân và chẩn đoán phân biệt, tr. 81–82): Không phải mọi trường hợp co cứng thành bụng đều là viêm phúc mạc. Ổ máu tụ ngoài phúc mạc, gãy xương sườn ở bờ sườn hoặc gãy xương chậu không có tổn thương tạng cũng gây co cứng cơ thành bụng (nhưng thăm trực tràng không đau túi cùng Douglas)."
+      },
+      {
+        id: 26,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 28",
+        isTrap: false,
+        errataNote: null,
+        question: "Để chẩn đoán xác định viêm phúc mạc, triệu chứng thực thể nào sau đây là quan trọng nhất:",
+        options: [
+          "Co cứng thành bụng hoặc cảm ứng phúc mạc",
+          "Bụng chướng, gõ đục vùng thấp",
+          "Sốt cao, môi khô, vẻ mặt lừ đừ",
+          "Nôn khan nhiều lần"
+        ],
+        correctIndex: 0,
+        optionExplanations: [
+          "Đúng: Sự hiện diện của co cứng thành bụng (hoặc cảm ứng phúc mạc ở người thành bụng yếu/đến trễ) quyết định chẩn đoán.",
+          "Sai: Bụng chướng và gõ đục vùng thấp chỉ phản ánh tình trạng liệt ruột và dịch tự do, không đặc hiệu cho VPM.",
+          "Sai: Sốt cao, môi khô, lừ đừ là hội chứng nhiễm trùng toàn thân, không phải triệu chứng thực thể tại bụng.",
+          "Sai: Nôn khan là triệu chứng cơ năng do kích thích phúc mạc, không dùng để chẩn đoán xác định."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.4.1.4 & 9.5.1, tr. 78–80): Co cứng thành bụng (ở người khỏe đến sớm) hoặc cảm ứng phúc mạc (ở người già, trẻ em, phụ nữ mới sanh, đến trễ) là triệu chứng thực thể quan trọng nhất để quyết định chẩn đoán xác định viêm phúc mạc."
+      },
+      {
+        id: 27,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Gộp Câu 29, 35, 54 & Lượng giá Câu 5",
+        isTrap: true,
+        errataNote: "Câu bẫy kinh điển (Lượng giá Câu 5, tr. 83): Nhiều sinh viên chọn nhầm D ('Tất cả đều đúng') vì thấy C ghi 'Bệnh nhân là phụ nữ'. Thực tế trong giáo trình (tr. 78) chỉ ghi 'phụ nữ mới sanh' (thành bụng nhão), còn phụ nữ bình thường hoặc bệnh nhân trẻ đến sớm trước 24h (A) thì cơ thành bụng khỏe nên sẽ có dấu hiệu co cứng thành bụng rõ rệt!",
+        question: "Trong viêm phúc mạc, cảm ứng phúc mạc có thể xuất hiện thay vì co cứng thành bụng trong trường hợp nào?",
+        options: [
+          "Bệnh nhân trẻ đến sớm trước 24h",
+          "Bệnh nhân già thành bụng yếu",
+          "Bệnh nhân là phụ nữ",
+          "Tất cả đều đúng"
+        ],
+        correctIndex: 1,
+        optionExplanations: [
+          "Sai: Bệnh nhân trẻ đến sớm trước 24h có trương lực cơ tốt nên dấu hiệu co cứng thành bụng rất rõ rệt.",
+          "Đúng: Người già cơ thành bụng teo yếu không đủ sức co cứng nên biểu hiện bằng dấu hiệu cảm ứng phúc mạc.",
+          "Sai: Phụ nữ nói chung vẫn có cơ thành bụng bình thường; giáo trình chỉ nêu trường hợp 'phụ nữ mới sanh'.",
+          "Sai: Vì cả phương án A và C đều không chính xác nên không thể chọn 'Tất cả đều đúng'."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.4.1.4 tr. 78 & Câu hỏi lượng giá Câu 5 tr. 83, Đáp án tr. 174): Cảm ứng phúc mạc xuất hiện thay thế co cứng thành bụng ở các đối tượng có thành bụng mỏng, yếu như trẻ em, người già thành bụng yếu (B), phụ nữ mới sanh hoặc bệnh nhân viêm phúc mạc đến trễ."
+      },
+      {
+        id: 28,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Gộp Câu 30 & 57",
+        isTrap: false,
+        errataNote: "Gộp từ Câu 30 và Câu 57 trong bộ đề MinMin gốc (trùng hoàn toàn nội dung).",
+        question: "Cảm giác của phúc mạc là:",
+        options: [
+          "Phúc mạc tạng có cảm giác mơ hồ không chính xác",
+          "Lá thành có cảm giác chính xác về vị trí đau",
+          "Khi mạc treo bị căng kéo sẽ gây cảm giác đau, tức",
+          "Cả 3 ý trên đều đúng (Câu b và c đúng)"
+        ],
+        correctIndex: 3,
+        optionExplanations: [
+          "Sai (Chưa đủ): Phúc mạc tạng chi phối bởi thần kinh thực vật nên đau mơ hồ quanh rốn/thượng vị, nhưng B và C cũng đúng.",
+          "Sai (Chưa đủ): Lá thành được chi phối bởi thần kinh thân thể nên định vị đau rất chính xác, nhưng chưa bao quát hết.",
+          "Sai (Chưa đủ): Rễ mạc treo rất nhạy cảm với sự căng kéo gây cảm giác đau tức, nhưng chưa đầy đủ.",
+          "Đúng: Cả 3 đặc điểm sinh lý cảm giác của lá tạng, lá thành và rễ mạc treo đều hoàn toàn chính xác."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.1.1 & 9.1.4 tr. 74–75 & Bài 14 tr. 120): Lá tạng chi phối bởi hệ thần kinh thực vật cho cảm giác đau mơ hồ, không định vị chính xác; lá thành chi phối bởi thần kinh tủy sống cho cảm giác đau khu trú chính xác; rễ mạc treo nhạy cảm với sự căng kéo gây cảm giác đau tức."
+      },
+      {
+        id: 29,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 31",
+        isTrap: false,
+        errataNote: null,
+        question: "Xét nghiệm cần thực hiện để hỗ trợ hồi sức trong điều trị viêm phúc mạc, NGOẠI TRỪ:",
+        options: [
+          "Amylase máu",
+          "Urê và Creatinin máu",
+          "Điện giải và pH máu",
+          "Công thức bạch cầu"
+        ],
+        correctIndex: 0,
+        optionExplanations: [
+          "Đúng (Xét nghiệm NGOẠI TRỪ): Amylase máu dùng để chẩn đoán phân biệt với viêm tụy cấp, không phải xét nghiệm đánh giá hồi sức VPM.",
+          "Sai (Cần thiết): Urê và Creatinin máu đánh giá chức năng thận và mức độ suy thận cấp trước thận do mất nước nặng.",
+          "Sai (Cần thiết): Điện giải đồ và pH máu giúp điều chỉnh rối loạn nước - điện giải (hạ Na+, hạ K+) và thăng bằng kiềm toan.",
+          "Sai (Cần thiết): Công thức bạch cầu giúp đánh giá mức độ nhiễm trùng, nhiễm độc và tiên lượng bệnh nhân."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.5.2 & 9.7.1, tr. 80–82): Viêm phúc mạc gây mất dịch vào khoang thứ ba, rối loạn điện giải, toan chuyển hóa và suy chức năng thận, do đó cần làm công thức bạch cầu, điện giải đồ, pH máu, Urê, Creatinin để hồi sức. Amylase máu chỉ làm khi cần phân biệt với viêm tụy cấp."
+      },
+      {
+        id: 30,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 32",
+        isTrap: false,
+        errataNote: null,
+        question: "Nguyên nhân gây viêm phúc mạc từ đường tiêu hóa, NGOẠI TRỪ:",
+        options: [
+          "Áp xe gan vỡ vào ổ bụng",
+          "Thủng dạ dày - tá tràng",
+          "Viêm túi thừa Meckel thủng",
+          "Viêm ruột thừa hoại tử"
+        ],
+        correctIndex: 0,
+        optionExplanations: [
+          "Đúng (Nguyên nhân NGOẠI TRỪ): Giáo trình phân loại áp-xe gan vỡ thuộc nhóm nguyên nhân 'Từ gan và đường dẫn mật' (Mục 9.3.2).",
+          "Sai (Thuộc đường tiêu hóa): Thủng dạ dày - tá tràng được xếp ở Mục 9.3.1.2 trong nhóm nguyên nhân từ đường tiêu hóa.",
+          "Sai (Thuộc đường tiêu hóa): Thủng túi thừa Meckel được xếp ở Mục 9.3.1.5 trong nhóm nguyên nhân từ đường tiêu hóa.",
+          "Sai (Thuộc đường tiêu hóa): Viêm ruột thừa hoại tử vỡ được xếp ở Mục 9.3.1.1 trong nhóm nguyên nhân từ đường tiêu hóa."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.3.1 Từ đường tiêu hóa vs Mục 9.3.2 Từ gan và đường dẫn mật, tr. 76–77): Viêm ruột thừa, thủng dạ dày - tá tràng, thủng hồi tràng, thủng đại tràng và thủng túi thừa Meckel thuộc nhóm nguyên nhân từ đường tiêu hóa (ống tiêu hóa); còn áp-xe gan vỡ thuộc nhóm từ gan và đường dẫn mật."
+      },
+      {
+        id: 31,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 33",
+        isTrap: false,
+        errataNote: null,
+        question: "Chẩn đoán thường bị nhầm lẫn nhiều nhất với viêm phúc mạc do thủng dạ dày - tá tràng:",
+        options: [
+          "Viêm đường mật cấp",
+          "Viêm tụy cấp",
+          "Viêm ruột thừa cấp",
+          "Loét dạ dày cấp"
+        ],
+        correctIndex: 1,
+        optionExplanations: [
+          "Sai: Viêm đường mật cấp điển hình với tam chứng Charcot (đau hạ sườn phải, sốt rét run, vàng da), ít nhầm với thủng dạ dày.",
+          "Đúng: Viêm tụy cấp cũng khởi phát đau thượng vị đột ngột dữ dội kèm nôn ói và phản ứng thành bụng trên rốn.",
+          "Sai: Viêm ruột thừa cấp thường đau khu trú hố chậu phải, chỉ dễ nhầm trong thể thủng dạ dày dịch chảy dọc rãnh đại tràng phải.",
+          "Sai: Loét dạ dày cấp đau âm ỉ/nóng rát thượng vị, không có hội chứng nhiễm độc hay co cứng thành bụng như gỗ."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9 & Bài 16 tr. 140): Viêm tụy cấp có bệnh cảnh đau bụng vùng thượng vị khởi phát đột ngột, dữ dội, nôn ói nhiều và đề kháng vùng trên rốn nên là chẩn đoán phân biệt hàng đầu dễ nhầm lẫn nhất với thủng ổ loét dạ dày - tá tràng."
+      },
+      {
+        id: 32,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 34",
+        isTrap: false,
+        errataNote: null,
+        question: "CHỌN CÂU SAI. Các bước hồi sức nội khoa điều trị viêm phúc mạc là:",
+        options: [
+          "Kháng sinh",
+          "Bù nước điện giải đường tĩnh mạch",
+          "Đặt sonde dạ dày",
+          "Ăn uống đủ dinh dưỡng"
+        ],
+        correctIndex: 3,
+        optionExplanations: [
+          "Sai (Bước đúng): Dùng kháng sinh phổ rộng đường tĩnh mạch sớm để kiểm soát nhiễm trùng, nhiễm độc.",
+          "Sai (Bước đúng): Truyền dịch bù nước - điện giải tích cực đường tĩnh mạch để chống sốc giảm thể tích.",
+          "Sai (Bước đúng): Đặt thông dạ dày (sonde Levin) hút dịch ứ đọng giảm chướng bụng, tránh hít sặc khi gây mê mổ.",
+          "Đúng (Câu SAI cần chọn): Bệnh nhân viêm phúc mạc phải nhịn ăn uống hoàn toàn để chuẩn bị phẫu thuật cấp cứu; nuôi dưỡng qua đường tĩnh mạch."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.7.1 Điều trị nội khoa, tr. 82): Hồi sức nội khoa trước mổ gồm bồi hoàn nước - điện giải, cung cấp năng lượng qua đường tĩnh mạch, đặt thông dạ dày giải áp và dùng kháng sinh. Bệnh nhân tuyệt đối phải nhịn ăn uống đường miệng."
+      },
+      {
+        id: 33,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 37",
+        isTrap: false,
+        errataNote: null,
+        question: "Dấu hiệu có giá trị cao nhất khi ấn bụng bệnh nhân viêm phúc mạc:",
+        options: [
+          "Co cứng (đề kháng) thành bụng",
+          "Phản ứng thành bụng",
+          "Phản ứng dội",
+          "Tất cả đúng"
+        ],
+        correctIndex: 0,
+        optionExplanations: [
+          "Đúng: Co cứng thành bụng là dấu hiệu thực thể đặc hiệu và có giá trị quyết định cao nhất của viêm phúc mạc.",
+          "Sai: Phản ứng thành bụng chỉ gợi ý ổ viêm khu trú (như viêm ruột thừa sớm, viêm túi mật cấp).",
+          "Sai: Phản ứng dội (Blumberg) dùng hỗ trợ tìm cảm ứng phúc mạc khi dấu hiệu viêm phúc mạc chưa thật rõ.",
+          "Sai: Vì mức độ giá trị chẩn đoán khác nhau, trong đó co cứng thành bụng giữ vị trí cao nhất."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 6 tr. 54 & Bài 9 Mục 9.4.1.4 tr. 78): Khi sờ nắn bụng ngoại khoa, co cứng thành bụng là triệu chứng quan trọng nhất, đặc hiệu nhất để chẩn đoán xác định viêm phúc mạc."
+      },
+      {
+        id: 34,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Gộp Câu 38 & 59",
+        isTrap: false,
+        errataNote: "Gộp từ Câu 38 và Câu 59 trong bộ đề MinMin gốc (cùng hỏi ý nghĩa của vị trí đau khởi phát đầu tiên).",
+        question: "Vị trí đau đầu tiên trong viêm phúc mạc:",
+        options: [
+          "Luôn là vị trí của nguyên nhân",
+          "Gợi ý cho chẩn đoán nguyên nhân nhiều nhất",
+          "Sẽ hết đau khi có viêm phúc mạc toàn thể",
+          "Không có ý nghĩa gì cho chẩn đoán viêm phúc mạc"
+        ],
+        correctIndex: 1,
+        optionExplanations: [
+          "Sai: Không phải 'luôn luôn' (ví dụ viêm ruột thừa ban đầu đau thượng vị/quanh rốn rồi mới khu trú hố chậu phải).",
+          "Đúng: Vị trí đau lúc đầu và nơi co cứng nhiều nhất là căn cứ lâm sàng quan trọng nhất gợi ý nguyên nhân gây VPM.",
+          "Sai: Khi chuyển sang viêm phúc mạc toàn thể, bệnh nhân đau lan khắp bụng dữ dội hơn chứ không hết đau.",
+          "Sai: Khai thác triệu chứng lúc đầu có giá trị định hướng chẩn đoán nguyên nhân rất cao trước khi mở bụng."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.6 Chẩn đoán nguyên nhân gây viêm phúc mạc, tr. 81): Chẩn đoán nguyên nhân gây viêm phúc mạc căn cứ vào: triệu chứng lúc đầu, nơi đau nhiều nhất, nơi thành bụng co cứng nhiều nhất, bệnh sử - tiền sử và cận lâm sàng."
+      },
+      {
+        id: 35,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 39",
+        isTrap: false,
+        errataNote: null,
+        question: "Kỹ thuật không nên làm khi làm sạch xoang bụng trong viêm phúc mạc:",
+        options: [
+          "Rửa bằng nước muối sinh lý 0,9%",
+          "Nước rửa thường bằng nước ấm",
+          "Rửa bằng dung dịch Betadine đậm đặc",
+          "Phá bỏ các ngóc ngách ứ đọng, không lấy hết sẽ tạo áp xe tồn lưu"
+        ],
+        correctIndex: 2,
+        optionExplanations: [
+          "Sai (Nên làm): Nước muối sinh lý NaCl 0,9% đẳng trương là dung dịch chuẩn an toàn nhất để rửa sạch xoang bụng.",
+          "Sai (Nên làm): Dùng dung dịch rửa làm ấm (khoảng 37°C) giúp tránh hạ thân nhiệt chu phẫu cho bệnh nhân.",
+          "Đúng (Không nên làm): Betadine đậm đặc gây tổn thương hóa học tế bào trung mô phúc mạc, tăng nguy cơ dính ruột và ngộ độc iod.",
+          "Sai (Nên làm): Phải hút sạch mủ, giả mạc ở các ngóc ngách (dưới hoành, rãnh đại tràng, Douglas) để ngừa áp-xe tồn lưu."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.7.2 Điều trị ngoại khoa, tr. 82 & Thực hành ngoại khoa): Làm sạch xoang bụng phải dùng lượng lớn nước muối sinh lý 0,9% ấm, lau hút sạch các hố sâu và phá bỏ các ngóc ngách giả mạc; không dùng Betadine đậm đặc vì gây hủy hoại lớp tế bào trung mô phúc mạc."
+      },
+      {
+        id: 36,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 40",
+        isTrap: false,
+        errataNote: null,
+        question: "Triệu chứng bao giờ cũng có của viêm phúc mạc là:",
+        options: [
+          "Sốt",
+          "Đau bụng",
+          "Bí trung tiện",
+          "Buồn nôn"
+        ],
+        correctIndex: 1,
+        optionExplanations: [
+          "Sai: Ở người già suy kiệt hoặc giai đoạn đầu thủng dạ dày (viêm phúc mạc hóa học), bệnh nhân có thể chưa sốt.",
+          "Đúng: Giáo trình khẳng định đau bụng là triệu chứng đầu tiên, bao giờ cũng có và là lý do đưa bệnh nhân đến viện.",
+          "Sai: Bí trung đại tiện do liệt ruột cơ năng chỉ gặp ở một số trường hợp, không phải bao giờ cũng có ngay từ đầu.",
+          "Sai: Nôn/buồn nôn thường chỉ là nôn khan và không xuất hiện ở tất cả mọi bệnh nhân."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.4.1.1 Đau bụng, tr. 78): 'Đau bụng: Là triệu chứng đầu tiên, bao giờ cũng có. Đau bụng là lý do đưa bệnh nhân đến bệnh viện.'"
+      },
+      {
+        id: 37,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 41",
+        isTrap: false,
+        errataNote: null,
+        question: "Dấu hiệu co cứng (đề kháng) thành bụng được hiểu là:",
+        options: [
+          "Co cơ thành bụng chủ ý và liên tục",
+          "Co cơ thành bụng chủ ý khi ấn bụng",
+          "Co cơ thành bụng tự động và liên tục",
+          "Co cơ thành bụng tự động (ngoài ý muốn) khi ấn bụng"
+        ],
+        correctIndex: 3,
+        optionExplanations: [
+          "Sai: Co cơ chủ ý là bệnh nhân tự gồng bụng do sợ đau hoặc lạnh tay khám, sẽ biến mất khi đánh lạc hướng.",
+          "Sai: Đề kháng/co cứng thực sự là phản xạ thần kinh tự động ngoài ý muốn của bệnh nhân, không phải chủ ý.",
+          "Sai: Co cơ liên tục như tấm ván gặp trong co cứng toàn thể muộn, còn bản chất nghiệm pháp sờ nắn là cơ co tự động tăng lên khi tay ấn.",
+          "Đúng: Là phản xạ co thắt tự động (ngoài ý muốn) của cơ thành bụng ngăn cản bàn tay thầy thuốc khi ấn sâu."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 6 tr. 54 & Bài 9 tr. 78): Co cứng/đề kháng thành bụng thực sự là phản xạ co cơ tự động, ngoài ý muốn của bệnh nhân xuất hiện hoặc tăng lên khi bàn tay thầy thuốc ấn xuống vùng phúc mạc đang bị viêm kích thích."
+      },
+      {
+        id: 38,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 43",
+        isTrap: false,
+        errataNote: null,
+        question: "Viêm phúc mạc do nguyên nhân nào mủ thường không có vi khuẩn ở giai đoạn đầu:",
+        options: [
+          "Thủng hồi tràng do thương hàn",
+          "Viêm phúc mạc mật",
+          "Áp xe gan do amip vỡ",
+          "Không có trường hợp nào"
+        ],
+        correctIndex: 2,
+        optionExplanations: [
+          "Sai: Thủng hồi tràng thương hàn đổ dịch ruột non chứa vi khuẩn Salmonella và tạp khuẩn đường ruột gây nhiễm trùng ngay.",
+          "Sai: Viêm phúc mạc mật luôn có vi khuẩn Gram âm, kỵ khí độc lực cao gây nhiễm trùng nhiễm độc nặng.",
+          "Đúng: Mủ áp-xe gan do amip (màu sô-cô-la) bản chất là mô gan hoại tử vô khuẩn, sau khi vỡ mới bội nhiễm vi khuẩn.",
+          "Sai: Vì áp-xe gan do amip vỡ có tính chất mủ vô khuẩn điển hình ở giai đoạn đầu."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.3.2.1 Áp xe gan do amip, tr. 77): 'Mủ áp xe gan do amíp thường là vô khuẩn, nhưng sau đó sẽ bị bội nhiễm.'"
+      },
+      {
+        id: 39,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 45",
+        isTrap: false,
+        errataNote: null,
+        question: "Các bước điều trị ngoại khoa viêm phúc mạc là, CHỌN CÂU SAI:",
+        options: [
+          "Rửa bụng bằng nước muối sinh lý",
+          "Đổ kháng sinh vào ổ bụng",
+          "Giải quyết nguyên nhân",
+          "Dẫn lưu ổ bụng"
+        ],
+        correctIndex: 1,
+        optionExplanations: [
+          "Sai (Bước đúng): Làm sạch xoang bụng bằng rửa nước muối sinh lý ấm và hút sạch mủ, giả mạc.",
+          "Đúng (Câu SAI cần chọn): Không đổ bột/dung dịch kháng sinh trực tiếp vào ổ bụng vì gây kích ứng hóa học và dính ruột; kháng sinh dùng đường toàn thân.",
+          "Sai (Bước đúng): Loại bỏ nguyên nhân gây viêm phúc mạc (cắt ruột thừa, khâu lỗ thủng dạ dày...) là bước quan trọng nhất.",
+          "Sai (Bước đúng): Đặt ống dẫn lưu tại các vùng thấp (Douglas, dưới gan, hố chậu) để thoát dịch tồn đọng sau mổ."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.7.2 Điều trị ngoại khoa, tr. 82): Điều trị ngoại khoa gồm 3 bước: (1) Loại bỏ nguyên nhân của viêm phúc mạc; (2) Làm sạch xoang bụng (bằng nước muối sinh lý); (3) Dẫn lưu ổ bụng. Kháng sinh phải dùng đường tĩnh mạch toàn thân, không đổ trực tiếp vào ổ bụng."
+      },
+      {
+        id: 40,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 46",
+        isTrap: false,
+        errataNote: null,
+        question: "Nguyên nhân gây viêm phúc mạc sau mổ, CHỌN CÂU SAI:",
+        options: [
+          "Bóc tách cơ quan trong ổ bụng",
+          "Nhiễm khuẩn ngay trong lúc mổ",
+          "Không lấy hết chất bẩn trong khi mổ viêm phúc mạc",
+          "Rò, xì miệng nối"
+        ],
+        correctIndex: 0,
+        optionExplanations: [
+          "Đúng (Câu SAI cần chọn): Thao tác bóc tách cơ quan đúng kỹ thuật, vô trùng là bước phẫu thuật bình thường, không gây viêm phúc mạc.",
+          "Sai (Nguyên nhân đúng): Vi phạm vô trùng gây nhiễm khuẩn ngay trong lúc mổ là một trong 3 nguyên nhân được nêu.",
+          "Sai (Nguyên nhân đúng): Để sót mủ, máu, chất bẩn trong xoang bụng gây tái phát/tiếp diễn viêm phúc mạc sau mổ.",
+          "Sai (Nguyên nhân đúng): Bục, rò hay xì đường khâu miệng nối ống tiêu hóa là nguyên nhân thường gặp và nguy hiểm nhất."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.3.5 Phẫu thuật trong xoang bụng, tr. 77–78): Ba nguyên nhân gây viêm phúc mạc sau mổ gồm vi phạm khâu vô trùng lúc mổ, để sót dị vật/mủ/máu/chất bẩn trong xoang bụng và bục hay xì đường khâu (miệng nối)."
+      },
+      {
+        id: 41,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 47",
+        isTrap: false,
+        errataNote: null,
+        question: "Nguyên tắc khi chẩn đoán viêm phúc mạc, CHỌN CÂU SAI:",
+        options: [
+          "X-quang bụng có hơi dưới hoành chỉ điểm nguyên nhân",
+          "Chọc dò không ra dịch ta có thể loại trừ chẩn đoán viêm phúc mạc",
+          "Không nên mất quá nhiều thời gian đi tìm nguyên nhân",
+          "Vị trí đau khởi đầu và vùng đau nhiều nhất gợi ý cho chẩn đoán nguyên nhân"
+        ],
+        correctIndex: 1,
+        optionExplanations: [
+          "Sai (Nguyên tắc đúng): Liềm hơi dưới hoành trên X quang bụng đứng chỉ điểm nguyên nhân thủng tạng rỗng đường tiêu hóa.",
+          "Đúng (Câu SAI cần chọn): Chọc dò âm tính (không ra dịch) tuyệt đối không được loại trừ chẩn đoán vì dịch có thể ít hoặc khu trú.",
+          "Sai (Nguyên tắc đúng): Khi đã xác định viêm phúc mạc cần mổ cấp cứu sớm, không trì hoãn quá lâu chỉ để tìm bằng được nguyên nhân.",
+          "Sai (Nguyên tắc đúng): Nơi đau khởi phát và vùng co cứng nhiều nhất giúp định hướng vị trí mở bụng tiếp cận nguyên nhân."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 6 tr. 58, Bài 9 tr. 80–81 & Bài 11 tr. 99): Chọc dò ổ bụng chỉ có giá trị khi dương tính (hút ra mủ, máu, dịch tiêu hóa); khi chọc dò âm tính (không ra dịch) tuyệt đối không được loại trừ viêm phúc mạc."
+      },
+      {
+        id: 42,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 48",
+        isTrap: false,
+        errataNote: null,
+        question: "Đặc điểm cấu tạo và sinh lý bệnh của phúc mạc:",
+        options: [
+          "Là một màng có diện tích tương đương diện tích da",
+          "Có khả năng trao đổi chất rất hiệu quả",
+          "Khi bị viêm phúc mạc, mất nước tương đương với phỏng có diện tích 80%",
+          "Tất cả đều đúng"
+        ],
+        correctIndex: 3,
+        optionExplanations: [
+          "Sai (Chưa đủ): Phúc mạc là màng thanh mạc rộng lớn với diện tích khoảng 1,7–2 m², tương đương diện tích da cơ thể.",
+          "Sai (Chưa đủ): Phúc mạc hoạt động như màng bán thấm trao đổi nước, điện giải và hấp thu dịch rất mạnh.",
+          "Sai (Chưa đủ): Khi viêm toàn bộ diện tích phúc mạc, lượng dịch thoát vào khoang thứ ba tương đương bỏng rộng 80% diện tích da.",
+          "Đúng: Cả 3 đặc điểm về diện tích giải phẫu, khả năng trao đổi chất và mức độ mất dịch khi viêm đều chính xác."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.1 Sinh lý lá phúc mạc, tr. 74): Phúc mạc có diện tích rất rộng (tương đương diện tích da cơ thể), khả năng hấp thu và trao đổi chất mạnh mẽ. Khi bị viêm toàn thể, tình trạng thoát dịch gây mất nước và điện giải nặng nề tương đương một trường hợp bỏng diện tích 80%."
+      },
+      {
+        id: 43,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 49",
+        isTrap: false,
+        errataNote: null,
+        question: "Điều trị ngoại khoa viêm phúc mạc cần phải thực hiện:",
+        options: [
+          "Giải quyết nguyên nhân, rửa bụng",
+          "Rửa bụng, dẫn lưu",
+          "Giải quyết nguyên nhân, dẫn lưu",
+          "Giải quyết nguyên nhân, rửa bụng, dẫn lưu ổ bụng"
+        ],
+        correctIndex: 3,
+        optionExplanations: [
+          "Sai (Thiếu bước): Nếu không dẫn lưu ổ bụng, dịch tiết và vi khuẩn còn sót lại sẽ tạo áp-xe tồn lưu sau mổ.",
+          "Sai (Thiếu bước): Nếu không giải quyết nguyên nhân (khâu lỗ thủng, cắt ruột thừa), dịch bẩn tiếp tục tràn vào ổ bụng.",
+          "Sai (Thiếu bước): Bỏ qua bước rửa sạch xoang bụng sẽ để lại nhiều giả mạc, máu và mủ gây nhiễm độc kéo dài.",
+          "Đúng: Tam giác nguyên tắc mổ viêm phúc mạc đầy đủ gồm 3 bước: Giải quyết nguyên nhân + Rửa sạch xoang bụng + Dẫn lưu ổ bụng."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.7.2 Điều trị ngoại khoa, tr. 82): Điều trị ngoại khoa viêm phúc mạc bao gồm đầy đủ 3 bước: (1) Loại bỏ nguyên nhân của viêm phúc mạc; (2) Làm sạch xoang bụng; (3) Dẫn lưu ổ bụng."
+      },
+      {
+        id: 44,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 51",
+        isTrap: false,
+        errataNote: null,
+        question: "Rối loạn điện giải thường gặp trong viêm phúc mạc:",
+        options: [
+          "Tăng natri huyết, giảm kali huyết",
+          "Tăng natri huyết, tăng kali huyết",
+          "Giảm natri huyết, tăng kali huyết",
+          "Giảm natri huyết, giảm kali huyết"
+        ],
+        correctIndex: 3,
+        optionExplanations: [
+          "Sai: Dịch thoát vào lòng ruột (liệt ruột) và xoang phúc mạc kéo theo cả ion Natri nên Natri máu giảm chứ không tăng.",
+          "Sai: Bệnh nhân nôn ói, hút sonde dạ dày và ứ đọng dịch ruột làm mất cả Natri và Kali.",
+          "Sai: Ở giai đoạn chưa suy thận vô niệu nặng, mất dịch tiêu hóa gây giảm Kali máu chứ không tăng Kali máu.",
+          "Đúng: Thoát dịch vào khoang thứ ba, nôn ói và liệt ruột gây mất nước kèm giảm Natri huyết và giảm Kali huyết."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.4.2 & 9.7.1, tr. 79–82): Do hiện tượng thoát dịch đẳng trương vào xoang phúc mạc, liệt ruột ứ đọng dịch trong lòng ruột và nôn ói, bệnh nhân viêm phúc mạc thường bị mất nước kèm rối loạn điện giải điển hình là giảm natri huyết và giảm kali huyết."
+      },
+      {
+        id: 45,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 52",
+        isTrap: false,
+        errataNote: null,
+        question: "Đau bụng trong viêm phúc mạc là:",
+        options: [
+          "Đau quanh rốn",
+          "Đau thành từng cơn dữ dội",
+          "Đau liên tục, bệnh nhân không dám ho hoặc cử động mạnh",
+          "Đau âm ỉ nhè nhẹ"
+        ],
+        correctIndex: 2,
+        optionExplanations: [
+          "Sai: Đau quanh rốn mơ hồ là đau tạng thuần túy (giai đoạn đầu viêm ruột thừa hoặc tắc ruột non), chưa phải viêm phúc mạc.",
+          "Sai: Đau thành từng cơn dữ dội (đau quặn) là triệu chứng đặc trưng của tắc ruột cơ học.",
+          "Đúng: Kích thích lá phúc mạc thành gây đau liên tục, tăng vọt khi ho, thở sâu hoặc xoay trở khiến bệnh nhân nằm im.",
+          "Sai: Đau âm ỉ nhè nhẹ thường gặp trong bệnh lý mạn tính, không phù hợp bệnh cảnh cấp cứu của viêm phúc mạc."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9 Mục 9.4.1.1 tr. 78 & Bài 14 Mục 14.1.1 tr. 120): Khi ổ viêm làm tổn thương phúc mạc, cơn đau mang tính chất đau liên tục và tăng lên rõ rệt khi đi lại, ho hoặc hít thở sâu, buộc bệnh nhân phải nằm yên một chỗ."
+      },
+      {
+        id: 46,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 53",
+        isTrap: false,
+        errataNote: null,
+        question: "Nhóm cận lâm sàng nào sau đây giúp chẩn đoán xác định viêm ruột thừa:",
+        options: [
+          "Xét nghiệm bạch cầu, công thức bạch cầu và đo điện tim",
+          "Xét nghiệm bạch cầu, xét nghiệm nước tiểu và siêu âm bụng",
+          "Xét nghiệm bạch cầu, công thức bạch cầu và siêu âm bụng",
+          "Xét nghiệm bạch cầu, xét nghiệm nước tiểu và X quang phổi"
+        ],
+        correctIndex: 2,
+        optionExplanations: [
+          "Sai: Đo điện tim (ECG) chỉ dùng để đánh giá sức khỏe tim mạch trước mổ, không giúp chẩn đoán viêm ruột thừa.",
+          "Sai: Xét nghiệm nước tiểu dùng để chẩn đoán phân biệt với sỏi niệu quản/nhiễm trùng tiểu, không chẩn đoán xác định ruột thừa.",
+          "Đúng: Giáo trình nêu rõ xét nghiệm số lượng bạch cầu, công thức bạch cầu cùng siêu âm bụng hỗ trợ chẩn đoán viêm ruột thừa.",
+          "Sai: X quang phổi thẳng dùng đánh giá hô hấp trước phẫu thuật, không có giá trị chẩn đoán viêm ruột thừa."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 1, Bệnh án ngoại khoa, tr. 3–4): 'Xét nghiệm số lượng bạch cầu và công thức bạch cầu, cùng với siêu âm bụng sẽ hỗ trợ chẩn đoán [viêm ruột thừa]; còn xét nghiệm đông cầm máu hay đo ECG hoặc chụp X quang ngực có giá trị đánh giá sức khỏe của bệnh nhân trước mổ.'"
+      },
+      {
+        id: 47,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Gộp Câu 55 & 56",
+        isTrap: false,
+        errataNote: "Gộp từ Câu 55 và Câu 56 trong bộ đề MinMin gốc (chỉ thay đổi thứ tự phương án).",
+        question: "Tính chất sinh lý không phải là tính chất chính của lá phúc mạc:",
+        options: [
+          "Điều hòa thân nhiệt",
+          "Tiết dịch",
+          "Bảo vệ (mạc nối chống nhiễm trùng)",
+          "Trao đổi chất"
+        ],
+        correctIndex: 0,
+        optionExplanations: [
+          "Đúng (Không phải tính chất của phúc mạc): Điều hòa thân nhiệt là chức năng của da, hệ mạch ngoại biên và trung tâm hạ đồi.",
+          "Sai (Là tính chất sinh lý): Phúc mạc tiết dịch thanh mạc giúp bôi trơn giảm ma sát giữa các tạng trong ổ bụng.",
+          "Sai (Là tính chất sinh lý): Phúc mạc có chức năng bảo vệ, thực bào và khu trú ổ viêm nhờ mạc nối lớn.",
+          "Sai (Là tính chất sinh lý): Phúc mạc đóng vai trò màng bán thấm hấp thu và trao đổi chất rất mạnh mẽ."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.1 Sinh lý lá phúc mạc, tr. 74): Các chức năng sinh lý chính của phúc mạc gồm chức năng cơ học (treo tạng, tiết dịch giảm ma sát), chức năng bảo vệ (thực bào, khu trú nhiễm trùng) và chức năng hấp thu - trao đổi chất. Phúc mạc không có chức năng điều hòa thân nhiệt."
+      },
+      {
+        id: 48,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 58",
+        isTrap: false,
+        errataNote: null,
+        question: "CHỌN CÂU SAI. Chọc dò ổ phúc mạc khi có chấn thương bụng kín dùng để:",
+        options: [
+          "Phát hiện máu không đông",
+          "Phát hiện hơi tự do ở bụng",
+          "Phát hiện dịch tiêu hóa",
+          "Phát hiện nước tiểu"
+        ],
+        correctIndex: 1,
+        optionExplanations: [
+          "Sai (Phát hiện được): Hút ra máu không đông là bằng chứng vàng của chảy máu trong ổ bụng do vỡ tạng đặc.",
+          "Đúng (Câu SAI cần chọn): Hơi tự do trong ổ bụng được phát hiện qua X quang bụng đứng hoặc CT scan, không dùng chọc dò bằng kim.",
+          "Sai (Phát hiện được): Chọc dò có thể hút ra dịch tiêu hóa/dịch mật khi có vỡ tạng rỗng trong phúc mạc.",
+          "Sai (Phát hiện được): Chọc dò hút ra nước tiểu gợi ý vỡ bàng quang trong phúc mạc."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 6 Mục 6.4.6 tr. 58 & Bài 11 tr. 99): Chọc dò ổ bụng dùng kim hút dịch ở vùng thấp hoặc túi cùng Douglas để phát hiện máu không đông, mủ, dịch tiêu hóa hoặc nước tiểu. Chọc dò không dùng để phát hiện hơi tự do (phải chụp X quang hoặc CT)."
+      },
+      {
+        id: 49,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 60",
+        isTrap: false,
+        errataNote: null,
+        question: "Đặc điểm viêm phúc mạc sau mổ:",
+        options: [
+          "Thường chẩn đoán sớm do bệnh nhân sau mổ được theo dõi cẩn thận",
+          "Chỉ xảy ra khi phẫu thuật có khâu nối ống tiêu hóa",
+          "Chẩn đoán trễ do tình trạng đau sau mổ và được dùng thuốc giảm đau liên tục",
+          "Chẩn đoán trễ do vi khuẩn cần thời gian để gây bệnh"
+        ],
+        correctIndex: 2,
+        optionExplanations: [
+          "Sai: Thực tế lâm sàng viêm phúc mạc sau mổ rất khó chẩn đoán và thường bị phát hiện trễ.",
+          "Sai: Có thể xảy ra sau bất kỳ phẫu thuật trong xoang bụng nào (do sót dị vật, máu mủ, vi phạm vô trùng), không chỉ khâu nối ruột.",
+          "Đúng: Đau vết mổ sẵn có, thuốc giảm đau sau mổ và tâm lý ngại mổ lại của phẫu thuật viên làm chẩn đoán bị chậm trễ.",
+          "Sai: Nguyên nhân chậm trễ là do triệu chứng lâm sàng bị che lấp và tâm lý thầy thuốc, không phải do vi khuẩn ủ bệnh lâu."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.3.5 Phẫu thuật trong xoang bụng, tr. 77): 'Viêm phúc mạc sau mổ là loại viêm phúc mạc khó chẩn đoán và thường bị phát hiện trễ do bệnh nhân còn đau sau mổ, thường được dùng thuốc giảm đau liên tục và một phần do tâm lý phẫu thuật viên ngần ngại can thiệp lại.'"
+      },
+      {
+        id: 50,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 61",
+        isTrap: false,
+        errataNote: null,
+        question: "Yếu tố dùng để phân loại viêm phúc mạc:",
+        options: [
+          "Tác nhân",
+          "Diễn biến",
+          "Mức độ lan tràn",
+          "Tất cả đều đúng"
+        ],
+        correctIndex: 3,
+        optionExplanations: [
+          "Sai (Chưa đủ): Theo tác nhân có VPM vi trùng sinh mủ, lao, nấm, ký sinh trùng, hóa chất (mật, dịch vị)...",
+          "Sai (Chưa đủ): Theo diễn biến lâm sàng chia thành viêm phúc mạc cấp tính và viêm phúc mạc mạn tính.",
+          "Sai (Chưa đủ): Theo mức độ lan tràn chia thành viêm phúc mạc khu trú và viêm phúc mạc toàn thể.",
+          "Đúng: Tất cả các tiêu chí về tác nhân, diễn tiến, nguồn gốc (nguyên phát/thứ phát) và mức độ lan tràn đều dùng để phân loại."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Đại cương & Mục tiêu bài học, tr. 74): Viêm phúc mạc được phân loại dựa trên nhiều yếu tố: theo tác nhân gây bệnh (vi trùng, hóa chất, vật lạ), theo diễn tiến (cấp tính hay mạn tính), theo nguồn gốc (nguyên phát hay thứ phát) và theo mức độ lan tràn (khu trú hay lan tỏa/toàn thể)."
+      },
+      {
+        id: 51,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 62",
+        isTrap: false,
+        errataNote: null,
+        question: "Trong các loại viêm phúc mạc sau đây, viêm phúc mạc hóa học là:",
+        options: [
+          "Viêm phúc mạc mật",
+          "Viêm phúc mạc do viêm ruột thừa",
+          "Viêm phúc mạc lao",
+          "Viêm phúc mạc do thủng đại tràng"
+        ],
+        correctIndex: 0,
+        optionExplanations: [
+          "Đúng: Dịch mật (cũng như dịch vị, dịch tụy) là tác nhân hóa chất kích thích mạnh lá phúc mạc gây viêm phúc mạc hóa học.",
+          "Sai: Viêm phúc mạc do viêm ruột thừa vỡ là viêm phúc mạc nhiễm khuẩn do vi trùng sinh mủ đường ruột.",
+          "Sai: Viêm phúc mạc lao là viêm phúc mạc mạn tính do trực khuẩn lao (Mycobacterium tuberculosis).",
+          "Sai: Thủng đại tràng đổ phân và vi khuẩn yếm khí vào ổ bụng gây viêm phúc mạc nhiễm trùng phân rất nặng."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Đại cương, tr. 74): Giáo trình liệt kê rõ các tác nhân hóa chất gây viêm phúc mạc gồm dịch vị, dịch mật (viêm phúc mạc mật, thấm mật phúc mạc) và dịch tụy."
+      },
+      {
+        id: 52,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 63",
+        isTrap: false,
+        errataNote: null,
+        question: "Nguyên nhân thường gặp nhất gây viêm phúc mạc là:",
+        options: [
+          "Bệnh lý ngoại khoa đường tiêu hóa",
+          "Bệnh lý đường mật",
+          "Bệnh lý phụ khoa",
+          "Bệnh xơ gan"
+        ],
+        correctIndex: 0,
+        optionExplanations: [
+          "Đúng: Các bệnh lý ngoại khoa đường tiêu hóa (đứng đầu là viêm ruột thừa vỡ, tiếp đến thủng dạ dày - tá tràng) chiếm đa số.",
+          "Sai: Bệnh lý đường mật (thấm mật phúc mạc, viêm phúc mạc mật) ít gặp hơn nhiều so với bệnh lý ống tiêu hóa.",
+          "Sai: Bệnh lý phụ khoa (áp-xe phần phụ vỡ, thủng tử cung) chiếm tỷ lệ thấp hơn đường tiêu hóa.",
+          "Sai: Bệnh xơ gan gây viêm phúc mạc nguyên phát (nhiễm trùng dịch báng), chiếm tỷ lệ nhỏ trong ngoại khoa."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Đại cương tr. 74 & Mục 9.3.1 tr. 76): Phần lớn viêm phúc mạc ngoại khoa là viêm phúc mạc thứ phát xuất phát từ một ổ nhiễm trùng hoặc thủng của đường tiêu hóa (hay gặp nhất là viêm ruột thừa vỡ và thủng dạ dày - tá tràng)."
+      },
+      {
+        id: 53,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 64",
+        isTrap: false,
+        errataNote: null,
+        question: "Viêm phúc mạc toàn bộ (toàn thể) có đặc điểm là:",
+        options: [
+          "Có mủ/dịch bẩn lan tràn khắp ổ bụng",
+          "Có mủ tập trung ở một hốc",
+          "Hay gặp ở bệnh nhân xơ gan",
+          "Chỉ có tổn thương ở đại tràng"
+        ],
+        correctIndex: 0,
+        optionExplanations: [
+          "Đúng: Khi cơ thể không khu trú được ổ nhiễm trùng, dịch bẩn và mủ lan tràn tự do khắp toàn bộ xoang phúc mạc.",
+          "Sai: Mủ tập trung ở một hốc/vùng được cơ quan lân cận bao bọc là đặc điểm của viêm phúc mạc khu trú (áp-xe).",
+          "Sai: Viêm phúc mạc ở bệnh nhân xơ gan thường là viêm phúc mạc nguyên phát (nhiễm trùng dịch báng).",
+          "Sai: Viêm phúc mạc toàn thể có thể xuất phát từ nhiều tạng (ruột thừa, dạ dày, ruột non, đường mật...), không chỉ đại tràng."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.3.1.1, tr. 76): Viêm phúc mạc toàn thể xảy ra khi mủ và dịch nhiễm khuẩn từ ổ tổn thương không được khu trú lại mà lan tràn tự do khắp cả ổ bụng."
+      },
+      {
+        id: 54,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 65",
+        isTrap: false,
+        errataNote: null,
+        question: "Sự hiện diện của yếu tố trong xoang bụng gây nên viêm phúc mạc, NGOẠI TRỪ:",
+        options: [
+          "Dịch tụy",
+          "Dịch vị",
+          "Dịch mật",
+          "Khí tự do"
+        ],
+        correctIndex: 3,
+        optionExplanations: [
+          "Sai (Gây VPM): Dịch tụy chứa các men tiêu đạm/mỡ hoạt hóa gây viêm phúc mạc hóa học và hoại tử mỡ rất nặng.",
+          "Sai (Gây VPM): Dịch vị có độ acid cao kích thích bỏng hóa học lá phúc mạc dữ dội ngay khi thủng dạ dày.",
+          "Sai (Gây VPM): Dịch mật thấm hoặc tràn vào xoang bụng gây thấm mật phúc mạc và viêm phúc mạc mật.",
+          "Đúng (Yếu tố NGOẠI TRỪ): Khí tự do đơn thuần (như bơm hơi CO2 khi mổ nội soi) không gây viêm phúc mạc; chính dịch tiêu hóa và vi khuẩn đi kèm mới gây viêm."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Đại cương, tr. 74): Các tác nhân hóa chất gây viêm phúc mạc gồm dịch vị, dịch mật, dịch tụy... Khí tự do (ví dụ khí bơm ổ bụng trong phẫu thuật nội soi) bản thân nó không gây viêm phúc mạc."
+      },
+      {
+        id: 55,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 67",
+        isTrap: false,
+        errataNote: null,
+        question: "Trên thực tế lâm sàng, cách phân loại viêm phúc mạc nào sau đây được áp dụng thường xuyên nhất:",
+        options: [
+          "Nguyên phát hay thứ phát",
+          "Nhiễm trùng hay không nhiễm trùng",
+          "Khu trú hay toàn diện",
+          "Cấp tính, bán cấp hay mạn tính"
+        ],
+        correctIndex: 0,
+        optionExplanations: [
+          "Đúng: Phân loại nguyên phát hay thứ phát quyết định thái độ điều trị cốt lõi (điều trị nội khoa vs phẫu thuật cấp cứu).",
+          "Sai: Ít dùng làm tiêu chí phân loại thực hành chính vì hầu hết VPM hóa học sau đó đều nhanh chóng bội nhiễm.",
+          "Sai: Khu trú hay toàn thể chỉ đánh giá phạm vi lan rộng, không quyết định bản chất chỉ định mổ cấp cứu như nguyên phát/thứ phát.",
+          "Sai: Phân loại theo diễn tiến thời gian ít có giá trị định hướng xử trí bằng phân loại nguyên phát hay thứ phát."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Đại cương, tr. 74): Trên thực tế lâm sàng, phân loại viêm phúc mạc nguyên phát (điều trị nội khoa) hay viêm phúc mạc thứ phát (bắt buộc can thiệp ngoại khoa loại bỏ nguyên nhân) được áp dụng thường xuyên nhất vì quyết định trực tiếp hướng xử trí."
+      },
+      {
+        id: 56,
+        category: "minmin",
+        sourceLabel: "MinMin gốc • Câu 68",
+        isTrap: false,
+        errataNote: null,
+        question: "Chẩn đoán viêm phúc mạc khó khăn trong tình huống, NGOẠI TRỪ:",
+        options: [
+          "Bệnh nhi",
+          "Phụ nữ mới sanh",
+          "Bệnh nhân mới mổ",
+          "Bệnh nhân có cơ thành bụng rắn"
+        ],
+        correctIndex: 3,
+        optionExplanations: [
+          "Sai (Khó chẩn đoán): Trẻ em khai thác bệnh sử khó và thành bụng mỏng yếu nên dấu co cứng không điển hình.",
+          "Sai (Khó chẩn đoán): Phụ nữ mới sanh thành bụng nhão, giãn yếu làm che mờ dấu hiệu co cứng thành bụng.",
+          "Sai (Khó chẩn đoán): Bệnh nhân mới mổ còn đau vết mổ và đang dùng thuốc giảm đau liên tục nên dễ bỏ sót.",
+          "Đúng (Tình huống NGOẠI TRỪ): Bệnh nhân trẻ khỏe có cơ thành bụng rắn chắc sẽ bộc lộ dấu hiệu co cứng thành bụng và bụng không thở rất rõ ràng."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.3.5 tr. 77, Mục 9.4.1.4 tr. 78 & Mục 9.6 tr. 81): Chẩn đoán viêm phúc mạc khó khăn ở trẻ em, người già, phụ nữ mới sanh (thành bụng yếu) và bệnh nhân sau mổ (do đau vết mổ và dùng giảm đau). Ngược lại, người có cơ thành bụng rắn chắc sẽ bộc lộ triệu chứng co cứng rất rõ."
+      },
+
+      /* 10 TEXTBOOK-COVERAGE SUPPLEMENT QUESTIONS (57..66) */
+      {
+        id: 57,
+        category: "supplement",
+        sourceLabel: "Phủ giáo trình • Bổ sung 1",
+        isTrap: false,
+        errataNote: null,
+        question: "Về chức năng bảo vệ của phúc mạc, cơ chế nào làm dịch trong xoang phúc mạc tích tụ tại vùng dưới cơ hoành?",
+        options: [
+          "Trọng lực tự nhiên",
+          "Sức hút của vùng dưới hoành trong mỗi nhịp thở",
+          "Nhu động của các quai ruột non",
+          "Áp lực tĩnh mạch cửa tăng cao"
+        ],
+        correctIndex: 1,
+        optionExplanations: [
+          "Sai: Ở tư thế nằm hoặc đứng, trọng lực kéo dịch xuống vùng thấp (túi cùng Douglas), ngược chiều lên cơ hoành.",
+          "Đúng: Cử động của cơ hoành trong quá trình hô hấp tạo chênh lệch áp lực hút dịch và vi khuẩn lên vùng dưới hoành.",
+          "Sai: Nhu động ruột chỉ đẩy chất chứa trong lòng ống tiêu hóa, không tạo lực hút dịch tự do lên dưới hoành.",
+          "Sai: Tăng áp lực tĩnh mạch cửa gây thoát dịch báng vào ổ bụng chứ không tạo cơ chế hút dịch dưới hoành."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.1.2 Chức năng bảo vệ tr. 74 & Mục 9.2.2 tr. 75): Cử động hô hấp của cơ hoành tạo ra sức hút do chênh lệch áp lực, dồn đẩy dịch trong xoang phúc mạc (chứa vi khuẩn) tích tụ lên vùng dưới cơ hoành — nơi có mạng lưới bạch huyết phong phú nhất."
+      },
+      {
+        id: 58,
+        category: "supplement",
+        sourceLabel: "Phủ giáo trình • Bổ sung 2",
+        isTrap: false,
+        errataNote: null,
+        question: "Khi phúc mạc bị viêm kích thích làm hao tổn tế bào trung mô phủ, thời gian trung bình để các tế bào kề cận di chuyển đến bổ sung lành sẹo (không gây dính) là:",
+        options: [
+          "12 – 24 giờ",
+          "3 – 5 ngày",
+          "7 – 10 ngày",
+          "2 – 3 tuần"
+        ],
+        correctIndex: 1,
+        optionExplanations: [
+          "Sai: 12 – 24 giờ là giai đoạn phản ứng viêm tiết dịch và thâm nhiễm bạch cầu, chưa hoàn tất tái tạo trung mô.",
+          "Đúng: Tế bào trung mô ở vùng kề cận di chuyển đến bổ sung bề mặt phúc mạc trong trung bình 3 – 5 ngày mà không gây dính.",
+          "Sai: 7 – 10 ngày là thời gian cắt chỉ da thành bụng hoặc thời điểm thủng hồi tràng do thương hàn.",
+          "Sai: 2 – 3 tuần là thời gian hình thành bao xơ dày đặc tạo ổ áp-xe khu trú hoặc dính ruột cơ học."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.2.1 Lành sẹo và tạo dính, tr. 75): 'Khi bị viêm, kích thích, PM đều bị hao tổn tế bào trung mô phủ, nhưng đồng thời, cũng được bổ sung ngay trong vài ngày (trung bình 3–5 ngày), bằng cách di chuyển các tế bào ở kề cận đến, quá trình này không gây dính trong ổ bụng.'"
+      },
+      {
+        id: 59,
+        category: "supplement",
+        sourceLabel: "Phủ giáo trình • Bổ sung 3",
+        isTrap: false,
+        errataNote: null,
+        question: "Trong cơ chế làm sạch vi khuẩn cơ học ở vùng dưới hoành, các lỗ mở của lớp tế bào trung mô lá phúc mạc giãn rộng đến kích thước bao nhiêu để vi khuẩn (1 – 3 µm) đi vào hệ bạch huyết?",
+        options: [
+          "2 – 4 µm",
+          "4 – 6 µm",
+          "8 – 12 µm",
+          "15 – 20 µm"
+        ],
+        correctIndex: 2,
+        optionExplanations: [
+          "Sai: Kích thước 2 – 4 µm quá nhỏ, không đủ để hồng cầu và vi khuẩn 1 – 3 µm đi qua dễ dàng.",
+          "Sai: 4 – 6 µm không đúng thông số giải phẫu sinh lý bệnh được ghi nhận trong giáo trình.",
+          "Đúng: Các lỗ mở trung mô lá phúc mạc dưới hoành giãn rộng đến 8 – 12 µm giúp vi khuẩn và hồng cầu vào hệ bạch huyết.",
+          "Sai: 15 – 20 µm vượt quá kích thước giãn mở sinh lý của các khe gian bào trung mô phúc mạc."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.2.2 Phản ứng của cơ thể trong viêm phúc mạc, tr. 75): Vi khuẩn (1–3 µm) và hồng cầu đi qua các lỗ mở của lớp tế bào trung mô lá phúc mạc đã bị mở rộng (8–12 µm) ở vùng dưới hoành để vào hệ bạch huyết rồi đổ về tĩnh mạch dưới đòn qua ống ngực, giải thích vì sao bệnh nhân nhanh chóng bị nhiễm trùng huyết nặng."
+      },
+      {
+        id: 60,
+        category: "supplement",
+        sourceLabel: "Phủ giáo trình • Bổ sung 4",
+        isTrap: false,
+        errataNote: null,
+        question: "Rối loạn chức năng gan đi kèm trong viêm phúc mạc (đôi khi gây viêm gan cấp nặng) chủ yếu do nguyên nhân nào sau đây?",
+        options: [
+          "Tắc nghẽn cơ học ống mật chủ",
+          "Sự phóng thích các cytokinin (IL-I, IL-II...) trong quá trình thực bào gây độc cho gan",
+          "Giảm áp lực tĩnh mạch cửa đột ngột",
+          "Thiếu hụt vitamin K và các yếu tố đông máu"
+        ],
+        correctIndex: 1,
+        optionExplanations: [
+          "Sai: Viêm phúc mạc không gây tắc nghẽn cơ học ống mật chủ trừ khi nguyên nhân gốc là sỏi hoặc u đường mật.",
+          "Đúng: Đại thực bào phóng thích các cytokinin (IL-I, IL-II...) vào tuần hoàn cửa gây độc trực tiếp tế bào gan.",
+          "Sai: Áp lực tĩnh mạch cửa không giảm đột ngột gây viêm gan cấp trong cơ chế bệnh sinh của viêm phúc mạc.",
+          "Sai: Giảm yếu tố đông máu là hậu quả của suy chức năng gan chứ không phải nguyên nhân khởi phát tổn thương gan."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.2.2 Phản ứng của cơ thể trong viêm phúc mạc, tr. 75): 'Rối loạn chức năng gan thường đi kèm theo với tình trạng viêm phúc mạc, gây ra bởi sự phóng thích cytokinin (IL-I, IL-II...) trong quá trình thực bào, các chất này có tác dụng độc cho gan, đôi khi có thể gây viêm gan cấp, nặng.'"
+      },
+      {
+        id: 61,
+        category: "supplement",
+        sourceLabel: "Phủ giáo trình • Bổ sung 5",
+        isTrap: false,
+        errataNote: null,
+        question: "Trong viêm phúc mạc thứ phát từ đường tiêu hóa, vi khuẩn nào thường gây viêm phúc mạc toàn thể nặng và vi khuẩn nào thường gây áp-xe trong xoang bụng?",
+        options: [
+          "E. coli gây viêm phúc mạc toàn thể nặng; Bacteroides fragilis gây áp-xe",
+          "Bacteroides fragilis gây viêm phúc mạc toàn thể nặng; E. coli gây áp-xe",
+          "Staphylococcus aureus gây viêm phúc mạc toàn thể; Streptococcus gây áp-xe",
+          "Clostridium perfringens gây viêm phúc mạc toàn thể; Klebsiella gây áp-xe"
+        ],
+        correctIndex: 0,
+        optionExplanations: [
+          "Đúng: E. coli (hiếu khí) thường gây VPM toàn thể nặng; Bacteroides fragilis (kỵ khí) thường tạo các ổ áp-xe xoang bụng.",
+          "Sai: Bị đảo ngược vai trò bệnh sinh giữa E. coli và Bacteroides fragilis so với giáo trình.",
+          "Sai: Tụ cầu vàng và liên cầu không phải hai tác nhân đại diện cho cơ chế này của ống tiêu hóa.",
+          "Sai: Clostridium perfringens gây hoại thư sinh hơi, không phải cặp vi khuẩn đặc trưng nêu trong mục 9.2.3."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.2.3 Các yếu tố ảnh hưởng, tr. 76): Vi khuẩn Gram âm hiếu khí chiếm ưu thế ở đoạn trên và Gram âm yếm khí chiếm ưu thế ở đoạn thấp ống tiêu hóa; trong đó 'E. coli thường gây ra viêm phúc mạc toàn thể, nặng; trong khi Bacteroides fragilis thường gây ra áp xe trong xoang bụng.'"
+      },
+      {
+        id: 62,
+        category: "supplement",
+        sourceLabel: "Phủ giáo trình • Bổ sung 6",
+        isTrap: false,
+        errataNote: null,
+        question: "Thủng hồi tràng do bệnh thương hàn gây viêm phúc mạc thường xảy ra vào thời điểm và vị trí giải phẫu nào?",
+        options: [
+          "Ngày thứ 2 – thứ 3 của bệnh, tại góc hồi manh tràng",
+          "Ngày thứ 7 – thứ 10 của bệnh, tại các mảng Peyer của hồi tràng",
+          "Tuần thứ 3 của bệnh, tại túi thừa Meckel",
+          "Ngày thứ 5 – thứ 6 của bệnh, tại bờ mạc treo hỗng tràng"
+        ],
+        correctIndex: 1,
+        optionExplanations: [
+          "Sai: Ngày thứ 2 – 3 thương hàn mới ở giai đoạn khởi phát sốt tăng dần, mảng Peyer chưa hoại tử loét sâu.",
+          "Đúng: Biến chứng thủng ruột thương hàn xảy ra điển hình vào ngày thứ 7 – 10 tại vị trí các mảng Peyer bờ tự do hồi tràng.",
+          "Sai: Túi thừa Meckel là dị tật bẩm sinh, không phải vị trí tổn thương đặc hiệu của vi khuẩn thương hàn.",
+          "Sai: Tổn thương thương hàn khu trú ở mô lympho mảng Peyer thuộc đoạn cuối hồi tràng, không phải hỗng tràng."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.3.1.3 Thủng hồi tràng, tr. 76): 'Do bệnh thương hàn thường xảy ra vào ngày thứ 7 – thứ 10 của bệnh. Nơi thủng là các mảng Peyer của hồi tràng.'"
+      },
+      {
+        id: 63,
+        category: "supplement",
+        sourceLabel: "Phủ giáo trình • Bổ sung 7",
+        isTrap: false,
+        errataNote: null,
+        question: "Sự khác biệt cơ bản giữa \"thấm mật phúc mạc\" và \"viêm phúc mạc mật\" theo giáo trình là:",
+        options: [
+          "Thấm mật phúc mạc do thủng ống mật chủ; viêm phúc mạc mật do sỏi túi mật",
+          "Thấm mật phúc mạc do mật và vi khuẩn thấm qua vách đường mật căng giãn (chưa thủng); viêm phúc mạc mật do hệ mật ngoài gan viêm hoại tử thủng",
+          "Thấm mật phúc mạc chỉ gặp ở người già; viêm phúc mạc mật chỉ gặp ở trẻ em",
+          "Thấm mật phúc mạc gây sốc nhiễm trùng ngay; viêm phúc mạc mật luôn vô khuẩn"
+        ],
+        correctIndex: 1,
+        optionExplanations: [
+          "Sai: Thấm mật phúc mạc chưa có lỗ thủng đại thể trên đường mật hay túi mật.",
+          "Đúng: Thấm mật PM xảy ra khi đường mật căng giãn làm mật thấm qua vách còn nguyên vẹn; VPM mật do hoại tử thủng hệ mật.",
+          "Sai: Cả hai biến chứng đều gặp ở bệnh nhân sỏi/giun đường mật mọi lứa tuổi trưởng thành, không phân biệt tuổi tác.",
+          "Sai: Bị đảo ngược mức độ nặng; viêm phúc mạc mật mới có mức độ nhiễm trùng nhiễm độc rất cao do mật lẫn mủ tràn ổ bụng."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.3.2.3 & 9.3.2.4, tr. 77): Trong thấm mật phúc mạc, đường mật/túi mật căng giãn do tắc nghẽn khiến vi khuẩn và dịch mật thấm qua vách vào xoang PM (chưa vỡ thủng). Trong viêm phúc mạc mật, hệ mật ngoài gan viêm hoại tử thủng làm mật lẫn mủ tràn ồ ạt vào ổ bụng, gây nhiễm trùng nhiễm độc rất nặng."
+      },
+      {
+        id: 64,
+        category: "supplement",
+        sourceLabel: "Phủ giáo trình • Bổ sung 8",
+        isTrap: false,
+        errataNote: null,
+        question: "Đặc điểm triệu chứng trung tiện giúp phân biệt viêm phúc mạc với tắc ruột cơ học là:",
+        options: [
+          "Trong viêm phúc mạc bệnh nhân trung tiện rất nhiều và hết hẳn đau bụng",
+          "Trong viêm phúc mạc nếu có trung tiện thì chỉ nhè nhẹ, sau trung tiện vẫn còn đau hoặc chỉ giảm bớt đôi chút",
+          "Trong viêm phúc mạc bệnh nhân không bao giờ có hiện tượng bí trung đại tiện",
+          "Trong viêm phúc mạc trung tiện kèm tiêu chảy ồ ạt ngay từ giờ đầu"
+        ],
+        correctIndex: 1,
+        optionExplanations: [
+          "Sai: Hết đau bụng sau trung tiện là dấu hiệu giải áp của bán tắc ruột, không xảy ra trong viêm phúc mạc.",
+          "Đúng: Trong VPM do liệt ruột cơ năng, nếu bệnh nhân có trung tiện được thì chỉ nhẹ và bụng vẫn còn đau do lá phúc mạc đang viêm.",
+          "Sai: Bệnh nhân viêm phúc mạc vẫn có bí trung đại tiện do liệt ruột cơ năng đi kèm.",
+          "Sai: Viêm phúc mạc gây liệt ruột giảm nhu động chứ không gây tiêu chảy ồ ạt ngay từ giờ đầu."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.4.1.3 Bí trung và đại tiện, tr. 78): 'Khác với tắc ruột, trong viêm phúc mạc nếu có trung tiện thì cũng chỉ nhè nhẹ, sau trung tiện vẫn còn đau hoặc chỉ giảm bớt đôi chút.'"
+      },
+      {
+        id: 65,
+        category: "supplement",
+        sourceLabel: "Phủ giáo trình • Bổ sung 9",
+        isTrap: false,
+        errataNote: null,
+        question: "Trong xét nghiệm công thức máu của bệnh nhân viêm phúc mạc, ngưỡng số lượng bạch cầu nào được xem là yếu tố tiên lượng xấu, nguy cơ tử vong cao?",
+        options: [
+          "10.000 – 12.000/mm³",
+          "15.000 – 20.000/mm³",
+          "> 25.000/mm³ hoặc < 4.000/mm³",
+          "8.000 – 10.000/mm³"
+        ],
+        correctIndex: 2,
+        optionExplanations: [
+          "Sai: Bạch cầu 10.000 – 12.000/mm³ chỉ là mức tăng phản ứng viêm nhẹ, chưa phải ngưỡng tiên lượng tử vong cao.",
+          "Sai: 15.000 – 20.000/mm³ là mức tăng bạch cầu thường gặp trong viêm phúc mạc thông thường.",
+          "Đúng: Bạch cầu tăng quá cao (> 25.000/mm³) hoặc giảm thấp (< 4.000/mm³ do suy kiệt miễn dịch) tiên lượng rất xấu.",
+          "Sai: 8.000 – 10.000/mm³ nằm trong giới hạn sinh lý bình thường của người trưởng thành."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.5.2.1 Xét nghiệm máu, tr. 80): Tình trạng nhiễm trùng thường làm bạch cầu tăng 15.000–20.000/mm³ (đa nhân trung tính chiếm đa số). 'Số lượng bạch cầu > 25.000/mm³ hoặc < 4.000/mm³ là yếu tố tiên lượng xấu, nguy cơ tử vong cao.'"
+      },
+      {
+        id: 66,
+        category: "supplement",
+        sourceLabel: "Phủ giáo trình • Bổ sung 10",
+        isTrap: false,
+        errataNote: null,
+        question: "Nghiệm pháp thăm khám nào giúp phân biệt đau bụng do viêm phổi phân thùy dưới (giai đoạn viêm màng phổi cấp) với viêm phúc mạc?",
+        options: [
+          "Ấn điểm McBurney và tìm dấu hiệu Murphy",
+          "Giữ chặt thành ngực và cho vận động mạnh thành bụng (hoặc giữ chặt bụng và bảo hít thở sâu)",
+          "Gõ tìm dấu hiệu sóng vỗ vùng hạ vị",
+          "Cho bệnh nhân nằm đầu thấp Trendelenburg tìm dấu Kehr"
+        ],
+        correctIndex: 1,
+        optionExplanations: [
+          "Sai: Điểm McBurney và dấu Murphy dùng tìm viêm ruột thừa và viêm túi mật, không phân biệt với viêm màng phổi đáy.",
+          "Đúng: Giữ cố định thành ngực làm giảm đau do viêm màng phổi khi bệnh nhân cử động bụng; ngược lại giữ bụng bảo thở sâu vẫn đau ngực.",
+          "Sai: Dấu hiệu sóng vỗ dùng để phát hiện dịch cổ trướng lượng nhiều, không giúp phân biệt đau do viêm phổi đáy.",
+          "Sai: Dấu hiệu Kehr (đau vai trái khi nằm đầu thấp) dùng tìm máu tụ dưới hoành trái trong vỡ lách."
+        ],
+        mainExplanation: "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.6 Chẩn đoán nguyên nhân & phân biệt bệnh nội khoa ngoài bụng, tr. 81): Trong viêm phổi phân thùy dưới (giai đoạn viêm màng phổi cấp) gây đau phản xạ xuống bụng, có thể phân biệt với viêm phúc mạc bằng cách giữ chặt thành ngực và cho bệnh nhân vận động mạnh thành bụng (bệnh nhân hết/giảm đau), hoặc giữ chặt thành bụng và bảo bệnh nhân hít thở sâu (bệnh nhân đau tăng ở ngực)."
+      }
+    ];
+
+    /**
+     * MERGED PAIRS METADATA FOR TAB 2 TABLE
+     */
+    const MERGED_PAIRS_DATA = [
+      { targetId: 6, mergedFrom: "Câu 6 & Câu 50", summary: "Đau đột ngột, liên tục, dữ dội vùng thượng vị → Thủng dạ dày - tá tràng (tạng rỗng)" },
+      { targetId: 10, mergedFrom: "Câu 10 & Câu 21", summary: "Tư thế tìm dấu hiệu Schotkin-Blumberg / Tchotkin-Blumberg → Nằm ngửa co hai chân" },
+      { targetId: 11, mergedFrom: "Câu 11, 15 & 36", summary: "Triệu chứng thực thể quan trọng, giá trị cao nhất chẩn đoán VPM → Co cứng thành bụng" },
+      { targetId: 20, mergedFrom: "Câu 22 & Câu 42", summary: "Cận lâm sàng KHÔNG dùng (chống chỉ định) trong chẩn đoán VPM → Nội soi dạ dày" },
+      { targetId: 21, mergedFrom: "Câu 23, 44 & 66", summary: "Nguyên nhân KHÔNG gây VPM thứ phát (là VPM nguyên phát) → Nhiễm trùng dịch báng" },
+      { targetId: 22, mergedFrom: "Câu 24 & Lượng giá 4", summary: "Triệu chứng SAI trong viêm phúc mạc → Đau quặn từng cơn" },
+      { targetId: 27, mergedFrom: "Câu 29, 35, 54 & LG 5", summary: "Cảm ứng phúc mạc thay thế co cứng thành bụng → Bệnh nhân già thành bụng yếu" },
+      { targetId: 28, mergedFrom: "Câu 30 & Câu 57", summary: "Đặc điểm sinh lý cảm giác của phúc mạc lá thành, lá tạng và mạc treo → Cả 3 đều đúng" },
+      { targetId: 34, mergedFrom: "Câu 38 & Câu 59", summary: "Ý nghĩa vị trí đau khởi phát đầu tiên trong VPM → Gợi ý chẩn đoán nguyên nhân nhiều nhất" },
+      { targetId: 47, mergedFrom: "Câu 55 & Câu 56", summary: "Tính chất sinh lý không phải của lá phúc mạc → Điều hòa thân nhiệt" },
+      { targetId: 50, mergedFrom: "Câu 61 (chuẩn hóa)", summary: "Các yếu tố phân loại VPM (tác nhân, diễn biến, mức độ lan tràn) → Tất cả đều đúng" },
+      { targetId: 56, mergedFrom: "Câu 68 (chuẩn hóa)", summary: "Tình huống chẩn đoán VPM dễ dàng (ngoại trừ nhóm khó) → Bệnh nhân có cơ thành bụng rắn" }
+    ];
+
+    /**
+     * DUAL-LAYER PERSISTENCE & APPLICATION STATE
+     */
+    const STORAGE_KEY = 'ctump_ncs1_bai9_vpm_v1';
+
+    const DEFAULT_STATE = {
+      answers: {},         // { [questionId]: selectedOptionIndex }
+      flags: {},           // { [questionId]: true }
+      mode: 'instant',     // 'instant' | 'exam'
+      activeTab: 'practice', // 'practice' | 'errata'
+      activeFilter: 'all', // 'all' | 'minmin' | 'supplement' | 'trap' | 'wrong'
+      currentQuestionId: 1,
+      examSubmitted: false
+    };
+
+    let state = loadState();
+    let confirmCallback = null;
+    let toastTimeout = null;
+
+    function loadState() {
+      let parsed = null;
+      try {
+        const rawLocal = window.localStorage.getItem(STORAGE_KEY);
+        if (rawLocal) parsed = JSON.parse(rawLocal);
+      } catch (e) {
+        // Fallback if localStorage blocked in strict iframe
+      }
+
+      if (!parsed) {
+        try {
+          if (window.name && window.name.startsWith('CTUMP_STATE:')) {
+            parsed = JSON.parse(window.name.slice('CTUMP_STATE:'.length));
+          }
+        } catch (e) {
+          // Ignore malformed window.name
+        }
+      }
+
+      if (!parsed || typeof parsed !== 'object') {
+        return JSON.parse(JSON.stringify(DEFAULT_STATE));
+      }
+
+      return {
+        answers: parsed.answers && typeof parsed.answers === 'object' ? parsed.answers : {},
+        flags: parsed.flags && typeof parsed.flags === 'object' ? parsed.flags : {},
+        mode: parsed.mode === 'exam' ? 'exam' : 'instant',
+        activeTab: parsed.activeTab === 'errata' ? 'errata' : 'practice',
+        activeFilter: ['all', 'minmin', 'supplement', 'trap', 'wrong'].includes(parsed.activeFilter) ? parsed.activeFilter : 'all',
+        currentQuestionId: Number.isInteger(parsed.currentQuestionId) && parsed.currentQuestionId >= 1 && parsed.currentQuestionId <= QUESTIONS_DATA.length
+          ? parsed.currentQuestionId
+          : 1,
+        examSubmitted: Boolean(parsed.examSubmitted)
+      };
+    }
+
+    function saveState() {
+      const serialized = JSON.stringify(state);
+      try {
+        window.localStorage.setItem(STORAGE_KEY, serialized);
+      } catch (e) {
+        // Safari private browsing or restricted iframe
+      }
+      try {
+        window.name = 'CTUMP_STATE:' + serialized;
+      } catch (e) {
+        // Ignore window.name restriction
+      }
+    }
+
+    /**
+     * HELPER FUNCTIONS FOR GRADING & FILTERING
+     */
+    function isQuestionGraded(qId) {
+      const hasAnswer = state.answers[qId] !== undefined;
+      if (state.mode === 'instant') {
+        return hasAnswer;
+      }
+      return state.examSubmitted;
+    }
+
+    function isQuestionCorrect(q) {
+      const ans = state.answers[q.id];
+      return ans !== undefined && ans === q.correctIndex;
+    }
+
+    function isQuestionWrong(q) {
+      const ans = state.answers[q.id];
+      if (state.mode === 'instant') {
+        return ans !== undefined && ans !== q.correctIndex;
+      }
+      // In exam mode, only count wrong after submission (answered incorrectly)
+      return state.examSubmitted && ans !== undefined && ans !== q.correctIndex;
+    }
+
+    function getFilteredQuestions() {
+      return QUESTIONS_DATA.filter((q) => {
+        if (state.activeFilter === 'minmin') return q.category === 'minmin';
+        if (state.activeFilter === 'supplement') return q.category === 'supplement';
+        if (state.activeFilter === 'trap') return q.isTrap === true;
+        if (state.activeFilter === 'wrong') return isQuestionWrong(q);
+        return true;
+      });
+    }
+
+    function computeStats() {
+      let answered = 0;
+      let correct = 0;
+      let wrong = 0;
+      let flagged = 0;
+      let trapCount = 0;
+
+      QUESTIONS_DATA.forEach((q) => {
+        if (q.isTrap) trapCount++;
+        if (state.flags[q.id]) flagged++;
+        const ans = state.answers[q.id];
+        if (ans !== undefined) {
+          answered++;
+          if (isQuestionGraded(q.id)) {
+            if (ans === q.correctIndex) correct++;
+            else wrong++;
+          }
+        }
+      });
+
+      return { answered, correct, wrong, flagged, trapCount };
+    }
+
+    function showToast(message, type = 'success') {
+      const banner = document.getElementById('toastBanner');
+      const icon = document.getElementById('toastIcon');
+      const text = document.getElementById('toastText');
+
+      text.textContent = message;
+      icon.textContent = type === 'error' ? '⚠️' : '✓';
+      banner.classList.remove('hidden');
+      banner.classList.add('flex');
+
+      if (toastTimeout) clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        banner.classList.add('hidden');
+        banner.classList.remove('flex');
+      }, 2800);
+    }
+
+    /**
+     * FORMAT TEXT WITH HIGHLIGHTED [Ngoài giáo trình] BADGE IF PRESENT
+     */
+    function formatOptionExplanationHTML(text) {
+      if (!text) return '';
+      return text.replace(
+        /\[Ngoài giáo trình\]/gi,
+        '<span class="inline-flex items-center px-1.5 py-0.5 rounded text-[11px] font-semibold bg-slate-200 text-slate-700 mr-1">Ngoài giáo trình</span>'
+      );
+    }
+
+    /**
+     * RENDERING PIPELINE
+     */
+    function renderAll() {
+      renderHeaderAndTabs();
+      renderExamBanner();
+      renderFilterBar();
+      renderQuestionCard();
+      renderNavigationDrawer();
+    }
+
+    function renderHeaderAndTabs() {
+      const stats = computeStats();
+      document.getElementById('mobileAnsweredBadge').textContent = `${stats.answered}/${QUESTIONS_DATA.length}`;
+
+      const tabPracticeBtn = document.getElementById('tabPracticeBtn');
+      const tabErrataBtn = document.getElementById('tabErrataBtn');
+      const practiceTabView = document.getElementById('practiceTabView');
+      const errataTabView = document.getElementById('errataTabView');
+      const modeToggleContainer = document.getElementById('modeToggleContainer');
+
+      if (state.activeTab === 'practice') {
+        tabPracticeBtn.className = 'flex-1 md:flex-initial min-h-[40px] px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-1.5 bg-white text-slate-900 shadow-xs';
+        tabPracticeBtn.setAttribute('aria-selected', 'true');
+        tabErrataBtn.className = 'flex-1 md:flex-initial min-h-[40px] px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900';
+        tabErrataBtn.setAttribute('aria-selected', 'false');
+
+        practiceTabView.classList.remove('hidden');
+        errataTabView.classList.add('hidden');
+        modeToggleContainer.classList.remove('hidden');
+        modeToggleContainer.classList.add('inline-flex');
+      } else {
+        tabErrataBtn.className = 'flex-1 md:flex-initial min-h-[40px] px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-1.5 bg-white text-slate-900 shadow-xs';
+        tabErrataBtn.setAttribute('aria-selected', 'true');
+        tabPracticeBtn.className = 'flex-1 md:flex-initial min-h-[40px] px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900';
+        tabPracticeBtn.setAttribute('aria-selected', 'false');
+
+        practiceTabView.classList.add('hidden');
+        errataTabView.classList.remove('hidden');
+        modeToggleContainer.classList.add('hidden');
+        modeToggleContainer.classList.remove('inline-flex');
+      }
+
+      const modeInstantBtn = document.getElementById('modeInstantBtn');
+      const modeExamBtn = document.getElementById('modeExamBtn');
+      if (state.mode === 'instant') {
+        modeInstantBtn.className = 'flex-1 md:flex-initial min-h-[40px] px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-1.5 bg-sky-600 text-white shadow-xs';
+        modeExamBtn.className = 'flex-1 md:flex-initial min-h-[40px] px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900';
+      } else {
+        modeExamBtn.className = 'flex-1 md:flex-initial min-h-[40px] px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-1.5 bg-teal-600 text-white shadow-xs';
+        modeInstantBtn.className = 'flex-1 md:flex-initial min-h-[40px] px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900';
+      }
+    }
+
+    function renderExamBanner() {
+      const examBanner = document.getElementById('examBanner');
+      const bottomCenterActionWrap = document.getElementById('bottomCenterActionWrap');
+      const bottomCenterActionBtn = document.getElementById('bottomCenterActionBtn');
+
+      if (state.mode !== 'exam') {
+        examBanner.classList.add('hidden');
+        bottomCenterActionWrap.classList.add('hidden');
+        return;
+      }
+
+      examBanner.classList.remove('hidden');
+      bottomCenterActionWrap.classList.remove('hidden');
+
+      const stats = computeStats();
+      const preSubmit = document.getElementById('examPreSubmit');
+      const postSubmit = document.getElementById('examPostSubmit');
+
+      if (!state.examSubmitted) {
+        preSubmit.classList.remove('hidden');
+        postSubmit.classList.add('hidden');
+        document.getElementById('examSelectedCount').textContent = stats.answered;
+        bottomCenterActionBtn.textContent = 'Nộp bài & Chấm điểm';
+        bottomCenterActionBtn.className = 'min-h-[44px] px-4 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs sm:text-sm font-semibold shadow-xs transition';
+      } else {
+        preSubmit.classList.add('hidden');
+        postSubmit.classList.remove('hidden');
+
+        const total = QUESTIONS_DATA.length;
+        const score10 = ((stats.correct / total) * 10).toFixed(2);
+        const pct = Math.round((stats.correct / total) * 100);
+        const blank = total - stats.answered;
+
+        document.getElementById('examScore10').textContent = `${score10} / 10`;
+        document.getElementById('examPercent').textContent = `${pct}% (${stats.correct}/${total})`;
+        document.getElementById('examCorrectCount').textContent = stats.correct;
+        document.getElementById('examWrongCount').textContent = stats.wrong;
+        document.getElementById('examBlankCount').textContent = blank;
+
+        bottomCenterActionBtn.textContent = 'Thi lại từ đầu';
+        bottomCenterActionBtn.className = 'min-h-[44px] px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-900 text-white text-xs sm:text-sm font-semibold shadow-xs transition';
+      }
+    }
+
+    function renderFilterBar() {
+      const stats = computeStats();
+      const filters = [
+        { key: 'all', label: `Tất cả (${QUESTIONS_DATA.length})` },
+        { key: 'minmin', label: `MinMin gốc (56)` },
+        { key: 'supplement', label: `Phủ giáo trình (10)` },
+        { key: 'trap', label: `Câu bẫy đề cũ (${stats.trapCount})` },
+        { key: 'wrong', label: `Câu làm sai (${stats.wrong})` }
+      ];
+
+      const filterBar = document.getElementById('filterBar');
+      filterBar.innerHTML = filters.map((f) => {
+        const isActive = state.activeFilter === f.key;
+        let btnClass = 'min-h-[40px] px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold border transition ';
+        if (isActive) {
+          if (f.key === 'supplement') {
+            btnClass += 'bg-teal-600 text-white border-teal-600 shadow-xs';
+          } else if (f.key === 'trap' || f.key === 'wrong') {
+            btnClass += 'bg-rose-600 text-white border-rose-600 shadow-xs';
+          } else {
+            btnClass += 'bg-sky-600 text-white border-sky-600 shadow-xs';
+          }
+        } else {
+          btnClass += 'bg-white text-slate-700 border-slate-200 hover:bg-slate-100';
+        }
+        return `<button type="button" data-filter="${f.key}" class="${btnClass}">${f.label}</button>`;
+      }).join('');
+
+      filterBar.querySelectorAll('button[data-filter]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const nextFilter = btn.getAttribute('data-filter');
+          state.activeFilter = nextFilter;
+          const filtered = getFilteredQuestions();
+          if (filtered.length > 0 && !filtered.some((q) => q.id === state.currentQuestionId)) {
+            state.currentQuestionId = filtered[0].id;
+          }
+          saveState();
+          renderAll();
+        });
+      });
+    }
+
+    function renderQuestionCard() {
+      const filtered = getFilteredQuestions();
+      const emptyCard = document.getElementById('emptyFilterCard');
+      const questionCard = document.getElementById('questionCard');
+      const prevBtn = document.getElementById('prevQuestionBtn');
+      const nextBtn = document.getElementById('nextQuestionBtn');
+
+      if (filtered.length === 0) {
+        emptyCard.classList.remove('hidden');
+        questionCard.classList.add('hidden');
+        prevBtn.disabled = true;
+        nextBtn.disabled = true;
+        return;
+      }
+
+      emptyCard.classList.add('hidden');
+      questionCard.classList.remove('hidden');
+
+      let currentIndexInFiltered = filtered.findIndex((q) => q.id === state.currentQuestionId);
+      if (currentIndexInFiltered === -1) {
+        currentIndexInFiltered = 0;
+        state.currentQuestionId = filtered[0].id;
+      }
+
+      const q = filtered[currentIndexInFiltered];
+      const graded = isQuestionGraded(q.id);
+      const selectedIdx = state.answers[q.id];
+      const isFlagged = Boolean(state.flags[q.id]);
+
+      // Meta row
+      const counterText = state.activeFilter === 'all'
+        ? `Câu ${q.id} / ${QUESTIONS_DATA.length}`
+        : `Câu #${q.id} (${currentIndexInFiltered + 1}/${filtered.length} trong mục lọc)`;
+      document.getElementById('qCounterPill').textContent = counterText;
+
+      const sourceBadge = document.getElementById('qSourceBadge');
+      sourceBadge.textContent = q.sourceLabel;
+      if (q.category === 'supplement') {
+        sourceBadge.className = 'px-2.5 py-1 rounded-full text-xs font-semibold bg-teal-50 text-teal-700 border border-teal-200';
+      } else {
+        sourceBadge.className = 'px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 border border-slate-200';
+      }
+
+      // Trap badge: ONLY shown AFTER graded OR when activeFilter === 'trap' (no spoilers!)
+      const trapBadge = document.getElementById('qTrapBadge');
+      if (q.isTrap && (graded || state.activeFilter === 'trap')) {
+        trapBadge.classList.remove('hidden');
+      } else {
+        trapBadge.classList.add('hidden');
+      }
+
+      // Flag toggle button
+      const flagToggleBtn = document.getElementById('flagToggleBtn');
+      const flagLabel = document.getElementById('flagLabel');
+      if (isFlagged) {
+        flagToggleBtn.className = 'min-h-[44px] px-3 py-1.5 rounded-xl border text-xs font-semibold transition inline-flex items-center gap-1.5 bg-amber-50 border-amber-300 text-amber-800';
+        flagLabel.textContent = 'Đã gắn cờ';
+      } else {
+        flagToggleBtn.className = 'min-h-[44px] px-3 py-1.5 rounded-xl border text-xs font-semibold transition inline-flex items-center gap-1.5 bg-white border-slate-200 text-slate-600 hover:bg-slate-50';
+        flagLabel.textContent = 'Gắn cờ xem lại';
+      }
+
+      // Question text
+      document.getElementById('questionText').textContent = q.question;
+
+      // Render 4 Independent Option Cards
+      const letters = ['A', 'B', 'C', 'D'];
+      const optionsContainer = document.getElementById('optionsContainer');
+
+      optionsContainer.innerHTML = q.options.map((optText, idx) => {
+        const isSelected = selectedIdx === idx;
+        const isCorrectOption = idx === q.correctIndex;
+
+        let cardClasses = 'w-full text-left min-h-[56px] p-3.5 sm:p-4 rounded-xl border-2 transition flex items-start gap-3.5 ';
+        let letterClasses = 'w-9 h-9 rounded-lg flex items-center justify-center text-sm font-bold shrink-0 mt-0.5 transition ';
+        let rightIconHTML = '';
+
+        if (!graded) {
+          if (isSelected) {
+            cardClasses += 'border-sky-600 bg-sky-50/70 shadow-xs';
+            letterClasses += 'bg-sky-600 text-white';
+          } else {
+            cardClasses += 'border-slate-200 bg-white hover:border-sky-300 hover:bg-slate-50/80';
+            letterClasses += 'bg-slate-100 text-slate-700';
+          }
+        } else {
+          if (isCorrectOption) {
+            cardClasses += 'border-emerald-600 bg-emerald-50/80';
+            letterClasses += 'bg-emerald-600 text-white';
+            rightIconHTML = '<span class="w-7 h-7 rounded-full bg-emerald-600 text-white flex items-center justify-center text-sm font-bold shrink-0 mt-0.5">✓</span>';
+          } else if (isSelected && !isCorrectOption) {
+            cardClasses += 'border-rose-600 bg-rose-50/80';
+            letterClasses += 'bg-rose-600 text-white';
+            rightIconHTML = '<span class="w-7 h-7 rounded-full bg-rose-600 text-white flex items-center justify-center text-sm font-bold shrink-0 mt-0.5">✕</span>';
+          } else {
+            cardClasses += 'border-slate-200 bg-slate-50/50 opacity-85';
+            letterClasses += 'bg-slate-200 text-slate-600';
+          }
+        }
+
+        // Tier 1 Always-Visible Option Explanation (Directly beneath option text when graded)
+        let tier1HTML = '';
+        if (graded && q.optionExplanations && q.optionExplanations[idx]) {
+          const expColor = isCorrectOption
+            ? 'text-emerald-800 border-emerald-200/80'
+            : (isSelected ? 'text-rose-800 border-rose-200/80' : 'text-slate-600 border-slate-200/80');
+          tier1HTML = `
+            <div class="mt-2 pt-2 border-t ${expColor} text-xs sm:text-[13px] leading-relaxed">
+              ${formatOptionExplanationHTML(q.optionExplanations[idx])}
+            </div>
+          `;
+        }
+
+        const isDisabled = state.mode === 'exam' && state.examSubmitted;
+
+        return `
+          <button
+            type="button"
+            data-option-idx="${idx}"
+            ${isDisabled ? 'disabled' : ''}
+            class="${cardClasses}"
+            role="radio"
+            aria-checked="${isSelected}"
+          >
+            <span class="${letterClasses}">${letters[idx]}</span>
+            <div class="flex-1 min-w-0">
+              <div class="text-sm sm:text-[15px] font-semibold text-slate-900 leading-snug">
+                ${optText}
+              </div>
+              ${tier1HTML}
+            </div>
+            ${rightIconHTML}
+          </button>
+        `;
+      }).join('');
+
+      optionsContainer.querySelectorAll('button[data-option-idx]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const idx = parseInt(btn.getAttribute('data-option-idx'), 10);
+          handleSelectOption(q.id, idx);
+        });
+      });
+
+      // Tier 2 Always-Visible Explanation Panel
+      const tier2Wrapper = document.getElementById('tier2ExplanationWrapper');
+      if (!graded) {
+        tier2Wrapper.classList.add('hidden');
+      } else {
+        tier2Wrapper.classList.remove('hidden');
+        const statusBanner = document.getElementById('statusBanner');
+        const correctLetter = letters[q.correctIndex];
+
+        if (selectedIdx === undefined) {
+          statusBanner.className = 'p-3.5 rounded-xl border border-slate-300 bg-slate-100 text-slate-800 flex items-center gap-2.5 text-sm font-semibold';
+          statusBanner.innerHTML = `<span>⚪ Bạn đã bỏ trống câu này. Đáp án chuẩn giáo trình là <strong>${correctLetter}</strong>.</span>`;
+        } else if (selectedIdx === q.correctIndex) {
+          statusBanner.className = 'p-3.5 rounded-xl border border-emerald-200 bg-emerald-50 text-emerald-800 flex items-center gap-2.5 text-sm font-semibold';
+          statusBanner.innerHTML = `<span>✓ Chính xác! Bạn đã chọn đúng phương án <strong>${correctLetter}</strong>.</span>`;
+        } else {
+          const chosenLetter = letters[selectedIdx];
+          statusBanner.className = 'p-3.5 rounded-xl border border-rose-200 bg-rose-50 text-rose-800 flex items-center gap-2.5 text-sm font-semibold';
+          statusBanner.innerHTML = `<span>✕ Chưa chính xác (Bạn chọn <strong>${chosenLetter}</strong>). Đáp án đúng là <strong>${correctLetter}</strong>.</span>`;
+        }
+
+        const errataAlertBox = document.getElementById('errataAlertBox');
+        const errataAlertText = document.getElementById('errataAlertText');
+        if (q.errataNote) {
+          errataAlertBox.classList.remove('hidden');
+          errataAlertText.textContent = q.errataNote;
+        } else {
+          errataAlertBox.classList.add('hidden');
+        }
+
+        document.getElementById('mainExplanationText').textContent = q.mainExplanation;
+      }
+
+      // Prev / Next button states
+      prevBtn.disabled = currentIndexInFiltered <= 0;
+      nextBtn.disabled = currentIndexInFiltered >= filtered.length - 1;
+    }
+
+    function renderNavigationDrawer() {
+      const stats = computeStats();
+      document.getElementById('kpiAnswered').textContent = `${stats.answered}/${QUESTIONS_DATA.length}`;
+      document.getElementById('kpiCorrect').textContent = stats.correct;
+      document.getElementById('kpiWrong').textContent = stats.wrong;
+      document.getElementById('kpiFlagged').textContent = stats.flagged;
+
+      const grid = document.getElementById('questionGrid');
+      grid.innerHTML = QUESTIONS_DATA.map((q) => {
+        const isCurrent = q.id === state.currentQuestionId;
+        const ans = state.answers[q.id];
+        const graded = isQuestionGraded(q.id);
+        const flagged = Boolean(state.flags[q.id]);
+
+        let cellClass = 'relative min-h-[44px] min-w-[44px] rounded-xl text-xs font-bold border transition flex items-center justify-center ';
+
+        if (graded) {
+          if (ans === undefined) {
+            cellClass += 'bg-slate-100 text-slate-500 border-slate-300';
+          } else if (ans === q.correctIndex) {
+            cellClass += 'bg-emerald-500 text-white border-emerald-600';
+          } else {
+            cellClass += 'bg-rose-500 text-white border-rose-600';
+          }
+        } else if (ans !== undefined) {
+          cellClass += 'bg-sky-100 text-sky-900 border-sky-400';
+        } else {
+          cellClass += 'bg-white text-slate-700 border-slate-200 hover:bg-slate-100';
+        }
+
+        if (isCurrent) {
+          cellClass += ' ring-2 ring-sky-600 ring-offset-1';
+        }
+
+        const flagDot = flagged
+          ? '<span class="absolute -top-1 -right-1 w-3 h-3 rounded-full bg-amber-500 border-2 border-white"></span>'
+          : '';
+
+        return `
+          <button type="button" data-jump-id="${q.id}" class="${cellClass}" aria-label="Chuyển tới câu ${q.id}">
+            ${q.id}
+            ${flagDot}
+          </button>
+        `;
+      }).join('');
+
+      grid.querySelectorAll('button[data-jump-id]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const targetId = parseInt(btn.getAttribute('data-jump-id'), 10);
+          jumpToQuestion(targetId);
+          closeMobileDrawer();
+        });
+      });
+    }
+
+    /**
+     * RENDER TAB 2 STATIC & INTERACTIVE CONTENT
+     */
+    function renderTab2Content() {
+      const trapQuestions = QUESTIONS_DATA.filter((q) => q.isTrap);
+      const errataCardsContainer = document.getElementById('errataCardsContainer');
+
+      errataCardsContainer.innerHTML = trapQuestions.map((q) => {
+        const correctLetter = ['A', 'B', 'C', 'D'][q.correctIndex];
+        return `
+          <div class="bg-white rounded-2xl border border-rose-200 p-4 sm:p-5 shadow-xs flex flex-col justify-between gap-4">
+            <div class="space-y-2.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-rose-50 text-rose-700 border border-rose-200">
+                  ⚠️ ${q.sourceLabel} (Câu #${q.id})
+                </span>
+                <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                  Đáp án chuẩn: ${correctLetter}
+                </span>
+              </div>
+              <h4 class="text-sm sm:text-base font-bold text-slate-900 leading-snug">
+                ${q.question}
+              </h4>
+              <div class="p-3 rounded-xl bg-rose-50/70 border border-rose-100 text-xs sm:text-sm text-rose-900 leading-relaxed">
+                ${q.errataNote}
+              </div>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                <strong class="text-slate-800">Chuẩn giáo trình:</strong> ${q.options[q.correctIndex]}.
+              </p>
+            </div>
+            <div class="pt-2 border-t border-slate-100 flex justify-end">
+              <button
+                type="button"
+                data-practice-trap="${q.id}"
+                class="min-h-[44px] px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs sm:text-sm font-semibold transition inline-flex items-center gap-1.5"
+              >
+                <span>Luyện câu #${q.id} →</span>
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      errataCardsContainer.querySelectorAll('button[data-practice-trap]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const targetId = parseInt(btn.getAttribute('data-practice-trap'), 10);
+          state.activeTab = 'practice';
+          state.activeFilter = 'all';
+          state.currentQuestionId = targetId;
+          saveState();
+          renderAll();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      });
+
+      const mergedTableBody = document.getElementById('mergedTableBody');
+      mergedTableBody.innerHTML = MERGED_PAIRS_DATA.map((item) => `
+        <tr class="hover:bg-slate-50/80 transition">
+          <td class="py-3 px-3.5 font-bold text-sky-700 whitespace-nowrap">Câu #${item.targetId}</td>
+          <td class="py-3 px-3.5 text-slate-600 font-medium whitespace-nowrap">${item.mergedFrom}</td>
+          <td class="py-3 px-3.5 text-slate-800">${item.summary}</td>
+          <td class="py-3 px-3.5 text-right whitespace-nowrap">
+            <button
+              type="button"
+              data-jump-merged="${item.targetId}"
+              class="min-h-[38px] px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-sky-600 hover:text-white text-slate-700 text-xs font-semibold transition"
+            >
+              Mở câu #${item.targetId} →
+            </button>
+          </td>
+        </tr>
+      `).join('');
+
+      mergedTableBody.querySelectorAll('button[data-jump-merged]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const targetId = parseInt(btn.getAttribute('data-jump-merged'), 10);
+          state.activeTab = 'practice';
+          state.activeFilter = 'all';
+          state.currentQuestionId = targetId;
+          saveState();
+          renderAll();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      });
+    }
+
+    /**
+     * USER INTERACTION HANDLERS
+     */
+    function handleSelectOption(qId, optionIdx) {
+      if (state.mode === 'exam' && state.examSubmitted) return;
+      state.answers[qId] = optionIdx;
+      saveState();
+      renderAll();
+    }
+
+    function jumpToQuestion(targetId) {
+      const filtered = getFilteredQuestions();
+      if (!filtered.some((q) => q.id === targetId)) {
+        state.activeFilter = 'all';
+      }
+      state.currentQuestionId = targetId;
+      saveState();
+      renderAll();
+    }
+
+    function navigateRelative(delta) {
+      const filtered = getFilteredQuestions();
+      if (filtered.length === 0) return;
+      const idx = filtered.findIndex((q) => q.id === state.currentQuestionId);
+      const nextIdx = idx + delta;
+      if (nextIdx >= 0 && nextIdx < filtered.length) {
+        state.currentQuestionId = filtered[nextIdx].id;
+        saveState();
+        renderAll();
+      }
+    }
+
+    function submitExam() {
+      const stats = computeStats();
+      const unanswered = QUESTIONS_DATA.length - stats.answered;
+      const proceed = () => {
+        state.examSubmitted = true;
+        saveState();
+        renderAll();
+        showToast('Đã nộp bài và chấm điểm toàn bộ 66 câu!');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+
+      if (unanswered > 0) {
+        openConfirmModal(
+          'Xác nhận nộp bài thi thử',
+          `Bạn còn ${unanswered} câu chưa chọn đáp án. Bạn có chắc chắn muốn nộp bài và chấm điểm ngay bây giờ không?`,
+          'Nộp bài ngay',
+          proceed
+        );
+      } else {
+        proceed();
+      }
+    }
+
+    function restartExam() {
+      openConfirmModal(
+        'Thi lại từ đầu',
+        'Toàn bộ lựa chọn trong bài thi thử sẽ được làm mới để bạn bắt đầu lượt thi mới. Tiếp tục?',
+        'Thi lại từ đầu',
+        () => {
+          state.answers = {};
+          state.examSubmitted = false;
+          state.activeFilter = 'all';
+          state.currentQuestionId = 1;
+          saveState();
+          renderAll();
+          showToast('Đã tạo lượt thi thử mới');
+        }
+      );
+    }
+
+    function retryWrongQuestions() {
+      const wrongQuestions = QUESTIONS_DATA.filter((q) => isQuestionWrong(q));
+      if (wrongQuestions.length === 0) {
+        showToast('Hiện không có câu làm sai nào để làm lại!', 'error');
+        return;
+      }
+
+      const wrongIds = wrongQuestions.map((q) => q.id);
+      wrongIds.forEach((id) => {
+        delete state.answers[id];
+      });
+
+      if (state.mode === 'exam') {
+        state.mode = 'instant';
+        state.examSubmitted = false;
+      }
+
+      // Keep filter on 'all' or jump directly to first cleared wrong question so user can re-attempt immediately
+      state.activeFilter = 'all';
+      state.currentQuestionId = wrongIds[0];
+      saveState();
+      renderAll();
+      closeMobileDrawer();
+      showToast(`Đã xóa đáp án ${wrongIds.length} câu sai để bạn luyện lại từ câu #${wrongIds[0]}`);
+    }
+
+    function clearAllProgress() {
+      openConfirmModal(
+        'Xóa toàn bộ tiến độ học tập',
+        'Tất cả đáp án đã chọn, câu gắn cờ và kết quả thi thử sẽ bị xóa sạch về trạng thái ban đầu. Bạn chắc chắn chứ?',
+        'Xóa toàn bộ',
+        () => {
+          state = JSON.parse(JSON.stringify(DEFAULT_STATE));
+          saveState();
+          renderAll();
+          closeMobileDrawer();
+          showToast('Đã xóa sạch toàn bộ tiến độ');
+        }
+      );
+    }
+
+    /**
+     * MOBILE DRAWER CONTROLS
+     */
+    function openMobileDrawer() {
+      const drawer = document.getElementById('navigationDrawer');
+      const backdrop = document.getElementById('drawerBackdrop');
+      backdrop.classList.remove('hidden');
+      drawer.classList.remove('translate-x-full');
+    }
+
+    function closeMobileDrawer() {
+      const drawer = document.getElementById('navigationDrawer');
+      const backdrop = document.getElementById('drawerBackdrop');
+      backdrop.classList.add('hidden');
+      drawer.classList.add('translate-x-full');
+    }
+
+    /**
+     * CUSTOM CONFIRMATION MODAL
+     */
+    function openConfirmModal(title, message, proceedLabel, onProceed) {
+      document.getElementById('confirmModalTitle').textContent = title;
+      document.getElementById('confirmModalMessage').textContent = message;
+      document.getElementById('confirmProceedBtn').textContent = proceedLabel;
+      confirmCallback = onProceed;
+      const modal = document.getElementById('confirmModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeConfirmModal() {
+      const modal = document.getElementById('confirmModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      confirmCallback = null;
+    }
+
+    /**
+     * 1-TAP BACKUP & RESTORE MODAL + CLIPBOARD HELPER
+     */
+    function encodeProgressCode() {
+      const payload = {
+        v: 1,
+        a: state.answers,
+        f: state.flags,
+        m: state.mode,
+        c: state.currentQuestionId,
+        e: state.examSubmitted
+      };
+      const jsonStr = JSON.stringify(payload);
+      // UTF-8 safe base64 encoding
+      return 'VPM9_' + btoa(unescape(encodeURIComponent(jsonStr)));
+    }
+
+    function decodeProgressCode(rawInput) {
+      const trimmed = (rawInput || '').trim();
+      if (!trimmed) throw new Error('Vui lòng dán mã tiến độ vào ô trống.');
+
+      let jsonStr = trimmed;
+      if (trimmed.startsWith('VPM9_')) {
+        jsonStr = decodeURIComponent(escape(atob(trimmed.slice(5))));
+      }
+      const parsed = JSON.parse(jsonStr);
+      if (!parsed || typeof parsed !== 'object' || typeof parsed.a !== 'object') {
+        throw new Error('Mã tiến độ không đúng định dạng của Bài 9.');
+      }
+      return parsed;
+    }
+
+    function copyTextFallback(text) {
+      const tempInput = document.createElement('textarea');
+      tempInput.value = text;
+      tempInput.style.position = 'fixed';
+      tempInput.style.opacity = '0';
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      let copied = false;
+      try {
+        copied = document.execCommand('copy');
+      } catch (e) {
+        copied = false;
+      }
+      document.body.removeChild(tempInput);
+      return copied;
+    }
+
+    function openBackupModal(modeType) {
+      const modal = document.getElementById('backupModal');
+      const title = document.getElementById('backupModalTitle');
+      const desc = document.getElementById('backupModalDesc');
+      const textarea = document.getElementById('backupCodeTextarea');
+      const feedback = document.getElementById('backupModalFeedback');
+      const copyBtn = document.getElementById('modalCopyCodeBtn');
+      const applyBtn = document.getElementById('modalApplyRestoreBtn');
+
+      feedback.classList.add('hidden');
+
+      if (modeType === 'export') {
+        title.textContent = 'Sao lưu Mã Tiến Độ Học Tập';
+        desc.textContent = 'Sao chép đoạn mã bên dưới để lưu trữ hoặc chuyển sang thiết bị khác.';
+        textarea.value = encodeProgressCode();
+        textarea.readOnly = true;
+        copyBtn.classList.remove('hidden');
+        applyBtn.classList.add('hidden');
+      } else {
+        title.textContent = 'Nhập Mã Khôi Phục Tiến Độ';
+        desc.textContent = 'Dán mã tiến độ đã sao lưu của bạn vào khung bên dưới rồi bấm Khôi phục.';
+        textarea.value = '';
+        textarea.readOnly = false;
+        copyBtn.classList.add('hidden');
+        applyBtn.classList.remove('hidden');
+      }
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      if (modeType === 'export') {
+        textarea.focus();
+        textarea.select();
+      } else {
+        textarea.focus();
+      }
+    }
+
+    function closeBackupModal() {
+      const modal = document.getElementById('backupModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    /**
+     * EVENT LISTENERS INITIALIZATION
+     */
+    document.addEventListener('DOMContentLoaded', () => {
+      // Main tabs
+      document.getElementById('tabPracticeBtn').addEventListener('click', () => {
+        state.activeTab = 'practice';
+        saveState();
+        renderAll();
+      });
+
+      document.getElementById('tabErrataBtn').addEventListener('click', () => {
+        state.activeTab = 'errata';
+        saveState();
+        renderAll();
+      });
+
+      // Mode toggle
+      document.getElementById('modeInstantBtn').addEventListener('click', () => {
+        if (state.mode === 'instant') return;
+        state.mode = 'instant';
+        saveState();
+        renderAll();
+        showToast('Đã chuyển sang chế độ Làm từng câu (Tức thì)');
+      });
+
+      document.getElementById('modeExamBtn').addEventListener('click', () => {
+        if (state.mode === 'exam') return;
+        state.mode = 'exam';
+        saveState();
+        renderAll();
+        showToast('Đã chuyển sang chế độ Thi thử (Nộp 1 lượt)');
+      });
+
+      // Exam banner & bottom center action buttons
+      document.getElementById('bannerSubmitExamBtn').addEventListener('click', submitExam);
+      document.getElementById('bannerRetryWrongBtn').addEventListener('click', retryWrongQuestions);
+      document.getElementById('bannerRestartExamBtn').addEventListener('click', restartExam);
+      document.getElementById('bottomCenterActionBtn').addEventListener('click', () => {
+        if (!state.examSubmitted) submitExam();
+        else restartExam();
+      });
+
+      // Reset filter button
+      document.getElementById('resetFilterBtn').addEventListener('click', () => {
+        state.activeFilter = 'all';
+        state.currentQuestionId = 1;
+        saveState();
+        renderAll();
+      });
+
+      // Flag toggle
+      document.getElementById('flagToggleBtn').addEventListener('click', () => {
+        const id = state.currentQuestionId;
+        if (state.flags[id]) {
+          delete state.flags[id];
+        } else {
+          state.flags[id] = true;
+        }
+        saveState();
+        renderAll();
+      });
+
+      // Prev / Next navigation
+      document.getElementById('prevQuestionBtn').addEventListener('click', () => navigateRelative(-1));
+      document.getElementById('nextQuestionBtn').addEventListener('click', () => navigateRelative(1));
+
+      // Mobile Drawer triggers
+      document.getElementById('mobileDrawerBtn').addEventListener('click', openMobileDrawer);
+      document.getElementById('closeDrawerBtn').addEventListener('click', closeMobileDrawer);
+      document.getElementById('drawerBackdrop').addEventListener('click', closeMobileDrawer);
+
+      // Drawer bottom stack actions
+      document.getElementById('copyBackupBtn').addEventListener('click', () => {
+        const code = encodeProgressCode();
+        const success = copyTextFallback(code);
+        if (success) {
+          showToast('Đã sao chép mã tiến độ vào bộ nhớ tạm!');
+        } else {
+          openBackupModal('export');
+        }
+      });
+
+      document.getElementById('openRestoreModalBtn').addEventListener('click', () => {
+        closeMobileDrawer();
+        openBackupModal('import');
+      });
+
+      document.getElementById('retryWrongBtn').addEventListener('click', retryWrongQuestions);
+      document.getElementById('clearProgressBtn').addEventListener('click', clearAllProgress);
+
+      // Backup Modal actions
+      document.getElementById('closeBackupModalBtn').addEventListener('click', closeBackupModal);
+      document.getElementById('modalCancelBackupBtn').addEventListener('click', closeBackupModal);
+      document.getElementById('modalCopyCodeBtn').addEventListener('click', () => {
+        const textarea = document.getElementById('backupCodeTextarea');
+        textarea.select();
+        const ok = copyTextFallback(textarea.value);
+        const feedback = document.getElementById('backupModalFeedback');
+        feedback.classList.remove('hidden');
+        if (ok) {
+          feedback.className = 'text-xs mt-1.5 font-medium text-emerald-700';
+          feedback.textContent = '✓ Đã sao chép mã thành công!';
+        } else {
+          feedback.className = 'text-xs mt-1.5 font-medium text-amber-700';
+          feedback.textContent = 'Vui lòng nhấn giữ và chọn Sao chép trực tiếp từ ô văn bản trên.';
+        }
+      });
+
+      document.getElementById('modalApplyRestoreBtn').addEventListener('click', () => {
+        const textarea = document.getElementById('backupCodeTextarea');
+        const feedback = document.getElementById('backupModalFeedback');
+        try {
+          const parsed = decodeProgressCode(textarea.value);
+          state.answers = parsed.a || {};
+          state.flags = parsed.f || {};
+          state.mode = parsed.m === 'exam' ? 'exam' : 'instant';
+          state.currentQuestionId = Number.isInteger(parsed.c) && parsed.c >= 1 && parsed.c <= QUESTIONS_DATA.length ? parsed.c : 1;
+          state.examSubmitted = Boolean(parsed.e);
+          state.activeFilter = 'all';
+          state.activeTab = 'practice';
+          saveState();
+          renderAll();
+          closeBackupModal();
+          showToast('Khôi phục tiến độ thành công!');
+        } catch (err) {
+          feedback.classList.remove('hidden');
+          feedback.className = 'text-xs mt-1.5 font-medium text-rose-600';
+          feedback.textContent = '✕ ' + (err.message || 'Mã tiến độ không hợp lệ.');
+        }
+      });
+
+      // Confirmation Modal actions
+      document.getElementById('confirmCancelBtn').addEventListener('click', closeConfirmModal);
+      document.getElementById('confirmProceedBtn').addEventListener('click', () => {
+        const cb = confirmCallback;
+        closeConfirmModal();
+        if (typeof cb === 'function') cb();
+      });
+
+      // Keyboard Shortcuts (A/B/C/D or 1-4, ArrowLeft/ArrowRight)
+      document.addEventListener('keydown', (e) => {
+        const tag = (e.target && e.target.tagName) ? e.target.tagName.toUpperCase() : '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+        if (state.activeTab !== 'practice') return;
+
+        // Ignore if modals are open
+        if (!document.getElementById('backupModal').classList.contains('hidden')) return;
+        if (!document.getElementById('confirmModal').classList.contains('hidden')) return;
+
+        const key = e.key.toUpperCase();
+        const optionMap = { 'A': 0, '1': 0, 'B': 1, '2': 1, 'C': 2, '3': 2, 'D': 3, '4': 3 };
+
+        if (Object.prototype.hasOwnProperty.call(optionMap, key)) {
+          const filtered = getFilteredQuestions();
+          if (filtered.length > 0) {
+            handleSelectOption(state.currentQuestionId, optionMap[key]);
+          }
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          navigateRelative(-1);
+        } else if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          navigateRelative(1);
+        }
+      });
+
+      // Initial render
+      renderTab2Content();
+      renderAll();
+    });
+  </script>
+</body>
+</html>

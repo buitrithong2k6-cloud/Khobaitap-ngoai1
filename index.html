@@ -8,7 +8,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <script src="./data/manifest.js"></script>
   <style>
     * {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -60,7 +59,6 @@
           </div>
         </div>
 
-        <!-- Right Side: Home button or Mobile Drawer button -->
         <div class="flex items-center gap-2">
           <button
             id="backToHomeBtn"
@@ -81,9 +79,7 @@
         </div>
       </div>
 
-      <!-- Secondary Sub-header Row for Lesson View -->
       <div id="lessonSubHeader" class="hidden mt-2.5 pt-2.5 border-t border-slate-100 flex-col md:flex-row md:items-center justify-between gap-2">
-        <!-- Main Tabs -->
         <div class="inline-flex p-1 rounded-xl bg-slate-100 border border-slate-200/80 w-full md:w-auto" role="tablist">
           <button
             id="tabPracticeBtn"
@@ -114,7 +110,6 @@
           </button>
         </div>
 
-        <!-- Mode Toggle -->
         <div id="modeToggleContainer" class="inline-flex p-1 rounded-xl bg-slate-100 border border-slate-200/80 w-full md:w-auto">
           <button
             id="modeInstantBtn"
@@ -140,7 +135,6 @@
 
     <!-- HOME VIEW: LESSONS LIST -->
     <div id="homeView" class="space-y-6">
-      <!-- Welcome Hero Card -->
       <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-8 shadow-xs space-y-4">
         <div class="flex flex-wrap items-center gap-2">
           <span class="px-3 py-1 rounded-full text-xs font-bold bg-sky-50 text-sky-700 border border-sky-200">
@@ -159,11 +153,10 @@
           </p>
         </div>
 
-        <!-- Global Progress Summary Bar -->
         <div id="globalProgressCard" class="pt-4 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-3 gap-4 items-center">
           <div class="p-3.5 rounded-xl bg-sky-50/80 border border-sky-200">
             <div class="text-xs font-medium text-sky-800">Tổng tiến độ toàn khóa</div>
-            <div id="globalAnsweredText" class="text-lg sm:text-xl font-extrabold text-sky-900 mt-0.5">0 / 66 câu</div>
+            <div id="globalAnsweredText" class="text-lg sm:text-xl font-extrabold text-sky-900 mt-0.5">0 / 0 câu</div>
           </div>
           <div class="p-3.5 rounded-xl bg-emerald-50/80 border border-emerald-200">
             <div class="text-xs font-medium text-emerald-800">Tỷ lệ làm đúng chung</div>
@@ -181,28 +174,22 @@
         </div>
       </div>
 
-      <!-- Lessons Grid -->
       <section class="space-y-4">
         <h3 class="text-base sm:text-lg font-bold text-slate-900 flex items-center gap-2">
           <span class="w-2.5 h-2.5 rounded-full bg-sky-600"></span>
           <span>Danh Sách Bài Học Trong Giáo Trình</span>
         </h3>
         <div id="lessonsGridContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-          <!-- Rendered dynamically by JS from window.LESSONS_MANIFEST -->
+          <!-- Rendered dynamically -->
         </div>
       </section>
     </div>
 
     <!-- LESSON VIEW: PRACTICE & EXAM WORKSPACE -->
     <div id="lessonView" class="hidden space-y-6">
-
-      <!-- PRACTICE & EXAM TAB VIEW -->
       <div id="practiceTabView" class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
-
-        <!-- LEFT COLUMN -->
         <section class="lg:col-span-8 space-y-4">
-
-          <!-- Exam Mode Banner -->
+          <!-- Exam Banner -->
           <div id="examBanner" class="hidden bg-white rounded-2xl border border-teal-200 p-4 sm:p-5 shadow-xs">
             <div id="examPreSubmit" class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div>
@@ -266,15 +253,11 @@
           </div>
 
           <!-- Filter Pills -->
-          <div id="filterBar" class="flex flex-wrap gap-2" role="group" aria-label="Bộ lọc phân loại câu hỏi">
-            <!-- Rendered dynamically by JS -->
-          </div>
+          <div id="filterBar" class="flex flex-wrap gap-2" role="group" aria-label="Bộ lọc phân loại câu hỏi"></div>
 
-          <!-- Empty Filter Fallback -->
+          <!-- Empty Filter -->
           <div id="emptyFilterCard" class="hidden bg-white rounded-2xl border border-slate-200 p-8 text-center space-y-3">
-            <div class="w-12 h-12 rounded-2xl bg-slate-100 text-slate-500 flex items-center justify-center mx-auto text-xl">
-              ✓
-            </div>
+            <div class="w-12 h-12 rounded-2xl bg-slate-100 text-slate-500 flex items-center justify-center mx-auto text-xl">✓</div>
             <h2 class="text-base font-bold text-slate-900">Không có câu hỏi nào trong bộ lọc này</h2>
             <p class="text-sm text-slate-600 max-w-md mx-auto">
               Hiện tại bạn chưa có câu làm sai nào (hoặc bài thi thử chưa được nộp để chấm điểm). Hãy chuyển về danh sách đầy đủ để tiếp tục luyện tập.
@@ -292,17 +275,10 @@
           <article id="questionCard" class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-6 shadow-xs space-y-4">
             <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-100">
               <div class="flex flex-wrap items-center gap-2">
-                <span id="qCounterPill" class="px-3 py-1 rounded-full text-xs font-bold bg-sky-600 text-white">
-                  Câu 1 / 1
-                </span>
-                <span id="qSourceBadge" class="px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 border border-slate-200">
-                  MinMin gốc
-                </span>
-                <span id="qTrapBadge" class="hidden px-2.5 py-1 rounded-full text-xs font-semibold bg-rose-50 text-rose-700 border border-rose-200">
-                  ⚠️ Bẫy đề cũ
-                </span>
+                <span id="qCounterPill" class="px-3 py-1 rounded-full text-xs font-bold bg-sky-600 text-white">Câu 1 / 1</span>
+                <span id="qSourceBadge" class="px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 border border-slate-200">MinMin gốc</span>
+                <span id="qTrapBadge" class="hidden px-2.5 py-1 rounded-full text-xs font-semibold bg-rose-50 text-rose-700 border border-rose-200">⚠️ Bẫy đề cũ</span>
               </div>
-
               <button
                 id="flagToggleBtn"
                 type="button"
@@ -314,23 +290,16 @@
             </div>
 
             <div>
-              <h2 id="questionText" class="text-base sm:text-lg font-bold text-slate-900 leading-relaxed">
-                <!-- Stem -->
-              </h2>
+              <h2 id="questionText" class="text-base sm:text-lg font-bold text-slate-900 leading-relaxed"></h2>
               <p class="text-xs text-slate-400 mt-1 hidden sm:block">
                 Mẹo phím tắt: Nhấn <kbd class="px-1.5 py-0.5 bg-slate-100 border border-slate-200 rounded text-slate-600">A</kbd> <kbd class="px-1.5 py-0.5 bg-slate-100 border border-slate-200 rounded text-slate-600">B</kbd> <kbd class="px-1.5 py-0.5 bg-slate-100 border border-slate-200 rounded text-slate-600">C</kbd> <kbd class="px-1.5 py-0.5 bg-slate-100 border border-slate-200 rounded text-slate-600">D</kbd> (hoặc 1–4) để chọn, <kbd class="px-1.5 py-0.5 bg-slate-100 border border-slate-200 rounded text-slate-600">←</kbd> <kbd class="px-1.5 py-0.5 bg-slate-100 border border-slate-200 rounded text-slate-600">→</kbd> để chuyển câu.
               </p>
             </div>
 
-            <div id="optionsContainer" class="space-y-3" role="radiogroup" aria-label="Các phương án trả lời">
-              <!-- Options injected -->
-            </div>
+            <div id="optionsContainer" class="space-y-3" role="radiogroup" aria-label="Các phương án trả lời"></div>
 
-            <!-- Tier 2 Explanation Wrapper -->
             <div id="tier2ExplanationWrapper" class="hidden pt-2 space-y-3">
-              <div id="statusBanner" class="p-3.5 rounded-xl border flex items-center gap-2.5 text-sm font-semibold">
-                <!-- Status -->
-              </div>
+              <div id="statusBanner" class="p-3.5 rounded-xl border flex items-center gap-2.5 text-sm font-semibold"></div>
               <div id="errataAlertBox" class="hidden p-4 rounded-xl bg-rose-50 border border-rose-200 text-rose-900 space-y-1">
                 <div class="text-xs font-bold uppercase tracking-wider text-rose-700 flex items-center gap-1.5">
                   <span>⚠️ Cảnh báo Bẫy &amp; Đính chính Đề cũ (Errata)</span>
@@ -350,7 +319,7 @@
             </div>
           </article>
 
-          <!-- Bottom Navigation Bar -->
+          <!-- Bottom Navigation -->
           <div class="bg-white rounded-2xl border border-slate-200 p-3 sm:p-4 flex items-center justify-between gap-2 shadow-xs">
             <button
               id="prevQuestionBtn"
@@ -380,10 +349,10 @@
           </div>
         </section>
 
-        <!-- MOBILE DRAWER BACKDROP -->
+        <!-- Drawer Backdrop -->
         <div id="drawerBackdrop" class="fixed inset-0 bg-slate-900/40 backdrop-blur-xs z-40 hidden lg:hidden transition-opacity"></div>
 
-        <!-- RIGHT COLUMN: NAVIGATION DRAWER -->
+        <!-- Navigation Drawer -->
         <aside
           id="navigationDrawer"
           class="fixed inset-y-0 right-0 z-50 w-[88vw] max-w-sm bg-white border-l border-slate-200 shadow-2xl transform translate-x-full transition-transform duration-200 ease-out flex flex-col lg:static lg:translate-x-0 lg:w-auto lg:max-w-none lg:col-span-4 lg:rounded-2xl lg:border lg:shadow-xs lg:sticky lg:top-28 lg:max-h-[calc(100vh-8rem)]"
@@ -432,9 +401,7 @@
               <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-amber-500 inline-block"></span>Gắn cờ</span>
             </div>
 
-            <div id="questionGrid" class="grid grid-cols-6 gap-2">
-              <!-- Cells -->
-            </div>
+            <div id="questionGrid" class="grid grid-cols-6 gap-2"></div>
           </div>
 
           <div class="p-3.5 border-t border-slate-200 bg-slate-50/80 space-y-2 shrink-0">
@@ -474,7 +441,7 @@
         </aside>
       </div>
 
-      <!-- ERRATA & GOLDEN RULES TAB VIEW -->
+      <!-- Errata Tab View -->
       <div id="errataTabView" class="hidden space-y-6">
         <div class="bg-white rounded-2xl border border-rose-200 p-5 sm:p-6 shadow-xs">
           <div class="flex flex-wrap items-center gap-2 mb-2">
@@ -495,9 +462,7 @@
             <span class="w-2.5 h-2.5 rounded-full bg-rose-600"></span>
             <span>1. Các câu bẫy &amp; đính chính lỗi sai từ đề cũ</span>
           </h3>
-          <div id="errataCardsContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <!-- Injected -->
-          </div>
+          <div id="errataCardsContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
         </section>
 
         <section class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-xs space-y-4">
@@ -517,9 +482,7 @@
                   <th class="py-3 px-3.5 font-bold text-right whitespace-nowrap">Thao tác</th>
                 </tr>
               </thead>
-              <tbody id="mergedTableBody" class="divide-y divide-slate-100">
-                <!-- Injected -->
-              </tbody>
+              <tbody id="mergedTableBody" class="divide-y divide-slate-100"></tbody>
             </table>
           </div>
         </section>
@@ -540,9 +503,7 @@
                   <th class="py-3 px-3.5 font-bold">Ý nghĩa lâm sàng &amp; Bẫy cần tránh</th>
                 </tr>
               </thead>
-              <tbody id="goldenRulesTableBody" class="divide-y divide-slate-100 text-slate-700">
-                <!-- Injected -->
-              </tbody>
+              <tbody id="goldenRulesTableBody" class="divide-y divide-slate-100 text-slate-700"></tbody>
             </table>
           </div>
         </section>
@@ -551,7 +512,7 @@
     </div>
   </main>
 
-  <!-- MODALS & TOAST -->
+  <!-- Modals & Toast -->
   <div id="backupModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/50 backdrop-blur-xs" role="dialog" aria-modal="true" aria-labelledby="backupModalTitle">
     <div class="bg-white rounded-2xl border border-slate-200 max-w-lg w-full p-5 sm:p-6 shadow-xl space-y-4">
       <div class="flex items-start justify-between gap-3">
@@ -600,13 +561,14 @@
     <span id="toastText">Đã lưu tiến độ</span>
   </div>
 
-  <!-- APPLICATION CORE LOGIC -->
+  <!-- APPLICATION LOGIC WITH FETCH JSON -->
   <script>
-    window.LESSON_DATA_STORE = window.LESSON_DATA_STORE || {};
+    window.LESSONS_MANIFEST = [];
+    window.LESSON_DATA_CACHE = {};
 
-    let currentLessonId = null; // null = Home View
-    let lessonData = null;      // { subtitle, questions, mergedPairs, goldenRules }
-    let state = null;           // Lesson state
+    let currentLessonId = null;
+    let lessonData = null;
+    let state = null;
     let confirmCallback = null;
     let toastTimeout = null;
 
@@ -724,10 +686,9 @@
       manifest.forEach(lesson => {
         if (lesson.status === 'ready') {
           totalQuestionsReady += lesson.totalQuestions;
-          // load data store if available or check localStorage
           let qList = [];
-          if (window.LESSON_DATA_STORE && window.LESSON_DATA_STORE[lesson.id]) {
-            qList = window.LESSON_DATA_STORE[lesson.id].questions || [];
+          if (window.LESSON_DATA_CACHE && window.LESSON_DATA_CACHE[lesson.id]) {
+            qList = window.LESSON_DATA_CACHE[lesson.id].questions || [];
           }
           const { answers } = getLessonProgress(lesson);
           Object.keys(answers).forEach(qIdStr => {
@@ -745,9 +706,6 @@
       return { totalQuestionsReady, totalAnsweredReady, totalCorrectReady, accuracy };
     }
 
-    /**
-     * RENDER ROUTER
-     */
     function renderApp() {
       const homeView = document.getElementById('homeView');
       const lessonView = document.getElementById('lessonView');
@@ -756,7 +714,6 @@
       const lessonSubHeader = document.getElementById('lessonSubHeader');
 
       if (!currentLessonId) {
-        // HOME VIEW
         homeView.classList.remove('hidden');
         lessonView.classList.add('hidden');
         backToHomeBtn.classList.add('hidden');
@@ -771,7 +728,6 @@
 
         renderHomeView();
       } else {
-        // LESSON VIEW
         homeView.classList.add('hidden');
         lessonView.classList.remove('hidden');
         backToHomeBtn.classList.remove('hidden');
@@ -805,8 +761,8 @@
         let correctCount = 0;
         if (isReady) {
           let qList = [];
-          if (window.LESSON_DATA_STORE && window.LESSON_DATA_STORE[lesson.id]) {
-            qList = window.LESSON_DATA_STORE[lesson.id].questions || [];
+          if (window.LESSON_DATA_CACHE && window.LESSON_DATA_CACHE[lesson.id]) {
+            qList = window.LESSON_DATA_CACHE[lesson.id].questions || [];
           }
           const { answers } = getLessonProgress(lesson);
           answeredCount = Object.keys(answers).length;
@@ -875,31 +831,33 @@
       });
     }
 
-    function openLesson(lessonId) {
+    async function openLesson(lessonId) {
       const lesson = (window.LESSONS_MANIFEST || []).find(l => l.id === lessonId);
       if (!lesson || lesson.status !== 'ready') return;
 
-      // Check if lesson data script needs to be loaded
-      if (!window.LESSON_DATA_STORE || !window.LESSON_DATA_STORE[lessonId]) {
-        const script = document.createElement('script');
-        script.src = `./data/${lessonId}.js`;
-        script.onload = () => {
-          currentLessonId = lessonId;
-          lessonData = window.LESSON_DATA_STORE[lessonId];
-          state = loadLessonState(lesson.storageKey);
-          renderApp();
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        };
-        script.onerror = () => {
-          showToast('Không thể tải tệp dữ liệu bài học!', 'error');
-        };
-        document.head.appendChild(script);
-      } else {
+      if (window.LESSON_DATA_CACHE && window.LESSON_DATA_CACHE[lessonId]) {
         currentLessonId = lessonId;
-        lessonData = window.LESSON_DATA_STORE[lessonId];
+        lessonData = window.LESSON_DATA_CACHE[lessonId];
         state = loadLessonState(lesson.storageKey);
         renderApp();
         window.scrollTo({ top: 0, behavior: 'smooth' });
+        return;
+      }
+
+      try {
+        const response = await fetch(`./data/${lessonId}.json`);
+        if (!response.ok) throw new Error('Network response was not ok');
+        const data = await response.json();
+        window.LESSON_DATA_CACHE = window.LESSON_DATA_CACHE || {};
+        window.LESSON_DATA_CACHE[lessonId] = data;
+
+        currentLessonId = lessonId;
+        lessonData = data;
+        state = loadLessonState(lesson.storageKey);
+        renderApp();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } catch (err) {
+        showToast('Không thể tải tệp dữ liệu bài học từ máy chủ!', 'error');
       }
     }
 
@@ -1371,9 +1329,6 @@
       `).join('');
     }
 
-    /**
-     * HELPERS
-     */
     function isQuestionGraded(qId) {
       const hasAnswer = state.answers[qId] !== undefined;
       if (state.mode === 'instant') return hasAnswer;
@@ -1640,9 +1595,32 @@
       modal.classList.remove('flex');
     }
 
-    /**
-     * DOM EVENT LISTENERS
-     */
+    async function initApp() {
+      try {
+        const res = await fetch('./data/manifest.json');
+        if (!res.ok) throw new Error('Failed to load manifest.json');
+        window.LESSONS_MANIFEST = await res.json();
+      } catch (e) {
+        showToast('Không thể tải danh sách bài học từ manifest.json', 'error');
+        window.LESSONS_MANIFEST = [];
+      }
+
+      // Preload ready lessons into cache for global stats
+      const readyLessons = window.LESSONS_MANIFEST.filter(l => l.status === 'ready');
+      for (const lesson of readyLessons) {
+        try {
+          const r = await fetch(`./data/${lesson.id}.json`);
+          if (r.ok) {
+            const data = await r.json();
+            window.LESSON_DATA_CACHE = window.LESSON_DATA_CACHE || {};
+            window.LESSON_DATA_CACHE[lesson.id] = data;
+          }
+        } catch (err) {}
+      }
+
+      renderApp();
+    }
+
     document.addEventListener('DOMContentLoaded', () => {
       document.getElementById('backToHomeBtn').addEventListener('click', () => {
         currentLessonId = null;
@@ -1653,20 +1631,18 @@
       });
 
       document.getElementById('globalRetryWrongBtn').addEventListener('click', () => {
-        // Find first ready lesson with wrong questions
         const manifest = window.LESSONS_MANIFEST || [];
         const readyLesson = manifest.find(l => l.status === 'ready');
         if (readyLesson) {
           openLesson(readyLesson.id);
           setTimeout(() => {
             retryWrongQuestions();
-          }, 150);
+          }, 200);
         } else {
           showToast('Chưa có bài học nào sẵn sàng!', 'error');
         }
       });
 
-      // Tabs
       document.getElementById('tabPracticeBtn').addEventListener('click', () => {
         state.activeTab = 'practice';
         saveLessonState();
@@ -1679,7 +1655,6 @@
         renderLessonView();
       });
 
-      // Mode
       document.getElementById('modeInstantBtn').addEventListener('click', () => {
         if (state.mode === 'instant') return;
         state.mode = 'instant';
@@ -1759,14 +1734,13 @@
         }
       });
 
-      document.getElementById('modalApplyRestoreBtn').addEventListener('click', () => {
+      document.getElementById('modalApplyRestoreBtn').addEventListener('click', async () => {
         const textarea = document.getElementById('backupCodeTextarea');
         const feedback = document.getElementById('backupModalFeedback');
         try {
           const parsed = decodeProgressCode(textarea.value);
           if (parsed.l && parsed.l !== currentLessonId) {
-            // switch lesson if needed
-            openLesson(parsed.l);
+            await openLesson(parsed.l);
           }
           state.answers = parsed.a || {};
           state.flags = parsed.f || {};
@@ -1820,8 +1794,7 @@
         }
       });
 
-      // Initial render: Home View
-      renderApp();
+      initApp();
     });
   </script>
 </body>

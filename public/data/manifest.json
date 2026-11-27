@@ -1,0 +1,42 @@
+[
+  {
+    "id": "bai-4",
+    "code": "Bài 4",
+    "title": "Chuẩn bị bệnh nhân trước mổ và chăm sóc sau mổ",
+    "storageKey": "ctump_ncs1_bai4_v1",
+    "totalQuestions": 0,
+    "status": "pending"
+  },
+  {
+    "id": "bai-8",
+    "code": "Bài 8",
+    "title": "Khám bẹn - đùi",
+    "storageKey": "ctump_ncs1_bai8_v1",
+    "totalQuestions": 0,
+    "status": "pending"
+  },
+  {
+    "id": "bai-9",
+    "code": "Bài 9",
+    "title": "Hội chứng viêm phúc mạc",
+    "storageKey": "ctump_ncs1_bai9_vpm_v1",
+    "totalQuestions": 66,
+    "status": "ready"
+  },
+  {
+    "id": "bai-18",
+    "code": "Bài 18",
+    "title": "Khám mạch máu ngoại biên",
+    "storageKey": "ctump_ncs1_bai18_v1",
+    "totalQuestions": 41,
+    "status": "ready"
+  },
+  {
+    "id": "de-2",
+    "code": "Đề 2",
+    "title": "Đề thi tổng hợp HK3 (2025-2026) - Mã đề 0002",
+    "storageKey": "ctump_ncs1_de2_v1",
+    "totalQuestions": 55,
+    "status": "ready"
+  }
+]

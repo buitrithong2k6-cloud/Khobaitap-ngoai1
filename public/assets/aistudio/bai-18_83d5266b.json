@@ -1,0 +1,985 @@
+{
+  "id": "bai-18",
+  "code": "Bài 18",
+  "title": "Khám mạch máu ngoại biên",
+  "subtitle": "Bài 18: Khám mạch máu ngoại biên (Tr. 157–169)",
+  "storageKey": "ctump_ncs1_bai18_v1",
+  "questions": [
+    {
+      "id": 1,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 1",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Huyết khối động mạch cấp gây tắc động mạch cấp tính được nghi ngờ nếu bệnh nhân đã có sẵn những triệu chứng của tắc động mạch mạn như:",
+      "options": [
+        "Đau dọc theo rễ thần kinh",
+        "Đau cách hồi hoặc thậm chí đau lúc nghỉ",
+        "Đau vùng khớp",
+        "Huyết khối tĩnh mạch sâu"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai: Đau dọc rễ thần kinh gợi ý bệnh lý chèn ép rễ hoặc tủy sống.",
+        "Đúng: Đau cách hồi hoặc đau lúc nghỉ chứng tỏ bệnh nhân có nền xơ vữa tắc động mạch mạn trước đó.",
+        "Sai: Đau vùng khớp gợi ý bệnh lý cơ xương khớp như viêm xương khớp háng, gối.",
+        "Sai: Huyết khối tĩnh mạch sâu thuộc hệ tĩnh mạch, không phải tiền triệu của huyết khối động mạch."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.1.1.1, tr. 158): Huyết khối động mạch cấp (acute arterial thrombosis) thường hình thành trên nền mảng xơ vữa động mạch mạn tính sẵn có, do đó được nghi ngờ khi bệnh nhân đã có tiền sử triệu chứng thiếu máu nuôi chi mạn như đau cách hồi hoặc đau lúc nghỉ (khác với huyết nghẽn động mạch vốn xảy ra đột ngột ở người chưa từng đau cách hồi)."
+    },
+    {
+      "id": 2,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 2",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Thăm khám bệnh nhân có thông động tĩnh mạch, khi bịt được lỗ thông động tĩnh mạch nhịp tim bệnh nhân sẽ chậm lại, còn gọi là:",
+      "options": [
+        "Dấu Branham",
+        "Dấu Lasègue",
+        "Dấu Cullen",
+        "Dấu Harzer"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng: [Ngoài giáo trình] Dấu Branham (nghiệm pháp Nicoladoni-Branham) dương tính khi ép tắt lỗ thông động-tĩnh mạch làm giảm nhịp tim.",
+        "Sai: [Ngoài giáo trình] Dấu Lasègue là nghiệm pháp khám căng rễ thần kinh tọa.",
+        "Sai: Dấu Cullen là vết bầm máu quanh rốn gặp trong viêm tụy cấp thể xuất huyết.",
+        "Sai: [Ngoài giáo trình] Dấu Harzer là sờ thấy mỏm thất phải đập ở vùng thượng vị."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Khám mạch máu ngoại biên & Bài 6, tr. 54): Trong bệnh lý thông động - tĩnh mạch (AVF), luồng thông tắt áp lực cao làm tăng hồi lưu tĩnh mạch về tim và gây nhịp tim nhanh; khi dùng ngón tay ép bịt được lỗ thông động - tĩnh mạch, sức cản ngoại biên tăng đột ngột và lưu lượng máu về tim giảm làm nhịp tim chậm lại phản xạ, gọi là dấu hiệu Branham dương tính. Dấu Cullen được đề cập trong Bài 6 (tr. 54) là dấu bầm máu quanh rốn."
+    },
+    {
+      "id": 3,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Gộp Câu 3 & 22",
+      "isTrap": true,
+      "errataNote": "Bẫy kinh điển phân biệt đau cách hồi tĩnh mạch và động mạch: Đau cách hồi động mạch xuất hiện sau một quãng đường CỐ ĐỊNH, còn đau cách hồi tĩnh mạch có khoảng cách đi lại HAY THAY ĐỔI (Câu hỏi tự lượng giá Câu 2, tr. 169).",
+      "question": "Đau cách hồi do bệnh lý tĩnh mạch có đặc điểm, CHỌN CÂU SAI:",
+      "options": [
+        "Đau khi đi một quãng đường, song khoảng cách đi lại hay thay đổi",
+        "Đau chỉ giảm khi bệnh nhân ngồi nghỉ, kê chi lên cao",
+        "Càng được khẳng định nếu chi bị sưng phù hoặc nếu có xơ hóa mỡ da ở cẳng chân",
+        "Đau khi đi lại một quãng đường cố định"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Sai (đây là đặc điểm đúng của đau cách hồi tĩnh mạch): Quãng đường gây đau thay đổi tùy mức độ ứ trệ tĩnh mạch.",
+        "Sai (đây là đặc điểm đúng của đau cách hồi tĩnh mạch): Kê cao chi giúp dẫn lưu máu tĩnh mạch về tim tốt hơn.",
+        "Sai (đây là đặc điểm đúng của đau cách hồi tĩnh mạch): Phù chi và xơ hóa mỡ dưới da là dấu hiệu suy tĩnh mạch mạn.",
+        "Đúng (là phát biểu SAI): Đau sau khi đi một quãng đường cố định là đặc điểm của đau cách hồi động mạch."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Câu hỏi tự lượng giá Câu 2, tr. 169 & Đáp án tr. 175): Đau cách hồi tĩnh mạch (venous claudication) xuất hiện khi đi lại nhưng khoảng cách đi được thay đổi chứ không cố định, chỉ giảm đau khi ngồi nghỉ và kê chi lên cao, và càng rõ ràng nếu kèm phù chi hoặc xơ hóa mô mỡ dưới da ở cẳng chân."
+    },
+    {
+      "id": 4,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Gộp Câu 4 & 18",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Vị trí loét do bệnh lý tĩnh mạch chi dưới thường ở:",
+      "options": [
+        "1/3 dưới cẳng chân, phía trên mắt cá ngoài",
+        "Mu bàn chân và gót chân",
+        "1/3 dưới cẳng chân, phía trên mắt cá trong",
+        "Đầu ngón chân"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Sai: Phía trên mắt cá ngoài không phải vùng dẫn lưu tĩnh mạch hiển lớn chịu áp lực cao nhất.",
+        "Sai: Gót chân và vùng tì đè thường gặp loét do thiếu máu động mạch hoặc loét thần kinh.",
+        "Đúng: Vùng 1/3 dưới mặt trong cẳng chân (trên mắt cá trong) là vị trí điển hình của loét tĩnh mạch.",
+        "Sai: Loét - hoại tử khô ở đầu ngón chân là đặc điểm của tắc động mạch mạn tính."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.2 & Câu hỏi tự lượng giá Câu 4, tr. 169): Vùng 1/3 dưới mặt trong cẳng chân ngay phía trên mắt cá trong (vùng cổ chân trong, nơi tập trung các tĩnh mạch xuyên Cockett và tĩnh mạch hiển lớn) chịu áp lực tĩnh mạch cao nhất khi đứng nên dễ xảy ra loạn dưỡng, xơ hóa mỡ dưới da và hình thành ổ loét tĩnh mạch mạn tính."
+    },
+    {
+      "id": 5,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 5",
+      "isTrap": true,
+      "errataNote": "Lưu ý bẫy sách giáo trình Ngoại cơ sở 1 (Câu 5, tr. 169 & Đáp án tr. 175): Khi hỏi nghiệm pháp đánh giá van tĩnh mạch nông, sách chọn nghiệm pháp Schwartz (gõ sóng truyền ngược) làm đáp án chuẩn thay vì Trendelenburg.",
+      "question": "Người khám dùng ngón tay gõ từng nhịp vào tĩnh mạch giãn, tay kia đặt lên tĩnh mạch đó ở đoạn dưới. Đây là cách thực hiện nghiệm pháp:",
+      "options": [
+        "Schwartz",
+        "Trendelenburg",
+        "Pratt",
+        "Perthes"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng: Nghiệm pháp Schwartz gõ vào thân tĩnh mạch giãn ở trên để cảm nhận sóng xung truyền ngược xuống dưới.",
+        "Sai: Nghiệm pháp Trendelenburg dùng garô chẹn tĩnh mạch hiển lớn ở đùi rồi quan sát độ đổ đầy khi đứng dậy.",
+        "Sai: Nghiệm pháp Pratt dùng băng thun quấn từ bàn chân lên đùi và tháo dần để tìm tĩnh mạch xuyên suy.",
+        "Sai: Nghiệm pháp Perthes cột băng thun dưới gối và cho bệnh nhân đi bộ 3–5 phút để đánh giá tĩnh mạch sâu."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.2.2, tr. 168 & Câu 5 tr. 169): Nghiệm pháp Schwartz thực hiện bằng cách dùng ngón tay gõ nhẹ từng nhịp vào đoạn trên của thân tĩnh mạch hiển giãn, bàn tay kia đặt ở đoạn dưới tĩnh mạch đó; nếu cảm nhận được sóng xung truyền ngược từ trên xuống chứng tỏ các van tĩnh mạch nông đã bị suy."
+    },
+    {
+      "id": 6,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 6",
+      "isTrap": true,
+      "errataNote": "Câu hỏi phân loại yếu tố nguy cơ huyết khối tĩnh mạch sâu (DVT) trong bộ đề Ngoại cơ sở 1: 'Yếu tố gia đình' đơn thuần không đặc hiệu nên được chọn là đáp án NGOẠI TRỪ.",
+      "question": "Những yếu tố nguy cơ gây huyết khối tĩnh mạch sâu, NGOẠI TRỪ:",
+      "options": [
+        "Tiền sử phẫu thuật thay khớp háng",
+        "Thuốc (đặc biệt hormon, thuốc tránh thai...)",
+        "Yếu tố gia đình",
+        "Rối loạn đông máu"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Sai (là yếu tố nguy cơ cao): Phẫu thuật chỉnh hình lớn như thay khớp háng gây ứ trệ và tổn thương nội mạc mạch.",
+        "Sai (là yếu tố nguy cơ rõ rệt): Thuốc nội tiết và thuốc tránh thai đường uống làm tăng nguy cơ huyết khối tĩnh mạch.",
+        "Đúng (là ngoại trừ): Yếu tố gia đình chung chung không được xếp trực tiếp như phẫu thuật, thuốc nội tiết và rối loạn đông máu.",
+        "Sai (là yếu tố nguy cơ trực tiếp): Rối loạn tăng đông máu thuộc tam chứng Virchow gây huyết khối tĩnh mạch sâu."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 4 & Bài 18): Huyết khối tĩnh mạch sâu (DVT) hình thành dựa trên tam chứng Virchow (ứ trệ tuần hoàn, tổn thương thành mạch, tình trạng tăng đông), gặp điển hình sau phẫu thuật thay khớp háng (như tình huống Câu 42), dùng thuốc nội tiết/thuốc tránh thai dạng uống và các rối loạn đông máu; 'yếu tố gia đình' chung chung không phải yếu tố nguy cơ trực tiếp đặc hiệu trong đề lượng giá."
+    },
+    {
+      "id": 7,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 7",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Bệnh nhân đau cách hồi khi xuất hiện triệu chứng đau lúc nghỉ là dấu hiệu của khởi phát:",
+      "options": [
+        "Thiếu máu nuôi chi trầm trọng",
+        "Viêm tắc tĩnh mạch",
+        "Chèn ép rễ thần kinh",
+        "Tất cả đều sai"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng: Đau lúc nghỉ báo hiệu lưu lượng máu động mạch giảm nặng không đủ nuôi mô ngay cả khi không vận động.",
+        "Sai: Viêm tắc tĩnh mạch gây đau căng cứng và đỏ da dọc đường đi tĩnh mạch nông.",
+        "Sai: Chèn ép rễ thần kinh gây đau lan theo rễ thần kinh, thường thay đổi theo tư thế cột sống.",
+        "Sai: Phương án A chính xác theo diễn tiến lâm sàng bệnh động mạch mạn tính."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.1.1, tr. 160): Trong bệnh lý tắc động mạch mạn tính chi dưới, khi bệnh tiến triển nặng vượt qua giai đoạn đau cách hồi và xuất hiện triệu chứng đau lúc nghỉ (rest pain) chứng tỏ tình trạng thiếu máu nuôi chi trầm trọng (critical limb ischemia), báo hiệu nguy cơ loét và hoại tử chi."
+    },
+    {
+      "id": 8,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 8",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Triệu chứng đau do huyết khối tĩnh mạch sâu có đặc điểm sau:",
+      "options": [
+        "Đau dữ dội chi khi vận động, giảm đau chậm khi nghỉ ngơi và đưa chi lên cao",
+        "Đau dữ dội chi khi vận động, giảm đau nhanh khi nghỉ ngơi",
+        "Đau dữ dội chi khi để chi nằm ngang, giảm đau khi nghỉ ngơi và đưa chi lên cao",
+        "Đau dữ dội chi khi vận động, giảm đau khi đứng lại"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng: Đau tăng khi vận động do ứ trệ hồi lưu tĩnh mạch sâu và chỉ giảm chậm khi nghỉ ngơi kèm kê cao chi.",
+        "Sai: Đau giảm nhanh ngay khi dừng lại nghỉ ngơi là đặc điểm của đau cách hồi động mạch.",
+        "Sai: Đau tăng khi nằm ngang là đặc điểm của đau lúc nghỉ do thiếu máu động mạch trầm trọng.",
+        "Sai: Đứng yên một chỗ làm máu tĩnh mạch ứ trệ thêm nên không làm giảm đau."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.2, tr. 164–165): Khi có huyết khối tĩnh mạch sâu (DVT), dòng máu trở về tim bị cản trở gây tăng áp lực tĩnh mạch và phù nề mô kẽ; bệnh nhân đau dữ dội chi khi vận động (gấp mu bàn chân hoặc đi lại) và chỉ giảm đau chậm sau khi nghỉ ngơi kết hợp kê chi lên cao."
+    },
+    {
+      "id": 9,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 9",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Dấu hiệu 6P trong tắc động mạch cấp tính, dấu hiệu xuất hiện cho biết tiên lượng xấu:",
+      "options": [
+        "Chi lạnh",
+        "Mất mạch",
+        "Đau",
+        "Liệt (yếu cơ)"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Sai: Chi lạnh xuất hiện sớm do giảm tưới máu ngoại biên nhưng chưa phản ánh hoại tử cơ không hồi phục.",
+        "Sai: Mất mạch là dấu hiệu chẩn đoán xác định tắc động mạch ngay từ đầu.",
+        "Sai: Đau là triệu chứng khởi phát đầu tiên của tắc động mạch cấp tính.",
+        "Đúng: Yếu cơ hoặc liệt chứng tỏ thiếu máu thần kinh - cơ nặng nề, báo hiệu tiên lượng xấu."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.1.1.1, tr. 157): Yếu cơ (và liệt - Paralysis trong hội chứng 6P) là dấu hiệu tiên lượng xấu trong tắc động mạch cấp tính, đặc biệt cần thăm khám kỹ các nhóm cơ ở khoang cẳng chân trước và sau bằng cách ấn nhẹ nhàng; khi cơ đã liệt và cứng cơ thường báo hiệu thiếu máu không hồi phục."
+    },
+    {
+      "id": 10,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 10",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Thăm khám bệnh nhân có thông động tĩnh mạch, khi bịt được lỗ thông động tĩnh mạch nhịp tim bệnh nhân sẽ:",
+      "options": [
+        "Nhanh hơn",
+        "Chậm lại",
+        "Không thay đổi",
+        "Rối loạn nhịp"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai: Nhịp tim nhanh hơn gặp khi lỗ thông đang mở do tăng lượng máu tĩnh mạch đổ về tim.",
+        "Đúng: Ép tắt lỗ thông làm tăng sức cản ngoại biên và giảm tiền tải đột ngột khiến nhịp tim chậm lại.",
+        "Sai: Ở bệnh nhân thông động - tĩnh mạch thực sự, nhịp tim sẽ giảm rõ rệt khi ép tắt luồng thông.",
+        "Sai: Phản xạ áp thụ thể gây giảm tần số tim sinh lý chứ không gây loạn nhịp."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Khám mạch máu ngoại biên): Khi ép bịt lỗ thông động - tĩnh mạch, máu không còn đi tắt từ động mạch sang tĩnh mạch nữa làm tăng sức cản mạch hệ thống và giảm lượng máu tĩnh mạch hồi lưu về nhĩ phải, kích thích cung phản xạ áp thụ thể làm nhịp tim bệnh nhân chậm lại (dấu hiệu Branham)."
+    },
+    {
+      "id": 11,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 11",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Chụp mạch máu kỹ thuật số xóa nền (DSA) cho chúng ta những thông tin sau, CHỌN CÂU SAI:",
+      "options": [
+        "Vị trí hình thái tổn thương mạch máu",
+        "Tình trạng tuần hoàn bàng hệ",
+        "Sự tái hiện đầu xa có hay không",
+        "Có tắc tĩnh mạch sâu hay không"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Sai (là thông tin DSA cung cấp): DSA xác định chính xác vị trí, chiều dài và mức độ hẹp tắc động mạch.",
+        "Sai (là thông tin DSA cung cấp): DSA hiển thị rõ mạng lưới tuần hoàn bàng hệ quanh chỗ tắc.",
+        "Sai (là thông tin DSA cung cấp): DSA cho biết đoạn động mạch phía hạ lưu có tái hiện thuốc cản quang hay không.",
+        "Đúng (là phát biểu SAI): Đánh giá tắc tĩnh mạch sâu sử dụng siêu âm Doppler tĩnh mạch, không dùng DSA động mạch."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Khám mạch máu ngoại biên): Chụp mạch máu kỹ thuật số xóa nền (DSA) là tiêu chuẩn vàng hình ảnh học trước can thiệp động mạch, giúp đánh giá chính xác vị trí và hình thái tổn thương mạch máu, mức độ phát triển tuần hoàn bàng hệ cũng như sự tái hiện mạch máu đầu xa để chọn phương pháp phẫu thuật bắc cầu hay nong đặt stent; DSA không dùng để khảo sát huyết khối tĩnh mạch sâu."
+    },
+    {
+      "id": 12,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Gộp Câu 12 & 32",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Triệu chứng đau lúc nghỉ ở bệnh nhân tắc động mạch mạn tính chi dưới có đặc điểm sau:",
+      "options": [
+        "Thuốc giảm đau mạnh không hết đau và càng ngày trầm trọng hơn",
+        "Đau lúc nghỉ thường giảm khi bệnh nhân để chân cao",
+        "Đau thường giảm khi bệnh nhân để chi nằm ngang",
+        "Chân đau thiếu máu có màu hồng nhạt"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng: Thuốc giảm đau mạnh chỉ làm giảm nhẹ triệu chứng, không hết đau hẳn và bệnh ngày càng trầm trọng hơn.",
+        "Sai: Kê chân cao làm giảm áp lực trọng lực tưới máu động mạch nên làm cơn đau tăng dữ dội hơn.",
+        "Sai: Bệnh nhân không thể nằm ngửa để chân phẳng ngang trên giường vì đau sẽ tăng lên.",
+        "Sai: Chân đau thiếu máu trầm trọng có màu đỏ tím (đỏ tía), các ngón màu xám hoặc trắng bệch."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.1.1, tr. 160): Ở bệnh nhân tắc động mạch mạn tính giai đoạn đau lúc nghỉ, thuốc giảm đau mạnh chỉ làm giảm nhẹ triệu chứng nhưng không hết đau và càng ngày càng trầm trọng hơn; bệnh nhân không thể nằm ngửa để chân phẳng ngang trên giường mà thường phải ngồi thõng chân xuống cạnh giường."
+    },
+    {
+      "id": 13,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Gộp Câu 13 & 27",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Nghiệm pháp nào dưới đây sử dụng để đánh giá van tĩnh mạch sâu và tĩnh mạch xuyên:",
+      "options": [
+        "Nghiệm pháp Schwartz",
+        "Nghiệm pháp Perthes",
+        "Nghiệm pháp Pratt",
+        "Nghiệm pháp Trendelenburg"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai: Nghiệm pháp Schwartz dùng để đánh giá suy van hệ thống tĩnh mạch nông.",
+        "Đúng: Nghiệm pháp Perthes kiểm tra sự thông thoáng của tĩnh mạch sâu và chức năng van tĩnh mạch sâu - xuyên.",
+        "Sai: Nghiệm pháp Pratt dùng để xác định vị trí các van tĩnh mạch xuyên bị suy.",
+        "Sai: Nghiệm pháp Trendelenburg đánh giá suy van tĩnh mạch nông (hiển lớn) và van tĩnh mạch xuyên."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.2.2, tr. 168): Trong phần 'Đánh giá van các tĩnh mạch sâu', nghiệm pháp Perthes thực hiện bằng cách cột băng thun dưới gối và cho bệnh nhân đi bộ 3–5 phút; nếu các tĩnh mạch giãn xẹp xuống chứng tỏ hệ thống tĩnh mạch sâu và tĩnh mạch xuyên bình thường, ngược lại nếu vẫn giãn ngoằn ngoèo chứng tỏ tĩnh mạch sâu và tĩnh mạch xuyên bị tổn thương."
+    },
+    {
+      "id": 14,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 14",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Để đảm bảo tuần hoàn bàn tay và ngón tay được bảo vệ khỏi sự tắc động mạch có thể xảy ra, động mạch quay và trụ có sự thông nối tạo thành cung gan tay nông và cung gan tay sâu. Cung gan tay sâu được tạo bởi sự thông nối giữa:",
+      "options": [
+        "Động mạch trụ với nhánh gan tay nông của động mạch quay",
+        "Động mạch trụ với nhánh gan tay sâu của động mạch quay",
+        "Động mạch quay với nhánh gan tay nông của động mạch trụ",
+        "Động mạch quay với nhánh gan tay sâu của động mạch trụ"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Sai: [Ngoài giáo trình] Động mạch trụ nối với nhánh gan tay nông của động mạch quay tạo thành cung gan tay nông.",
+        "Sai: [Ngoài giáo trình] Cung gan tay sâu do thân chính động mạch quay tạo nên, không phải nhánh gan tay sâu của động mạch quay.",
+        "Sai: [Ngoài giáo trình] Nhánh gan tay nông của động mạch trụ tham gia tạo cung gan tay nông.",
+        "Đúng: [Ngoài giáo trình] Tận cùng của động mạch quay thông nối với nhánh gan tay sâu của động mạch trụ tạo thành cung gan tay sâu."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Khám động mạch chi trên): Về giải phẫu ứng dụng khi thực hiện nghiệm pháp Allen đánh giá tuần hoàn bàn tay, cung gan tay nông chủ yếu do động mạch trụ nối với nhánh gan tay nông của động mạch quay, còn cung gan tay sâu chủ yếu do động mạch quay nối với nhánh gan tay sâu của động mạch trụ."
+    },
+    {
+      "id": 15,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Gộp Câu 15 & 20",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Đau cách hồi điển hình do tắc động mạch mạn tính có đặc điểm:",
+      "options": [
+        "Đau ở chân, xảy ra sau khi bước đi, hết đau khi dừng lại nghỉ ngơi",
+        "Đau trong cơ, chỉ xảy ra khi cơ đó vận động, hết đau khi dừng lại nghỉ ngơi",
+        "Đau kiểu rát bỏng ở bàn chân, xảy ra sau khi đi lại một khoảng cách nhất định",
+        "Đau từng cơn, đau khi đi lại một quãng đường nhất định, hết đau khi nghỉ"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai: Không nêu rõ vị trí đau đặc hiệu nằm trong khối cơ đang thiếu máu khi vận động.",
+        "Đúng: Đau cách hồi động mạch là đau trong khối cơ vận động do thiếu oxy và hết đau nhanh khi đứng nghỉ.",
+        "Sai: Đau rát bỏng ở bàn chân không phải tính chất đặc hiệu của đau cách hồi cơ.",
+        "Sai: Chưa chỉ rõ bản chất đau xuất hiện ngay trong khối cơ khi cơ đó hoạt động."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.1.1, tr. 159 & Câu hỏi tự lượng giá Câu 3, tr. 169): Đau cách hồi điển hình do tắc động mạch mạn tính có đặc điểm là đau trong cơ, chỉ xảy ra khi cơ đó vận động (do nhu cầu oxy tăng vượt quá khả năng cung cấp qua chỗ hẹp) và hết đau khi đứng lại nghỉ ngơi."
+    },
+    {
+      "id": 16,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 16",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Nghiệm pháp đánh giá van tĩnh mạch xuyên:",
+      "options": [
+        "Nghiệm pháp Perthes",
+        "Nghiệm pháp Trendelenburg",
+        "Nghiệm pháp Pratt",
+        "Nghiệm pháp Schwartz"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Sai: Nghiệm pháp Perthes đánh giá chủ yếu hệ thống tĩnh mạch sâu và tĩnh mạch xuyên khi đi bộ.",
+        "Sai: Nghiệm pháp Trendelenburg đánh giá suy van tĩnh mạch nông và tĩnh mạch xuyên.",
+        "Đúng: Nghiệm pháp Pratt dùng băng thun cuộn tháo dần từ trên xuống để phát hiện vị trí van tĩnh mạch xuyên bị suy.",
+        "Sai: Nghiệm pháp Schwartz gõ sóng truyền ngược để đánh giá suy van tĩnh mạch nông."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.2.2, tr. 168, Hình 18.4): Nghiệm pháp Pratt thực hiện bằng cách nâng cao chân làm xẹp tĩnh mạch, quấn băng thun từ bàn chân lên đùi và buộc garô gốc đùi, sau đó tháo dần băng thun từ trên xuống dưới; chỗ tĩnh mạch phồng lên ngay dưới vòng băng tháo ra chính là vị trí van tĩnh mạch xuyên bị suy."
+    },
+    {
+      "id": 17,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 17",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Hướng di chuyển của dòng máu trong tĩnh mạch chi dưới về tim như sau:",
+      "options": [
+        "Từ tĩnh mạch nông vào hệ thống tĩnh mạch sâu qua tĩnh mạch xuyên và trở về tim mà không có hướng ngược lại",
+        "Từ tĩnh mạch nông qua tĩnh mạch xuyên vào hệ thống tĩnh mạch sâu và ngược lại",
+        "Từ tĩnh mạch nông, tĩnh mạch xuyên, hệ thống tĩnh mạch sâu riêng biệt trở về tim",
+        "Tất cả đều đúng"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng: Nhờ hệ thống van một chiều, máu tĩnh mạch chảy một chiều từ nông qua tĩnh mạch xuyên vào sâu rồi về tim.",
+        "Sai: Dòng máu chảy ngược từ tĩnh mạch sâu ra tĩnh mạch nông là tình trạng bệnh lý suy van tĩnh mạch xuyên.",
+        "Sai: Hệ tĩnh mạch nông đổ vào hệ tĩnh mạch sâu qua các tĩnh mạch xuyên và quai tĩnh mạch hiển trước khi về tim.",
+        "Sai: Chỉ có cơ chế dòng chảy một chiều từ nông vào sâu là sinh lý bình thường."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.2.1, tr. 164): Hệ thống van tĩnh mạch chi dưới hoạt động như các van một chiều kết hợp bơm cơ cẳng chân, giúp đẩy máu di chuyển từ hệ tĩnh mạch nông xuyên qua các tĩnh mạch xuyên vào hệ thống tĩnh mạch sâu và dẫn về tĩnh mạch chủ dưới để trở về tim mà không chảy ngược chiều."
+    },
+    {
+      "id": 18,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 19",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Đau chi trong tắc động mạch cấp tính có tính chất:",
+      "options": [
+        "Đau rất dữ dội và đột ngột",
+        "Đau khi đi lại một quãng đường nhất định",
+        "Đau khi đi lại trên đường gập ghềnh",
+        "Đau âm ỉ giảm dần theo thời gian"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng: Tắc nghẽn dòng máu nuôi đột ngột gây thiếu máu mô cấp tính nên đau khởi phát dữ dội và đột ngột.",
+        "Sai: Đau sau khi đi lại một quãng đường nhất định là đau cách hồi của tắc động mạch mạn tính.",
+        "Sai: Tính chất đường gập ghềnh không phải yếu tố đặc hiệu của tắc động mạch cấp.",
+        "Sai: Đau không tự giảm dần mà ngày càng nặng kèm dấu hiệu thiếu máu tiến triển nếu không tái thông."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.1.1.1, tr. 157): Đau chi khởi phát đột ngột (cấp tính) là triệu chứng đầu tiên và nổi bật nhất trong hội chứng tắc động mạch cấp tính, xảy ra dữ dội ngay tại chi bị tắc mạch và không giảm khi nghỉ ngơi."
+    },
+    {
+      "id": 19,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 21",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Dấu hiệu '6P' trong tắc động mạch cấp tính là:",
+      "options": [
+        "Mất mạch, lạnh, trắng bệch, tê hoặc mất cảm giác, liệt và phù",
+        "Trắng bệch, tê hoặc mất cảm giác, teo chi và mất mạch, đau, lạnh",
+        "Tê hoặc mất cảm giác, đau, lạnh, trắng bệch, liệt và tăng sinh tuần hoàn bàng hệ",
+        "Đau, lạnh, trắng bệch, tê hoặc mất cảm giác, liệt và mất mạch"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Sai: Phù chi không thuộc hội chứng 6P của tắc động mạch cấp tính.",
+        "Sai: Teo chi là dấu hiệu của thiếu máu nuôi chi mạn tính kéo dài.",
+        "Sai: Tăng sinh tuần hoàn bàng hệ gặp trong tắc động mạch mạn tính.",
+        "Đúng: Đủ 6 chữ P: Pain (đau), Poikilothermia (lạnh), Pallor (trắng bệch), Paresthesia (tê), Paralysis (liệt), Pulselessness (mất mạch)."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Câu hỏi tự lượng giá Câu 1, tr. 169 & Đáp án tr. 175): Hội chứng '6P' kinh điển chẩn đoán tắc động mạch cấp tính bao gồm 6 triệu chứng: Đau (Pain), Lạnh chi (Poikilothermia), Trắng bệch (Pallor), Tê hoặc mất cảm giác (Paresthesia), Liệt (Paralysis) và Mất mạch (Pulselessness)."
+    },
+    {
+      "id": 20,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 23",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Tĩnh mạch sâu của chi dưới đảm nhận bao nhiêu phần trăm lưu lượng máu trở về tim:",
+      "options": [
+        "70%",
+        "80%",
+        "90%",
+        "95%"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Sai: Tỷ lệ 70% thấp hơn lưu lượng thực tế mà hệ tĩnh mạch sâu chi dưới đảm nhận.",
+        "Sai: Tỷ lệ 80% chưa chính xác theo phân bố lưu lượng tĩnh mạch chi dưới.",
+        "Đúng: [Ngoài giáo trình] Hệ tĩnh mạch sâu đi kèm các động mạch lớn đảm nhận khoảng 90% lượng máu tĩnh mạch chi dưới về tim.",
+        "Sai: Tỷ lệ 95% cao hơn mức sinh lý (hệ tĩnh mạch nông đảm nhận 10% còn lại)."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.2.1, tr. 164): Hệ thống tĩnh mạch chi dưới gồm tĩnh mạch sâu, tĩnh mạch nông và tĩnh mạch xuyên; trong đó hệ tĩnh mạch sâu nằm sâu trong các khoang cơ đảm nhận khoảng 90% lưu lượng máu tĩnh mạch chi dưới trở về tĩnh mạch chủ dưới và nhĩ phải."
+    },
+    {
+      "id": 21,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 24",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Triệu chứng của bệnh lý tắc động mạch mạn tính là:",
+      "options": [
+        "Tĩnh mạch giãn",
+        "Tắc mạch cấp",
+        "Loét tĩnh mạch",
+        "Đau cách hồi"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Sai: Tĩnh mạch giãn thuộc nhóm bệnh lý suy tĩnh mạch chi dưới.",
+        "Sai: Tắc mạch cấp là hội chứng thiếu máu cấp tính chứ không phải triệu chứng đặc trưng của bệnh lý mạn tính.",
+        "Sai: Loét tĩnh mạch nằm ở mặt trong cổ chân do ứ trệ tĩnh mạch mạn.",
+        "Đúng: Đau cách hồi là triệu chứng cơ năng điển hình nhất của bệnh lý tắc động mạch mạn tính."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.1.1, tr. 159): Đau cách hồi (đau trong khối cơ khi vận động một quãng đường nhất định và giảm khi đứng nghỉ) là triệu chứng lâm sàng điển hình giúp nhận diện bệnh lý tắc động mạch mạn tính chi dưới."
+    },
+    {
+      "id": 22,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 25",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Tĩnh mạch nông của chi dưới đảm nhận bao nhiêu phần trăm lưu lượng máu trở về tim:",
+      "options": [
+        "10%",
+        "20%",
+        "30%",
+        "40%"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng: [Ngoài giáo trình] Hệ tĩnh mạch nông (hiển lớn, hiển bé) đảm nhận khoảng 10% lưu lượng máu tĩnh mạch chi dưới về tim.",
+        "Sai: Tỷ lệ 20% cao hơn vai trò dẫn lưu của hệ tĩnh mạch nông.",
+        "Sai: Tỷ lệ 30% không đúng với sinh lý tuần hoàn tĩnh mạch chi dưới.",
+        "Sai: Tỷ lệ 40% không chính xác vì 90% máu được dẫn lưu qua hệ tĩnh mạch sâu."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.2.1, tr. 164): Hệ thống tĩnh mạch nông nằm ngay dưới da (gồm tĩnh mạch hiển lớn và tĩnh mạch hiển bé) chỉ đảm nhận khoảng 10% lưu lượng máu tĩnh mạch chi dưới trở về tim, phần lớn (90%) đi qua hệ tĩnh mạch sâu."
+    },
+    {
+      "id": 23,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 26",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Loét - hoại tử, vết trợt lâu lành do tình trạng thiểu dưỡng ở bệnh nhân tắc động mạch mạn tính có đặc điểm:",
+      "options": [
+        "Loét - hoại tử khô, thường ở đầu ngón",
+        "Loét - hoại tử nơi tì đè",
+        "Loét - hoại tử ở phía trên mắt cá trong",
+        "Loét - hoại tử ướt, hôi thối"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng: Thiếu máu nuôi tận cùng gây hoại tử khô, đóng mày đen ở đầu các ngón hoặc gót chân.",
+        "Sai: Loét nơi tì đè thường do bất động kéo dài hoặc bệnh lý thần kinh ngoại biên.",
+        "Sai: Loét phía trên mắt cá trong là vị trí đặc trưng của loét do suy tĩnh mạch mạn tính.",
+        "Sai: Hoại tử ướt, hôi thối và có khí dưới da thường gặp trong hoại tử nhiễm trùng do đái tháo đường."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.1.1, tr. 160–161 & Câu hỏi tự lượng giá Câu 4, tr. 169): Loét - hoại tử do tình trạng thiểu dưỡng ở bệnh nhân tắc động mạch mạn tính có đặc điểm là loét - hoại tử khô, thường xuất hiện ở đầu ngón chân (nơi xa nguồn cấp máu nhất) hoặc gót chân."
+    },
+    {
+      "id": 24,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Gộp Câu 28 & 30",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Bệnh nhân có triệu chứng đau cách hồi ở bắp chân, vị trí động mạch bị tắc có thể là:",
+      "options": [
+        "Tắc động mạch chày - mác",
+        "Tắc động mạch đùi nông",
+        "Tắc động mạch chủ",
+        "Tắc động mạch đùi sâu"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai: [Ngoài giáo trình] Tắc động mạch chày - mác thường gây đau cách hồi ở vùng bàn chân.",
+        "Đúng: [Ngoài giáo trình] Tắc động mạch đùi nông (đoạn ống cơ khép) gây thiếu máu khối cơ cẳng chân sau nên đau ở bắp chân.",
+        "Sai: [Ngoài giáo trình] Tắc động mạch chủ - chậu gây đau cách hồi ở vùng mông, hông và đùi.",
+        "Sai: [Ngoài giáo trình] Động mạch đùi sâu cấp máu chính cho vùng đùi và là nguồn tuần hoàn bàng hệ quan trọng."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.1.1, tr. 159): Nguyên tắc định khu vị trí tắc động mạch dựa vào vị trí đau cách hồi là tổn thương tắc nghẽn luôn nằm ở tầng động mạch phía trên nhóm cơ bị đau; do đó đau cách hồi ở bắp chân (cơ vùng cẳng chân) gợi ý vị trí tắc ở động mạch đùi nông."
+    },
+    {
+      "id": 25,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 29",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Dùng băng thun cột dưới gối của bệnh nhân, sau đó cho bệnh nhân đi bộ trong 3-5 phút. Đây là cách thực hiện nghiệm pháp:",
+      "options": [
+        "Schwartz",
+        "Trendelenburg",
+        "Pratt",
+        "Perthes"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Sai: Nghiệm pháp Schwartz dùng ngón tay gõ vào tĩnh mạch giãn ở tư thế đứng.",
+        "Sai: Nghiệm pháp Trendelenburg dùng garô chẹn ở đùi sau khi nâng cao chân cho xẹp tĩnh mạch.",
+        "Sai: Nghiệm pháp Pratt quấn băng thun từ bàn chân lên đùi rồi tháo dần từng vòng từ trên xuống.",
+        "Đúng: Nghiệm pháp Perthes cột băng thun dưới gối và cho đi bộ 3–5 phút để đánh giá hệ tĩnh mạch sâu."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.2.2, tr. 168, Hình 18.5): Nghiệm pháp Perthes được thực hiện bằng cách dùng băng thun cột ở dưới gối của bệnh nhân để chẹn hệ tĩnh mạch nông, sau đó cho bệnh nhân đi bộ, quỳ gối trong 3–5 phút rồi quan sát độ xẹp của các búi tĩnh mạch giãn phía dưới."
+    },
+    {
+      "id": 26,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 31",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Dấu hiệu '6P' trong tắc động mạch cấp tính bao gồm các triệu chứng, NGOẠI TRỪ:",
+      "options": [
+        "Mất mạch, chi lạnh",
+        "Tê hoặc mất cảm giác, liệt",
+        "Tăng sinh tuần hoàn bàng hệ",
+        "Đau, trắng bệch"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Sai (thuộc 6P): Mất mạch (Pulselessness) và chi lạnh (Poikilothermia) là hai dấu hiệu kinh điển của tắc động mạch cấp.",
+        "Sai (thuộc 6P): Tê/mất cảm giác (Paresthesia) và liệt (Paralysis) là hai dấu hiệu tổn thương thần kinh - cơ trong 6P.",
+        "Đúng (là ngoại trừ): Tuần hoàn bàng hệ cần thời gian dài để phát triển nên chỉ gặp trong tắc động mạch mạn tính.",
+        "Sai (thuộc 6P): Đau (Pain) và trắng bệch (Pallor) là hai triệu chứng khởi phát trong hội chứng 6P."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.1.1, tr. 159 & Câu 1 tr. 169): Hội chứng 6P của tắc động mạch cấp gồm Đau, Lạnh, Trắng bệch, Tê hoặc mất cảm giác, Liệt và Mất mạch; còn tăng sinh tuần hoàn bàng hệ là cơ chế thích nghi chậm trong tắc động mạch mạn tính."
+    },
+    {
+      "id": 27,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 33",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Các nguyên nhân gây đau giống như đau cách hồi bao gồm:",
+      "options": [
+        "Viêm xương khớp háng và gối",
+        "Hẹp tủy sống, thoát vị đĩa đệm",
+        "Đau cách hồi tĩnh mạch",
+        "Tất cả đều đúng"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Sai (chưa đủ): Viêm xương khớp háng và gối gây đau khi vận động đi lại (giả đau cách hồi khớp).",
+        "Sai (chưa đủ): Hẹp ống sống, thoát vị đĩa đệm gây đau cách hồi thần kinh khi đi bộ.",
+        "Sai (chưa đủ): Đau cách hồi tĩnh mạch cũng gây đau căng tức cẳng chân khi đi lại.",
+        "Đúng: Cả ba nhóm nguyên nhân xương khớp, thần kinh cột sống và tĩnh mạch đều cần chẩn đoán phân biệt với đau cách hồi động mạch."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.1.1 & 18.2): Khi thăm khám bệnh nhân than phiền đau chi dưới lúc đi lại, cần chẩn đoán phân biệt đau cách hồi động mạch với các nguyên nhân gây đau tương tự như viêm xương khớp háng và gối, hẹp ống sống/thoát vị đĩa đệm (đau cách hồi thần kinh) và đau cách hồi do suy tắc tĩnh mạch."
+    },
+    {
+      "id": 28,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 34",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Thăm khám bệnh nhân có thông động tĩnh mạch, dấu hiệu Branham dương tính là khi nhịp tim của bệnh nhân:",
+      "options": [
+        "Chậm lại",
+        "Nhanh hơn",
+        "Không thay đổi",
+        "Rối loạn nhịp"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng: [Ngoài giáo trình] Dấu hiệu Branham dương tính được xác định khi ép tắt lỗ thông động - tĩnh mạch làm nhịp tim chậm lại.",
+        "Sai: [Ngoài giáo trình] Nhịp tim nhanh hơn không phải đáp ứng của dấu hiệu Branham dương tính.",
+        "Sai: [Ngoài giáo trình] Nếu nhịp tim không thay đổi thì dấu hiệu Branham âm tính (chưa ép tắt được lỗ thông).",
+        "Sai: [Ngoài giáo trình] Không gây rối loạn nhịp tim."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Khám mạch máu ngoại biên): Dấu hiệu Branham dương tính khi người khám ấn đè làm bít hoàn toàn lỗ thông động - tĩnh mạch thì tần số tim của bệnh nhân giảm xuống (chậm lại) rõ rệt và huyết áp tâm trương tăng nhẹ."
+    },
+    {
+      "id": 29,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 35",
+      "isTrap": true,
+      "errataNote": "Phân biệt triệu chứng lâm sàng giữa Thông động - tĩnh mạch (AVF) và Phình động mạch (Aneurysm): Thông động - tĩnh mạch nổi bật với rung miu, âm thổi liên tục và tim nhanh; còn 'khối phồng đập' theo nhịp tim là đặc trưng của phình động mạch.",
+      "question": "Bệnh nhân bị thông động tĩnh mạch, khám lâm sàng có triệu chứng nào sau đây, NGOẠI TRỪ:",
+      "options": [
+        "Sờ có rung miu",
+        "Nghe có âm thổi liên tục",
+        "Tim đập nhanh",
+        "Nhìn thấy khối phồng đập"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Sai (có trong thông động-tĩnh mạch): Dòng máu xoáy áp lực cao qua lỗ thông tạo cảm giác rung miu liên tục khi sờ.",
+        "Sai (có trong thông động-tĩnh mạch): Nghe có âm thổi liên tục (mạnh lên ở thì tâm thu) là dấu hiệu đặc hiệu của thông động-tĩnh mạch.",
+        "Sai (có trong thông động-tĩnh mạch): Tăng hồi lưu tĩnh mạch về tim làm tăng cung lượng tim và gây nhịp tim nhanh.",
+        "Đúng (là ngoại trừ): Khối phồng đập theo nhịp tim là triệu chứng đặc trưng của bệnh phình động mạch (aneurysm)."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Khám mạch máu ngoại biên): Ở bệnh nhân thông động - tĩnh mạch, dòng máu chảy tắt liên tục qua lỗ thông gây sờ có rung miu, nghe có âm thổi liên tục và tim đập nhanh; trong khi nhìn/sờ thấy một khối phồng đập giãn nở theo nhịp tim là biểu hiện của bệnh lý phình động mạch."
+    },
+    {
+      "id": 30,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 36",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Hai nguyên nhân chính gây đau đột ngột (cấp tính) chi dưới không phải do bệnh lý động mạch cần loại trừ khi thăm khám là:",
+      "options": [
+        "Huyết khối tĩnh mạch cấp, nhồi máu hay chèn ép tủy sống",
+        "Thoái hóa khớp háng, bệnh lý thần kinh tọa",
+        "Viêm mô tế bào cẳng chân, viêm khớp cấp",
+        "Viêm tắc tĩnh mạch nông, suy tĩnh mạch"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng: Giáo trình nêu rõ hai nguyên nhân không do động mạch cần loại trừ là huyết khối tĩnh mạch cấp và nhồi máu/chèn ép tủy sống.",
+        "Sai: Thoái hóa khớp háng và đau thần kinh tọa thường diễn tiến bán cấp hoặc mạn tính.",
+        "Sai: Viêm mô tế bào và viêm khớp cấp có biểu hiện viêm nóng đỏ tại chỗ rõ và không phải hai nguyên nhân chính sách nêu.",
+        "Sai: Suy tĩnh mạch là bệnh lý mạn tính, khởi phát từ từ."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.1.1.1, tr. 158): Khi tiếp cận bệnh nhân đau cấp tính chi dưới đột ngột nghi tắc động mạch cấp, cần loại trừ hai nguyên nhân chính không phải do bệnh lý động mạch đó là huyết khối tĩnh mạch cấp và nhồi máu hay chèn ép tủy sống."
+    },
+    {
+      "id": 31,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 37",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Triệu chứng điển hình của tắc động mạch cấp tính (5P) là:",
+      "options": [
+        "Đau, sốt, tê, lạnh, mất mạch",
+        "Phù, đau, tê, mất mạch, liệt",
+        "Đau, tê, lạnh, mất mạch, liệt (Pain, Paresthesia, Pallor, Pulselessness, Paralysis)",
+        "Đau, tê, phù, lạnh, mất mạch"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Sai: Sốt không nằm trong bộ triệu chứng 5P kinh điển của tắc động mạch cấp.",
+        "Sai: Phù không thuộc hội chứng 5P của tắc động mạch cấp tính.",
+        "Đúng: Gồm 5 triệu chứng điển hình Pain, Paresthesia, Pallor/Poikilothermia, Pulselessness và Paralysis.",
+        "Sai: Phù chi thuộc bệnh lý tĩnh mạch hoặc bạch mạch, không nằm trong 5P động mạch."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.1.1.1, tr. 157 & Câu 1 tr. 169): Các triệu chứng điển hình của tắc động mạch cấp tính (5P/6P) bao gồm Đau (Pain), Tê/dị cảm (Paresthesia), Trắng bệch/lạnh chi (Pallor/Poikilothermia), Mất mạch (Pulselessness) và Liệt (Paralysis)."
+    },
+    {
+      "id": 32,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 38",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Dấu hiệu 'máng tĩnh mạch' ở chân bệnh nhân bị tắc động mạch:",
+      "options": [
+        "Tĩnh mạch bị đè xẹp xuống khi để chân nằm ngang",
+        "Khi đứng tĩnh mạch căng phồng, nằm giơ cao tĩnh mạch chìm xuống",
+        "Tĩnh mạch bị xẹp và chìm dưới da trông giống những cái rãnh màu xanh nhạt",
+        "Tĩnh mạch viêm tấy đỏ dưới da thành một đường dài, sờ đau"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Sai: Không phải do tác động đè ép cơ học từ bên ngoài.",
+        "Sai: Đây là hiện tượng thay đổi thể tích tĩnh mạch theo trọng lực thông thường.",
+        "Đúng: Do thiếu máu động mạch đến chi nên các tĩnh mạch nông xẹp lép, lõm xuống thành rãnh màu xanh nhạt.",
+        "Sai: Tĩnh mạch viêm tấy đỏ thành đường dài, sờ đau là biểu hiện của viêm tĩnh mạch huyết khối nông."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.1.2.1, tr. 161): Khi quan sát (nhìn) chi bị thiếu máu động mạch nặng, do lượng máu động mạch bơm xuống chi quá ít nên hệ tĩnh mạch nông không có máu đổ đầy, bị xẹp và chìm lõm dưới da tạo thành những rãnh màu xanh nhạt gọi là dấu hiệu 'máng tĩnh mạch' (venous guttering)."
+    },
+    {
+      "id": 33,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 39",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Những nguyên nhân gây huyết nghẽn động mạch trong tắc động mạch cấp cần nghĩ đến nếu bệnh nhân có:",
+      "options": [
+        "Rung nhĩ",
+        "Nhồi máu cơ tim gần đây",
+        "Bệnh lý van tim được biết trước đó",
+        "Tất cả a và b, c đều đúng"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Sai (chưa đủ): Rung nhĩ gây ứ trệ máu tạo cục máu đông ở tiểu nhĩ trái dễ bắn lên gây huyết nghẽn động mạch.",
+        "Sai (chưa đủ): Nhồi máu cơ tim gần đây tạo huyết khối bám thành thất trái có thể bong ra gây thuyên tắc.",
+        "Sai (chưa đủ): Bệnh lý van tim (hẹp van hai lá, van nhân tạo) là nguồn sinh cục nghẽn mạch từ tim.",
+        "Đúng: Cả rung nhĩ, nhồi máu cơ tim gần đây và bệnh lý van tim đều là các nguyên nhân tim mạch gây huyết nghẽn động mạch."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.1.1.1, tr. 158): Huyết nghẽn động mạch (arterial embolism) được nghi ngờ khi bệnh nhân có các bệnh lý tim mạch nguồn gốc cục máu đông như rung nhĩ, nhồi máu cơ tim gần đây hoặc bệnh lý van tim được biết trước đó, và bệnh nhân chưa từng có triệu chứng thiếu máu chi mạn trước đó."
+    },
+    {
+      "id": 34,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 40",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Nhóm cơ ở cẳng chân thường bị thiếu máu nặng và liệt sớm khi có tình trạng tắc động mạch chi dưới cấp:",
+      "options": [
+        "Khoang cẳng chân trước",
+        "Khoang cẳng chân sau nông",
+        "Khoang cẳng chân sau sâu",
+        "Tất cả đều sai"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng: Khoang cẳng chân trước chật hẹp và ít tuần hoàn bàng hệ nên thiếu máu nặng, gây yếu liệt sớm (bàn chân rủ).",
+        "Sai: Khoang cẳng chân sau nông (cơ bụng chân, cơ dép) có nguồn cấp máu phong phú hơn khoang trước.",
+        "Sai: Khoang cẳng chân sau sâu không phải khoang biểu hiện liệt sớm nhất so với khoang trước.",
+        "Sai: Khoang cẳng chân trước là vị trí điển hình bị tổn thương thiếu máu sớm."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.1.1.1, tr. 157): Yếu cơ là dấu hiệu tiên lượng xấu trong tắc động mạch cấp tính; đặc biệt các nhóm cơ ở khoang cẳng chân trước (do cấu trúc cân cơ chật hẹp, ít tuần hoàn bàng hệ và nhạy cảm cao với thiếu oxy) thường bị thiếu máu nặng và liệt sớm nhất."
+    },
+    {
+      "id": 35,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 41",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Đau cách hồi do tắc động mạch mạn tính có các đặc điểm sau, CHỌN CÂU SAI:",
+      "options": [
+        "Giảm đau khi bệnh nhân đứng lại nghỉ ngơi và đau lại khi đi tiếp",
+        "Giảm đau khi bệnh nhân ngồi nghỉ kê chi lên cao và đau lại khi đi tiếp",
+        "Bệnh nhân có thể ước lượng đoạn đường hay khoảng thời gian mà họ có thể đi lại được",
+        "Bệnh tiến triển nặng hơn, khoảng cách đi được bị rút ngắn lại và thời gian phải ngồi nghỉ để đỡ đau cần phải dài hơn"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai (là đặc điểm đúng): Đứng yên nghỉ ngơi làm giảm nhu cầu oxy cơ nên hết đau nhanh và tái phát khi đi tiếp.",
+        "Đúng (là phát biểu SAI): Giảm đau khi kê chi lên cao là đặc điểm của đau cách hồi tĩnh mạch, không phải động mạch.",
+        "Sai (là đặc điểm đúng): Quãng đường đau cách hồi tương đối ổn định giúp bệnh nhân tự ước lượng được.",
+        "Sai (là đặc điểm đúng): Khi hẹp tắc nặng dần, quãng đường đi được ngắn lại và thời gian hồi phục kéo dài hơn."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.1.1, tr. 159 & Câu hỏi tự lượng giá Câu 2–3, tr. 169): Đau cách hồi do tắc động mạch mạn tính giảm nhanh ngay khi bệnh nhân đứng lại nghỉ ngơi mà không cần kê chân cao; ngược lại, việc kê chi lên cao làm giảm áp lực trọng lực tưới máu động mạch và vốn là tư thế giảm đau của bệnh lý tĩnh mạch."
+    },
+    {
+      "id": 36,
+      "category": "minmin",
+      "sourceLabel": "MinMin gốc • Câu 42",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Bệnh nhân 80 tuổi, sau phẫu thuật thay khớp háng trái 1 tuần, đột ngột chân trái sưng từ ngón đến bàn chân lên đến đùi, đau dữ dội khi vận động, bệnh lý gì có thể nghĩ đến:",
+      "options": [
+        "Huyết khối tĩnh mạch sâu",
+        "Tắc động mạch cấp",
+        "Nhiễm trùng vết mổ gây viêm mô tế bào",
+        "Suy tim phải"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng: Sau phẫu thuật thay khớp háng 1 tuần kèm sưng phù toàn bộ một bên chân và đau khi vận động rất điển hình của DVT.",
+        "Sai: Tắc động mạch cấp gây chi trắng bệch, lạnh, xẹp tĩnh mạch và mất mạch chứ không sưng phù toàn chi.",
+        "Sai: Nhiễm trùng vết mổ gây sưng nóng đỏ đau khu trú quanh vết mổ vùng háng kèm sốt.",
+        "Sai: Suy tim phải gây phù mềm, ấn lõm đối xứng cả hai chi dưới."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.2, tr. 164–165): Bệnh nhân cao tuổi sau phẫu thuật thay khớp háng (yếu tố nguy cơ hàng đầu của tam chứng Virchow), xuất hiện sưng phù toàn bộ một bên chân từ bàn chân lên đến đùi kèm đau tăng khi vận động là bệnh cảnh lâm sàng điển hình của huyết khối tĩnh mạch sâu (DVT) chi dưới."
+    },
+    {
+      "id": 37,
+      "category": "supplement",
+      "sourceLabel": "Phủ giáo trình • Bổ sung 1",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Trong diễn tiến tự nhiên của triệu chứng đau cách hồi do tắc động mạch mạn tính, tỷ lệ bệnh nhân có đoạn đường đi được dài ra với sự thuyên giảm triệu chứng khi tuần hoàn bàng hệ phát triển là:",
+      "options": [
+        "Dưới 10% số bệnh nhân",
+        "Khoảng 20% số bệnh nhân",
+        "Hơn 1/3 số bệnh nhân",
+        "Hơn 2/3 số bệnh nhân"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Sai: Tỷ lệ cải thiện nhờ tuần hoàn bàng hệ cao hơn mức dưới 10%.",
+        "Sai: Giáo trình ghi nhận con số lớn hơn 20%.",
+        "Đúng: Theo giáo trình, hơn 1/3 số bệnh nhân bị đau cách hồi có đoạn đường đi được dài ra nhờ tuần hoàn bàng hệ.",
+        "Sai: Con số hơn 2/3 là quá cao so với diễn tiến tự nhiên được mô tả trong sách."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.1.1, tr. 159): Đau cách hồi thường diễn tiến âm thầm, đoạn đường đi được ngắn lại dần qua vài tháng trước khi ổn định; tuy nhiên, hơn 1/3 số bệnh nhân bị đau cách hồi có đoạn đường đi được lại dài ra với sự thuyên giảm triệu chứng khi tuần hoàn bàng hệ phát triển."
+    },
+    {
+      "id": 38,
+      "category": "supplement",
+      "sourceLabel": "Phủ giáo trình • Bổ sung 2",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Trước khi hoàn thành thăm khám thực thể động mạch chi dưới, thầy thuốc luôn phải đo huyết áp hai tay nhằm mục đích gì?",
+      "options": [
+        "Đánh giá cung lượng tim và mức độ mất nước toàn thân",
+        "Loại trừ bệnh lý động mạch dưới đòn và động mạch thân cánh tay đầu",
+        "So sánh huyết áp tâm trương giữa nửa người trên và nửa người dưới",
+        "Phát hiện tăng huyết áp thứ phát do hẹp động mạch thận hai bên"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai: Đo huyết áp hai tay không nhằm mục đích đánh giá tình trạng dịch thể toàn thân.",
+        "Đúng: Đo huyết áp hai tay giúp phát hiện chênh lệch huyết áp do hẹp tắc động mạch dưới đòn hoặc thân cánh tay đầu.",
+        "Sai: Không dùng để so sánh huyết áp tâm trương giữa chi trên và chi dưới.",
+        "Sai: Hẹp động mạch thận gây tăng huyết áp toàn thân nhưng không giải thích lý do bắt buộc đo cả hai tay."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.1.2, tr. 164): Trước khi hoàn thành thăm khám thực thể chi dưới, luôn luôn phải đo huyết áp hai tay để loại trừ bệnh lý hẹp hoặc tắc động mạch dưới đòn và động mạch thân cánh tay đầu (vốn làm sai lệch giá trị huyết áp cánh tay chuẩn)."
+    },
+    {
+      "id": 39,
+      "category": "supplement",
+      "sourceLabel": "Phủ giáo trình • Bổ sung 3",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Khi đặt ống nghe thăm khám động mạch ngoại biên, thao tác nào sau đây cần tránh vì có thể tự tạo ra tiếng thổi tâm thu giả tạo?",
+      "options": [
+        "Đặt ống nghe nhẹ nhàng trên đường đi động mạch",
+        "Nghe dọc theo hướng lan của dòng máu",
+        "Đè mạnh ống nghe lên thành động mạch",
+        "So sánh cường độ tiếng thổi ở các vị trí khác nhau"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Sai: Đặt ống nghe nhẹ nhàng là thao tác chuẩn để nghe tiếng thổi mạch máu bệnh lý.",
+        "Sai: Xác định hướng lan của tiếng thổi là yêu cầu cần thiết khi nghe động mạch.",
+        "Đúng: Đè mạnh ống nghe làm hẹp cơ học lòng mạch bên dưới và tự gây ra tiếng thổi tâm thu giả tạo.",
+        "Sai: So sánh cường độ tiếng thổi ở nhiều vị trí giúp định khu chỗ hẹp động mạch."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.1.2, tr. 164): Tiếng thổi tâm thu là âm thanh tạo ra khi dòng máu chảy xoáy vượt qua chỗ hẹp hoặc chỗ không đều của thành động mạch; khi đặt ống nghe lên động mạch phải đặt nhẹ nhàng, không đè mạnh vì đè mạnh sẽ tự gây ra tiếng thổi tâm thu giả tạo."
+    },
+    {
+      "id": 40,
+      "category": "supplement",
+      "sourceLabel": "Phủ giáo trình • Bổ sung 4",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Khác với loét - hoại tử khô đơn thuần do thiếu máu mạn tính, hoại tử bàn chân thứ phát do nhiễm trùng ở bệnh nhân đái tháo đường thường gắn liền với đặc điểm nào sau đây?",
+      "options": [
+        "Hoại tử khô khu trú đầu ngón, không có mùi hôi",
+        "Hiện tượng có khí trong các mô (tissue-crepitus) và mùi hôi đặc trưng",
+        "Luôn kèm theo dấu hiệu 'máng tĩnh mạch' rõ rệt ở mu bàn chân",
+        "Thuyên giảm đau nhanh chóng khi kê chân cao ngang giường"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai: Hoại tử khô khu trú đầu ngón, không nhiễm trùng là đặc điểm của thiếu máu động mạch mạn đơn thuần.",
+        "Đúng: Hoại tử nhiễm trùng ở bệnh nhân đái tháo đường thường sinh khí trong mô (lép bép dưới da) và có mùi hôi đặc trưng.",
+        "Sai: Dấu hiệu 'máng tĩnh mạch' gặp trong thiếu máu động mạch chứ không đặc hiệu cho hoại thư nhiễm trùng đái tháo đường.",
+        "Sai: Đái tháo đường thường kèm bệnh lý thần kinh ngoại biên làm giảm cảm giác đau và không giảm khi kê chân cao."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.1.1, tr. 161): Việc phân biệt hoại tử khô với hoại tử ướt/nhiễm trùng rất quan trọng vì đôi khi sự hoại thư thực sự là thứ phát do nhiễm trùng chứ không phải thiếu máu, như trong bệnh đái tháo đường; hoại tử do đái tháo đường thường gắn liền với hiện tượng có khí trong các mô (tissue-crepitus) và mùi hôi đặc trưng."
+    },
+    {
+      "id": 41,
+      "category": "supplement",
+      "sourceLabel": "Phủ giáo trình • Bổ sung 5",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Trong tiếp cận chẩn đoán nguyên nhân tắc động mạch cấp tính, bệnh lý nào cần được nghĩ đến khi bệnh nhân có đau ngực và/hoặc đau lưng dữ dội kèm theo không bắt được mạch động mạch dưới đòn trái?",
+      "options": [
+        "Phình động mạch khoeo có huyết khối",
+        "Hội chứng 'sườn cổ' chèn ép mạch máu",
+        "Bóc tách động mạch chủ",
+        "Huyết khối động mạch cấp trên nền xơ vữa"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Sai: Phình động mạch khoeo có huyết khối được nghi ngờ khi sờ thấy mạch máu phình to hơn chi đối bên.",
+        "Sai: Hội chứng 'sườn cổ' có khối sưng vùng trên đòn và triệu chứng ở tay kéo dài nhiều năm.",
+        "Đúng: Đau ngực/đau lưng dữ dội kèm mất mạch động mạch dưới đòn trái là dấu hiệu gợi ý bóc tách động mạch chủ.",
+        "Sai: Huyết khối động mạch cấp nghi ngờ khi bệnh nhân có tiền sử đau cách hồi hoặc đau lúc nghỉ."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.1.1.1, tr. 158): Khi khám tim và toàn bộ hệ tuần hoàn để tìm nguyên nhân tắc động mạch cấp tính, cần nghĩ đến bóc tách động mạch chủ nếu bệnh nhân có triệu chứng đau ngực và/hoặc đau lưng dữ dội kèm mất mạch ngoại biên tương ứng, chẳng hạn động mạch dưới đòn trái không bắt được mạch."
+    }
+  ],
+  "mergedPairs": [
+    {
+      "targetId": 3,
+      "mergedFrom": "Câu 3 & Câu 22",
+      "summary": "Đau cách hồi do bệnh lý tĩnh mạch có khoảng cách đi lại hay thay đổi (không cố định), giảm khi kê cao chi và rõ hơn khi có phù hoặc xơ hóa mỡ da cẳng chân."
+    },
+    {
+      "targetId": 4,
+      "mergedFrom": "Câu 4 & Câu 18",
+      "summary": "Vị trí loét đặc trưng do bệnh lý tĩnh mạch chi dưới nằm ở 1/3 dưới cẳng chân, phía trên mắt cá trong."
+    },
+    {
+      "targetId": 12,
+      "mergedFrom": "Câu 12 & Câu 32",
+      "summary": "Triệu chứng đau lúc nghỉ trong tắc động mạch mạn tính chi dưới: thuốc giảm đau mạnh chỉ làm giảm nhẹ triệu chứng, không hết đau và bệnh ngày càng trầm trọng hơn."
+    },
+    {
+      "targetId": 13,
+      "mergedFrom": "Câu 13 & Câu 27",
+      "summary": "Nghiệm pháp Perthes được sử dụng để đánh giá sự thông thoáng và chức năng van của hệ thống tĩnh mạch sâu và tĩnh mạch xuyên."
+    },
+    {
+      "targetId": 15,
+      "mergedFrom": "Câu 15 & Câu 20",
+      "summary": "Đau cách hồi điển hình do tắc động mạch mạn tính là đau trong khối cơ, chỉ xảy ra khi cơ đó vận động và hết đau khi đứng lại nghỉ ngơi."
+    },
+    {
+      "targetId": 24,
+      "mergedFrom": "Câu 28 & Câu 30",
+      "summary": "Triệu chứng đau cách hồi ở vùng bắp chân gợi ý vị trí tắc nghẽn nằm ở động mạch đùi nông."
+    }
+  ],
+  "goldenRules": [
+    {
+      "topic": "Hội chứng 6P trong tắc động mạch cấp tính",
+      "value": "Pain (Đau) – Poikilothermia (Lạnh) – Pallor (Trắng bệch) – Paresthesia (Tê/mất cảm giác) – Paralysis (Liệt) – Pulselessness (Mất mạch)",
+      "note": "Yếu cơ/liệt (đặc biệt khoang cẳng chân trước và sau) là dấu hiệu tiên lượng xấu; phù chi và tăng sinh tuần hoàn bàng hệ KHÔNG thuộc 6P (Tr. 157, 169)."
+    },
+    {
+      "topic": "Chẩn đoán phân biệt đau cấp tính chi dưới không do động mạch",
+      "value": "Huyết khối tĩnh mạch cấp & Nhồi máu / chèn ép tủy sống",
+      "note": "Luôn loại trừ 2 nguyên nhân này trước khi kết luận tắc động mạch chi dưới cấp tính (Tr. 158)."
+    },
+    {
+      "topic": "Phân biệt Huyết nghẽn vs. Huyết khối động mạch cấp",
+      "value": "Huyết nghẽn: bệnh tim (rung nhĩ, NMCT, bệnh van tim), chưa từng đau cách hồi | Huyết khối cấp: đã có sẵn đau cách hồi hoặc đau lúc nghỉ",
+      "note": "Đau ngực/lưng dữ dội kèm mất mạch dưới đòn trái gợi ý bóc tách động mạch chủ (Tr. 158)."
+    },
+    {
+      "topic": "Đau cách hồi động mạch vs. Đau cách hồi tĩnh mạch",
+      "value": "Động mạch: đau trong cơ sau quãng đường CỐ ĐỊNH, hết đau nhanh khi đứng nghỉ | Tĩnh mạch: quãng đường HAY THAY ĐỔI, giảm chậm khi nghỉ và KÊ CHI CAO",
+      "note": "Hơn 1/3 bệnh nhân đau cách hồi động mạch có quãng đường đi được dài ra nhờ tuần hoàn bàng hệ (Tr. 159, 169)."
+    },
+    {
+      "topic": "Đau lúc nghỉ & Loét - hoại tử thiếu máu chi trầm trọng",
+      "value": "Thuốc giảm đau mạnh chỉ giảm nhẹ, không hết đau; không thể nằm ngửa để chân phẳng ngang giường",
+      "note": "Loét - hoại tử động mạch là hoại tử KHÔ ở đầu ngón; hoại tử đái tháo đường có khí trong mô (tissue-crepitus) và mùi hôi đặc trưng (Tr. 160–161)."
+    },
+    {
+      "topic": "Quy tắc vàng khi khám thực thể động mạch chi dưới",
+      "value": "Luôn đo huyết áp HAI TAY & đặt ống nghe nhẹ nhàng",
+      "note": "Đo huyết áp hai tay loại trừ bệnh lý động mạch dưới đòn/thân cánh tay đầu; đè mạnh ống nghe sẽ tự gây tiếng thổi tâm thu giả tạo (Tr. 164)."
+    },
+    {
+      "topic": "Các nghiệm pháp khám van tĩnh mạch chi dưới",
+      "value": "Schwartz: van tĩnh mạch nông | Pratt: van tĩnh mạch xuyên | Perthes: van tĩnh mạch sâu & xuyên (cột băng thun dưới gối đi bộ 3–5 phút)",
+      "note": "Bẫy đề thi CTUMP Câu 5 tr. 169: nghiệm pháp đánh giá van tĩnh mạch nông chọn Schwartz; tĩnh mạch sâu đảm nhận 90% và tĩnh mạch nông 10% lưu lượng máu (Tr. 168–169)."
+    },
+    {
+      "topic": "Dấu hiệu Branham trong thông động - tĩnh mạch",
+      "value": "Ép bịt lỗ thông động - tĩnh mạch làm nhịp tim CHẬM LẠI",
+      "note": "Lâm sàng thông động - tĩnh mạch có sờ rung miu, nghe âm thổi liên tục và tim đập nhanh (không phải khối phồng đập như phình động mạch)."
+    }
+  ]
+}

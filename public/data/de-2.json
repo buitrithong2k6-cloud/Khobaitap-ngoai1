@@ -1,0 +1,1278 @@
+{
+  "id": "de-2",
+  "code": "Đề 2",
+  "title": "Đề thi tổng hợp HK3 (2025-2026) - Mã đề 0002",
+  "subtitle": "Đề thi Lý thuyết Ngoại cơ sở 1 - Y K50 (Trạm 1 – Trạm 5)",
+  "storageKey": "ctump_ncs1_de2_v1",
+  "questions": [
+    {
+      "id": 1,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 1 • Câu 1",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Đánh giá bệnh nhân suy thận trước mổ, NGOẠI TRỪ:",
+      "options": [
+        "Các rối loạn chu phẫu thường gặp gồm tăng kali máu, quá tải tuần hoàn, nhiễm trùng",
+        "Cần theo dõi lượng nước tiểu mỗi ngày",
+        "Tất cả các biến chứng và tử vong đều liên quan đến bệnh lý kèm theo",
+        "Lọc máu trong vòng 24 giờ khi lên lịch mổ"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Sai (Đúng với sách): Rối loạn chu phẫu thường gặp gồm tăng kali máu, quá tải tuần hoàn và nhiễm trùng.",
+        "Sai (Đúng với sách): Bệnh nhân suy thận cần theo dõi lượng nước tiểu hằng ngày.",
+        "Đúng (Câu cần chọn): Sách ghi 'Hầu hết' (không phải 'Tất cả') các biến chứng và tử vong bắt nguồn từ bệnh lý kèm theo.",
+        "Sai (Đúng với sách): Thời điểm lọc máu trước mổ được khuyến cáo trong vòng 24 giờ khi lên lịch mổ."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 4, Mục 4.1.2.4 - Bệnh lý thận, tr. 32–33): Hầu hết (không phải tất cả) các biến chứng và tử vong chu phẫu đều bắt nguồn từ các bệnh lý kèm theo như tăng huyết áp, đái tháo đường và bệnh lý mạch vành."
+    },
+    {
+      "id": 2,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 1 • Câu 2 (Gộp Trạm 2 • Câu 18)",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Trong hội chứng chảy máu trong, chọc rửa ổ bụng gọi là dương tính khi, NGOẠI TRỪ:",
+      "options": [
+        "Bạch cầu trên 500/mm3",
+        "Hồng cầu trên 1.000.000/mm3",
+        "Amylase > 19 UI/L",
+        "Hồng cầu trên 100.000/mm3"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai (Đúng tiêu chuẩn): Số lượng bạch cầu > 500/ml (hoặc /mm3) là tiêu chuẩn dương tính.",
+        "Đúng (Câu cần chọn): Ngưỡng dương tính của hồng cầu là > 100.000 tế bào/ml, không phải > 1.000.000/mm3.",
+        "Sai (Đúng tiêu chuẩn): Nồng độ amylase dịch rửa > 19 IU/L là tiêu chuẩn dương tính.",
+        "Sai (Đúng tiêu chuẩn): Số lượng hồng cầu > 100.000/ml là mốc chẩn đoán chọc rửa ổ bụng dương tính."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 11, Mục 11.5.5 - Bảng tiêu chuẩn xác định chọc rửa ổ bụng dương tính, tr. 100): Kết quả dương tính khi hồng cầu > 100.000/ml, bạch cầu > 500/ml, amylase > 19 IU/L, bilirubin > 0,01 mg/dl, phosphatase kiềm > 2 UI/L."
+    },
+    {
+      "id": 3,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 1 • Câu 3",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Thăm trực tràng sờ đầu của polyp trực tràng có nhầy máu ta nghĩ gì:",
+      "options": [
+        "Polyp viêm",
+        "Polyp loét",
+        "Polyp K hóa",
+        "Tất cả các ý trên"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Sai: Polyp viêm thường bề mặt trơn láng, không đặc trưng bởi nhầy máu khi sờ đầu polyp.",
+        "Sai: Polyp loét có thể rỉ ít máu nhưng không gợi ý đặc hiệu dấu hiệu nhầy máu ở đầu polyp bằng ung thư hóa.",
+        "Đúng: Sờ thấy khối chắc kèm dấu hiệu nhầy lẫn máu gợi ý mạnh tổn thương polyp đã ung thư hóa (K hóa).",
+        "Sai: Chỉ có polyp K hóa là chẩn đoán cần nghĩ tới đầu tiên trước dấu hiệu nhầy máu."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 7, Mục 7.3.3.1, tr. 64): Khi thăm trực tràng, polyp lành tính là khối chắc có hoặc không có cuống; nếu kèm dấu hiệu nhầy lẫn máu bầm dính găng hoặc bề mặt sùi/thâm nhiễm cứng thì gợi ý polyp ung thư hóa (K hóa)."
+    },
+    {
+      "id": 4,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 1 • Câu 4 (Gộp Trạm 3 • Câu 31)",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Vị trí thường chọc dò ổ bụng tốt nhất để tìm máu không đông trong ổ bụng là:",
+      "options": [
+        "1/4 bụng dưới bên T",
+        "1/4 bụng dưới bên P",
+        "1/4 bụng trên bên T",
+        "1/4 bụng trên bên P"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng: 1/4 bụng dưới bên trái (hố chậu trái, điểm 1/3 ngoài đường nối rốn - gai chậu trước trên trái) an toàn và dễ tụ dịch.",
+        "Sai: 1/4 bụng dưới bên phải dễ chọc nhầm vào manh tràng cố định ở hố chậu phải hoặc ruột thừa.",
+        "Sai: 1/4 bụng trên bên trái dễ chọc trúng lách hoặc dạ dày.",
+        "Sai: 1/4 bụng trên bên phải có gan và túi mật nằm sát thành bụng, nguy cơ tổn thương tạng đặc cao."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 11, Hình 11.4 - Vị trí an toàn tiến hành chọc dò ổ bụng, tr. 99): Vị trí chọc dò kinh điển an toàn nằm ở vùng thấp 1/4 bụng dưới bên trái (tránh động mạch thượng vị dưới và manh tràng)."
+    },
+    {
+      "id": 5,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 1 • Câu 5",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Triệu chứng đau lúc nghỉ ở bệnh nhân tắc động mạch mạn tính chi dưới có đặc điểm sau:",
+      "options": [
+        "Đau lúc nghỉ thường giảm khi bệnh nhân để chân cao hơn mức tim",
+        "Đau dữ dội, liên tục không thể ngủ được, đau thường xảy ra ở ngón và bàn chân",
+        "Thuốc giảm đau mạnh không hết đau và càng ngày trầm trọng hơn",
+        "Chân đau thiếu máu có màu hồng nhạt"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai: Đưa chân lên cao làm máu khó tới ngọn chi nên đau tăng lên; bệnh nhân phải thõng chân xuống giường mới đỡ đau.",
+        "Đúng: Đau lúc nghỉ dữ dội, liên tục làm bệnh nhân mất ngủ, khu trú ở vùng xa nhất là ngón chân và bàn chân.",
+        "Sai: Sách ghi thuốc giảm đau mạnh làm giảm nhẹ triệu chứng nhưng không hết đau hoàn toàn.",
+        "Sai: Chân đau thiếu máu có màu đỏ tím (đỏ tía), hoặc xám/trắng bệch khi nằm ngang hay giơ cao."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.1.1.3 - Đau lúc nghỉ, tr. 160): Bệnh nhân bị đau dữ dội liên tục ở ngón chân và bàn chân khiến không ngủ được, phải ngồi thõng chân xuống cạnh giường."
+    },
+    {
+      "id": 6,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 1 • Câu 6",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Hậu quả toàn thân của viêm phúc mạc, NGOẠI TRỪ:",
+      "options": [
+        "Suy đa cơ quan",
+        "Đau đớn, gây sốc chấn thương",
+        "Thiếu hụt thể tích tuần hoàn, rối loạn điện giải",
+        "Nhiễm trùng nhiễm độc"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai (Là hậu quả VPM): Nhiễm trùng nhiễm độc nặng và giảm tưới máu dẫn tới suy đa cơ quan.",
+        "Đúng (Câu cần chọn): Viêm phúc mạc gây sốc nhiễm trùng và sốc giảm thể tích, không gây sốc chấn thương.",
+        "Sai (Là hậu quả VPM): Mất dịch vào khoang thứ ba, nôn ói gây thiếu hụt thể tích tuần hoàn và rối loạn điện giải.",
+        "Sai (Là hậu quả VPM): Độc tố vi khuẩn hấp thu qua phúc mạc gây hội chứng nhiễm trùng nhiễm độc nặng."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.4.1.7, tr. 79 và Bài 5, tr. 41): Viêm phúc mạc gây mất nước điện giải, nhiễm trùng nhiễm độc và suy đa cơ quan; sốc chấn thương chỉ xảy ra sau chấn thương dập nát mô."
+    },
+    {
+      "id": 7,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 1 • Câu 7",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Dấu hiệu đề kháng thành bụng được hiểu là:",
+      "options": [
+        "Co cơ thành bụng tự động khi ấn bụng",
+        "Co cơ thành bụng chủ ý và liên tục",
+        "Co cơ thành bụng tự động và liên tục",
+        "Co cơ thành bụng chủ ý khi ấn bụng"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng: Đề kháng thành bụng là phản xạ co cơ thành bụng ngoài ý muốn (tự động) xuất hiện khi tay người khám ấn xuống vùng tổn thương.",
+        "Sai: Co cơ chủ ý là phản ứng thành bụng (do bệnh nhân sợ đau hoặc nhột), không phải đề kháng.",
+        "Sai: Co cơ thành bụng tự động và liên tục (kể cả khi không sờ) là định nghĩa của co cứng thành bụng (bụng cứng như gỗ).",
+        "Sai: Co cơ chủ ý khi ấn bụng là phản ứng thành bụng giả tạo."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 6, Mục 6.4.2 & Bài 9, Mục 9.4.1.3): Đề kháng thành bụng là tình trạng cơ thành bụng co lại một cách tự động (phản xạ bảo vệ) khi bàn tay thầy thuốc ấn sâu xuống vùng phúc mạc bị kích thích."
+    },
+    {
+      "id": 8,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 1 • Câu 8 (Gộp Trạm 4 • Câu 30 & 33)",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Bệnh cảnh lâm sàng điển hình tràn khí khoang màng phổi hở:",
+      "options": [
+        "Bệnh nhân nói khó, hụt hơi",
+        "Phì phò nơi vết thương ngực",
+        "Huyết áp tụt",
+        "Tĩnh mạch cổ nổi"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai: Khó thở, hụt hơi là triệu chứng cơ năng chung của nhiều tổn thương lồng ngực, không đặc hiệu nhất.",
+        "Đúng: Không khí đi vào và thoát ra qua lỗ thủng thành ngực theo nhịp thở tạo tiếng phì phò là dấu hiệu chẩn đoán chắc chắn nhất.",
+        "Sai: Tụt huyết áp gặp muộn khi lắc lư trung thất nặng hoặc kèm mất máu.",
+        "Sai: Tĩnh mạch cổ nổi điển hình cho tràn khí màng phổi áp lực (có van) hoặc chèn ép tim cấp."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 17, Mục 17.3.3.2 - Tràn khí màng phổi hở, tr. 155): Lâm sàng với tiếng phì phò ở vết thương ngực là dấu hiệu chẩn đoán chắc chắn nhất của tràn khí màng phổi hở."
+    },
+    {
+      "id": 9,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 1 • Câu 9",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Trong xuất huyết tiêu hóa, phân có màu đen là do máu bị biến đổi thành:",
+      "options": [
+        "Stercobilinogen",
+        "Protoporphyrin",
+        "Ferritin",
+        "Hematin"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Sai: [Ngoài giáo trình] Stercobilinogen là sắc tố mật tạo màu vàng nâu bình thường của phân.",
+        "Sai: [Ngoài giáo trình] Protoporphyrin là tiền chất tạo nhân Hem trong quá trình tổng hợp hemoglobin.",
+        "Sai: [Ngoài giáo trình] Ferritin là protein dự trữ sắt trong tế bào và huyết thanh.",
+        "Đúng: Hồng cầu bị acid dịch vị và men tiêu hóa phân hủy biến hemoglobin thành hematin có màu đen như hắc ín."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 14 & Bài 15, Mục 15.2.2.2, tr. 128): Máu chảy từ đường tiêu hóa trên chịu tác động của dịch vị và vi khuẩn đường ruột biến đổi thành hematin làm phân có màu đen, sệt và mùi khẳm."
+    },
+    {
+      "id": 10,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 1 • Câu 10 (Gộp Trạm 4 • Câu 41)",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Biểu hiện lâm sàng của tắc ruột cơ học:",
+      "options": [
+        "Chướng bụng là dấu hiệu ít gặp trong tắc ruột già",
+        "Cơn đau khởi phát từ từ, liên tục, ngày càng tăng",
+        "Nôn ói xảy ra sớm trong tắc ruột thấp",
+        "Trong giai đoạn đầu bệnh còn trung tiện được"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Sai: Tắc ruột già gây chướng bụng rất nhiều và toàn bộ khung đại tràng.",
+        "Sai: Đau trong tắc ruột cơ học điển hình là đau bụng đột ngột, quặn từng cơn (ngoại trừ giai đoạn muộn hoại tử ruột).",
+        "Sai: Tắc ruột cao nôn sớm và nhiều; tắc ruột thấp nôn muộn hoặc chỉ buồn nôn.",
+        "Đúng: Giai đoạn đầu ruột dưới chỗ tắc vẫn còn hơi và phân nên bệnh nhân vẫn có thể trung tiện, đại tiện được một ít."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 10, Mục 10.4 & 10.6.3, tr. 87–92): Trong tắc ruột cơ học giai đoạn sớm, phần ruột phía dưới chỗ tắc vẫn tống xuất nốt hơi và phân còn sót lại nên bệnh nhân có thể còn trung tiện được."
+    },
+    {
+      "id": 11,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 1 • Câu 11",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Bệnh nhân vào viện vì khối phồng vùng bẹn khám, thăm khám lâm sàng, ghi nhận khối phồng ấn xẹp, nghiệm pháp Zieman, khối phồng chạm đầu ngón trỏ, chẩn đoán là gì:",
+      "options": [
+        "Thoát vị bẹn trực tiếp",
+        "Bướu mỡ vùng bẹn",
+        "Thoát vị đùi",
+        "Thoát vị bẹn gián tiếp"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng: Trong thủ thuật Zieman, ngón trỏ đặt ở nếp bụng mu thấp (tương ứng hố bẹn trong) chạm khối phồng là thoát vị bẹn trực tiếp.",
+        "Sai: Bướu mỡ vùng bẹn ấn không xẹp và không thay đổi kích thước khi ho rặn.",
+        "Sai: Thoát vị đùi sẽ chạm vào ngón áp út đặt ở hố bầu dục dưới dây chằng bẹn.",
+        "Sai: Thoát vị bẹn gián tiếp sẽ chạm vào ngón giữa đặt theo nếp bẹn (tương ứng lỗ bẹn sâu)."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 8, Mục 8.3.2 - Thủ thuật Zieman, tr. 71): Khi bảo bệnh nhân ho mạnh, cảm giác chạm ở ngón trỏ (nếp bụng mu thấp) là thoát vị bẹn trực tiếp; ngón giữa (nếp bẹn) là thoát vị bẹn gián tiếp."
+    },
+    {
+      "id": 12,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 1 • Câu 12",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Dấu hiệu Kehr:",
+      "options": [
+        "Do kích thích thần kinh hoành",
+        "Do kích thích thần kinh XI",
+        "Do kích thích thần kinh VIII",
+        "Do kích thích thần kinh IX"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng: Máu đọng dưới vòm hoành trái kích thích các nhánh tận của dây thần kinh hoành trái (C3–C5) gây đau lan lên vai trái.",
+        "Sai: Thần kinh XI (thần kinh phụ) chi phối vận động cơ ức đòn chũm và cơ thang.",
+        "Sai: Thần kinh VIII (thần kinh tiền đình - ốc tai) đảm nhận thính giác và thăng bằng.",
+        "Sai: Thần kinh IX (thần kinh thiệt hầu) chi phối vị giác và vận động vùng hầu họng."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 11, Mục 11.4.2.1 - Đau, tr. 95): Đau có thể lan lên vai trái nếu máu đọng nhiều ở vùng dưới hoành trái (dấu hiệu Kehr) do máu kích thích dây thần kinh hoành."
+    },
+    {
+      "id": 13,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 2 • Câu 13",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Tam chứng Galliard gặp trong trường hợp:",
+      "options": [
+        "Tràn khí màng phổi",
+        "Chấn thương ngực kín",
+        "Tràn dịch màng phổi",
+        "Vết thương thấu ngực"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng: Tam chứng Galliard (rung thanh giảm/mất, gõ vang, rì rào phế nang giảm/mất) là hội chứng khám phổi đặc trưng của tràn khí màng phổi.",
+        "Sai: Chấn thương ngực kín là cơ chế chấn thương chung, có thể không gây tràn khí màng phổi.",
+        "Sai: Tràn dịch/tràn máu màng phổi biểu hiện bằng Hội chứng 3 giảm (rung thanh giảm, gõ đục, rì rào phế nang giảm).",
+        "Sai: Vết thương thấu ngực có thể chỉ gây tràn máu màng phổi đơn thuần hoặc vết thương tim mà không có tràn khí."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 17, tr. 149 & 152): Tam chứng Galliard gồm rung thanh giảm hoặc mất, gõ vang và rì rào phế nang giảm hoặc mất, đặc trưng cho tràn khí khoang màng phổi."
+    },
+    {
+      "id": 14,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 2 • Câu 14",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Thăm trực tràng sờ được polyp trực tràng ta cần đánh giá gì:",
+      "options": [
+        "Đầu polyp",
+        "Cuống polyp",
+        "Vị trí polyp",
+        "Tất cả các ý trên"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Sai (Chưa đủ): Đánh giá đầu polyp (mềm hay cứng, loét, nhầy máu) chỉ là một phần.",
+        "Sai (Chưa đủ): Đánh giá có cuống hay không cuống giúp tiên lượng khả năng cắt qua nội soi.",
+        "Sai (Chưa đủ): Đánh giá vị trí polyp (cách rìa hậu môn bao nhiêu cm, ở thành nào) giúp lập kế hoạch can thiệp.",
+        "Đúng: Khi thăm trực tràng sờ thấy polyp cần đánh giá toàn diện cả vị trí, cuống và tính chất đầu polyp."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 7, Mục 7.3.3.1, tr. 64): Khi thăm khám polyp trực tràng bằng ngón tay cần mô tả đầy đủ vị trí, mật độ, tính chất đầu polyp và xác định có cuống hay không cuống."
+    },
+    {
+      "id": 15,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 2 • Câu 15 (Gộp Trạm 3 • Câu 36)",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Thao tác nhìn trong thăm khám vùng bẹn đùi, NGOẠI TRỪ:",
+      "options": [
+        "Soi đèn",
+        "Màu sắc da",
+        "Nhìn ở 2 tư thế nằm và đứng",
+        "Kích thước 2 bìu"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng (Câu cần chọn): Soi đèn là nghiệm pháp khám thực thể chuyên biệt (tìm dấu thấu quang), không thuộc thao tác nhìn thông thường.",
+        "Sai (Thuộc thao tác nhìn): Phải quan sát màu sắc da vùng bẹn bìu để phát hiện viêm tấy đỏ hoặc bầm tím.",
+        "Sai (Thuộc thao tác nhìn): Cần nhìn bệnh nhân ở cả tư thế nằm và đứng để đánh giá sự xuất hiện/biến mất của khối phồng.",
+        "Sai (Thuộc thao tác nhìn): Quan sát so sánh kích thước và nếp nhăn da bìu hai bên."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 8, Mục 8.3.1 - Nhìn, tr. 69): Thao tác nhìn vùng bẹn đùi gồm quan sát nếp bẹn 2 bên, màu sắc da, nếp nhăn bìu, kích thước 2 bên bìu ở tư thế nằm và đứng."
+    },
+    {
+      "id": 16,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 2 • Câu 16",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Khi khối u đáp ứng kém với xạ trị là tình trạng di động khối u:",
+      "options": [
+        "Di động trung bình",
+        "Không thay đổi so với ban đầu",
+        "Di động tốt",
+        "Di động kém"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai: Khối u chuyển sang di động trung bình chứng tỏ đã có đáp ứng một phần với tia xạ.",
+        "Đúng: Độ di động của khối u không thay đổi so với trước điều trị chứng tỏ u không thu nhỏ, không tách khỏi mô xung quanh (đáp ứng kém).",
+        "Sai: Khối u trở nên di động tốt là dấu hiệu đáp ứng rất tốt với xạ trị tiền phẫu.",
+        "Sai: Khối u ban đầu vốn cố định/di động kém; nếu sau xạ trị vẫn giữ nguyên mức độ đó tức là 'không thay đổi so với ban đầu'."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 7, Mục 7.3 - Thăm trực tràng đánh giá ung thư trực tràng trước và sau xạ trị): Khối u đáp ứng tốt với xạ trị sẽ thu nhỏ và tăng độ di động; nếu độ di động không thay đổi so với ban đầu là đáp ứng kém."
+    },
+    {
+      "id": 17,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 2 • Câu 17 (Gộp Trạm 3 • Câu 34)",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Chọc dò ổ bụng hay chọc rửa ổ bụng trong hội chứng chảy máu trong trong chấn thương bụng kín dương tính khi về mặt đại thể ghi nhận có:",
+      "options": [
+        "Máu không đông",
+        "Dịch tiêu hóa",
+        "Dịch dưỡng trấp trắng đục như sữa",
+        "Tất cả đều đúng"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng: Trong hội chứng chảy máu trong, dấu hiệu đại thể khẳng định dương tính là hút ra máu không đông (do máu tiếp xúc thanh mạc bị khử fibrin).",
+        "Sai: Dịch tiêu hóa là dấu hiệu của thủng tạng rỗng, không phải tiêu chuẩn đặc hiệu cho chảy máu trong.",
+        "Sai: Dịch dưỡng trấp trắng đục gặp trong vỡ ống ngực hoặc tổn thương mạch bạch huyết lớn sau phúc mạc.",
+        "Sai: Câu hỏi đang xét riêng trong 'hội chứng chảy máu trong' nên chỉ máu không đông là đúng nhất."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 11, Mục 11.5.5, tr. 98–99): Chọc dò ổ bụng chẩn đoán chảy máu trong dương tính khi hút ra máu không đông (máu chảy vào ổ bụng bị thanh mạc phúc mạc làm mất yếu tố đông máu nên không đông lại)."
+    },
+    {
+      "id": 18,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 2 • Câu 19",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Chọc dò và chọc rửa ổ bụng chẩn đoán được coi là dương tính khi:",
+      "options": [
+        "Có số bạch cầu < 300 tế bào/uL",
+        "Có số bạch cầu > 500 tế bào/uL",
+        "Có số bạch cầu 300-500/uL",
+        "Có số bạch cầu > 100 tế bào/uL"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai: Số lượng bạch cầu dưới 300 tế bào/uL là kết quả âm tính bình thường.",
+        "Đúng: Theo bảng tiêu chuẩn trong giáo trình, bạch cầu > 500/ml (tương đương tế bào/uL) là tiêu chuẩn dương tính.",
+        "Sai: Mức 300–500 tế bào/uL nằm dưới ngưỡng khẳng định dương tính (> 500).",
+        "Sai: Mốc > 100 tế bào/uL quá thấp, không đủ tiêu chuẩn chẩn đoán."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 11, Mục 11.5.5 - Bảng tiêu chuẩn xác định chọc rửa ổ bụng dương tính, tr. 100): Số lượng bạch cầu > 500/ml là một trong các tiêu chuẩn xác định kết quả dương tính."
+    },
+    {
+      "id": 19,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 2 • Câu 20",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Đặc điểm của áp xe lạnh trong nhiễm trùng ngoại khoa, NGOẠI TRỪ:",
+      "options": [
+        "Dò ra mủ lợn cợn như bã đậu",
+        "Ổ áp xe sưng nóng đỏ đau",
+        "Hình thành thời gian dài",
+        "Do bệnh lý lao gây ra"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai (Đúng với áp xe lạnh): Mủ của áp xe lao đặc trưng bởi chất hoại tử bã đậu lợn cợn.",
+        "Đúng (Câu cần chọn): Sưng nóng đỏ đau rầm rộ là đặc điểm của áp xe nóng; áp xe lạnh tiến triển âm thầm, không nóng, không đỏ.",
+        "Sai (Đúng với áp xe lạnh): Áp xe lạnh tiến triển mạn tính qua nhiều tuần, nhiều tháng.",
+        "Sai (Đúng với áp xe lạnh): Nguyên nhân kinh điển của áp xe lạnh là vi khuẩn lao (Mycobacterium tuberculosis)."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 2 - Nhiễm trùng ngoại khoa): Áp xe lạnh (thường do lao) hình thành từ từ, không có biểu hiện viêm cấp tính 'sưng, nóng, đỏ, đau' như áp xe nóng."
+    },
+    {
+      "id": 20,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 2 • Câu 21",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Dung tích hồng cầu trong hội chứng chảy máu trong thường giảm:",
+      "options": [
+        "Sau 6 giờ đầu",
+        "Trên 6 giờ đầu",
+        "Tất cả sai",
+        "4 - 6 giờ đầu"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng: Sau 4–6 giờ đầu (tức sau mốc 6 giờ đầu), hiện tượng pha loãng máu diễn ra hoàn chỉnh làm Hct giảm phản ánh đúng lượng máu mất.",
+        "Sai: Cách diễn đạt 'trên 6 giờ đầu' không chuẩn xác về mặt thuật ngữ thời gian.",
+        "Sai: Vì đáp án A đúng theo cơ chế sinh lý bệnh pha loãng máu.",
+        "Sai: Trong 4–6 giờ đầu bệnh nhân mất máu toàn phần nên tỷ lệ huyết cầu/huyết tương chưa kịp thay đổi nhiều."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 11, Mục 11.5.1 - Xét nghiệm máu, tr. 96): Trong những giờ đầu do mất máu toàn phần nên Hct có thể không giảm; sau 4–6 giờ hiện tượng pha loãng máu xảy ra mới làm dung tích hồng cầu giảm rõ."
+    },
+    {
+      "id": 21,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 2 • Câu 22",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Đặc điểm của áp xe nóng trong nhiễm trùng ngoại khoa, NGOẠI TRỪ:",
+      "options": [
+        "Tác nhân phế cầu, tụ cầu vàng, trắng",
+        "Một ổ mủ cấp tính",
+        "Điều trị là rạch ổ áp xe",
+        "Giai đoạn lan tỏa có dấu chuyển sóng"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Sai (Đúng với áp xe nóng): Tác nhân thường gặp là tụ cầu vàng, tụ cầu trắng, liên cầu, phế cầu...",
+        "Sai (Đúng với áp xe nóng): Áp xe nóng là một ổ mủ khu trú cấp tính hình thành sau viêm tấy.",
+        "Sai (Đúng với áp xe nóng): Khi đã hóa mủ (giai đoạn tụ mủ), nguyên tắc điều trị là rạch tháo mủ tại chỗ thấp/mỏng nhất.",
+        "Đúng (Câu cần chọn): Dấu chuyển sóng chỉ xuất hiện ở giai đoạn tụ mủ (khi đã hóa lỏng ở trung tâm), không có ở giai đoạn lan tỏa ban đầu."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 2, Mục 2.3.1 - Áp-xe nóng, tr. 11): Áp xe nóng tiến triển qua 2 giai đoạn là giai đoạn lan tỏa (chưa có mủ) và giai đoạn tụ mủ (mềm ở trung tâm, tìm thấy dấu chuyển sóng)."
+    },
+    {
+      "id": 22,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 2 • Câu 23",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Vết bầm máu ở rốn (dấu hiệu Cullen) có thể gặp trong bệnh lý:",
+      "options": [
+        "Viêm túi mật cấp",
+        "Viêm gan cấp",
+        "Viêm tụy cấp",
+        "Viêm ruột thừa cấp"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Sai: Viêm túi mật cấp khu trú ở hạ sườn phải, không gây xuất huyết sau phúc mạc lan ra quanh rốn.",
+        "Sai: Viêm gan cấp gây vàng da, đau tức hạ sườn phải, không gây dấu hiệu Cullen.",
+        "Đúng: Dấu hiệu Cullen (bầm tím quanh rốn) và Grey-Turner (bầm tím hông lưng) gặp trong viêm tụy cấp thể hoại tử xuất huyết.",
+        "Sai: Viêm ruột thừa cấp gây đau hố chậu phải, không có dấu hiệu xuất huyết quanh rốn."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 6, Mục 6.4.1.6, tr. 52 & Bài 16): Những vết bầm máu ở rốn (dấu hiệu Cullen) và ở hông (dấu hiệu Grey-Turner) gặp trong viêm tụy cấp thể xuất huyết."
+    },
+    {
+      "id": 23,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 2 • Câu 24",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Nguyên nhân gây tắc ruột non từ ngoài thành ruột:",
+      "options": [
+        "Dị vật, bã thức ăn",
+        "Lồng hồi – hồi tràng",
+        "Ung thư ruột non",
+        "Ung thư di căn"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Sai: Dị vật, bã thức ăn nằm trong lòng ruột (nguyên nhân trong lòng ruột).",
+        "Sai: Lồng ruột là đoạn ruột trên chui vào lòng đoạn ruột dưới (tổn thương tại thành/do rối loạn nhu động).",
+        "Sai: Ung thư ruột non phát triển từ niêm mạc/thành ruột làm hẹp lòng ruột (nguyên nhân tại thành ruột).",
+        "Đúng: Khối u di căn trong ổ bụng hoặc dây chằng, thoát vị nghẹt chèn ép từ bên ngoài vào làm tắc lòng ruột."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 10 - Hội chứng tắc ruột): Nguyên nhân gây tắc ruột chia 3 nhóm: trong lòng ruột (bã thức ăn, sỏi mật, búi giun), tại thành ruột (u, hẹp) và ngoài thành ruột (dây dính, thoát vị nghẹt, ung thư di căn chèn ép)."
+    },
+    {
+      "id": 24,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 2 • Câu 25",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Các biện pháp sơ cứu giảm đau cho bệnh nhân bị gãy xương:",
+      "options": [
+        "Gây mê giảm đau",
+        "Gây tê tủy sống",
+        "Tiêm Buscopan",
+        "Phong bế thần kinh"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Sai: Gây mê toàn thân tuyệt đối không làm tại tuyến sơ cứu ban đầu vì nguy cơ suy hô hấp, sặc phổi.",
+        "Sai: Gây tê tủy sống là kỹ thuật vô cảm tại phòng mổ, gây tụt huyết áp nặng nếu bệnh nhân đang sốc chấn thương.",
+        "Sai: Buscopan là thuốc chống co thắt cơ trơn (đau bụng quặn), không có tác dụng giảm đau gãy xương.",
+        "Đúng: Bên cạnh bất động chi gãy và thuốc giảm đau toàn thân, phong bế ổ gãy hoặc phong bế thần kinh (như thần kinh đùi) giúp giảm đau rất hiệu quả."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 5 - Sốc chấn thương, tr. 45): Giảm đau trong sơ cứu chấn thương gãy xương gồm bất động tốt ổ gãy, dùng thuốc giảm đau và phong bế thần kinh (phong bế ổ gãy)."
+    },
+    {
+      "id": 25,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 2 • Câu 26",
+      "isTrap": true,
+      "errataNote": "Lưu ý đề gốc bị lỗi in ấn câu dẫn ('Xử trí vết thương chảy máu ở tuyến đầu' nhưng 4 đáp án lại thuộc bài vết thương ngực hở/chảy máu). Đáp án đúng theo cấu trúc đề thi K50 là A.",
+      "question": "Xử trí vết thương chảy máu ở tuyến đầu:",
+      "options": [
+        "Bịt kín vết thương ngực hở bằng tay",
+        "Để hở và theo dõi lượng máu mất để truyền dịch bồi hoàn",
+        "Dùng lá cây, tàn thuốc bã thuốc băng kín vết thương giúp cầm máu tốt",
+        "Mổ cấp cứu khẩn cầm máu"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng: Trong sơ cứu tuyến đầu, bịt kín ngay vết thương ngực hở (bằng tay hoặc gạc vô khuẩn) giúp ngăn khí tràn vào và cầm máu tại chỗ.",
+        "Sai: Để hở vết thương đang chảy máu hoặc vết thương ngực hở sẽ làm bệnh nhân mất máu nặng và suy hô hấp cấp.",
+        "Sai: Đắp lá cây, tàn thuốc gây nhiễm trùng nặng, hoại tử và uốn ván.",
+        "Sai: Tuyến đầu (hiện trường) không có điều kiện phòng mổ để phẫu thuật cấp cứu khẩn."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 5, tr. 45 & Bài 17, tr. 155): Tại tuyến đầu sơ cứu, cần băng ép cầm máu vết thương mạch máu và bịt kín ngay vết thương ngực hở trước khi chuyển tuyến chuyên khoa."
+    },
+    {
+      "id": 26,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 3 • Câu 27",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Đặc điểm của xuất huyết tiêu hóa:",
+      "options": [
+        "Máu chảy từ thực quản, dạ dày và tá tràng không làm bệnh nhân đi tiêu máu đỏ. Ngược lại máu chảy từ hậu môn – trực tràng cũng có thể màu đen nếu số lượng ít",
+        "Máu chảy từ thực quản, dạ dày và tá tràng thường dính phân. Ngược lại máu từ hậu môn – trực tràng thường trộn lẫn trong phân",
+        "Máu chảy từ thực quản, dạ dày và tá tràng thường có màu đỏ. Ngược lại máu chảy từ hậu môn – trực tràng thường có màu đen",
+        "Máu chảy từ thực quản, dạ dày và tá tràng thường cho phân đen. Ngược lại máu từ hậu môn – trực tràng thường có màu đỏ"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Sai: Chảy máu tiêu hóa trên ồ ạt (khoảng 10%) vẫn có thể đi tiêu máu đỏ; máu từ hậu môn - trực tràng luôn có màu đỏ tươi.",
+        "Sai: Máu từ hậu môn - trực tràng thường dính ngoài phân hoặc nhỏ giọt sau phân, không trộn lẫn đều trong phân.",
+        "Sai: Đảo ngược hoàn toàn đặc điểm sinh lý bệnh của xuất huyết tiêu hóa trên và dưới.",
+        "Đúng: Xuất huyết tiêu hóa trên (thực quản, dạ dày, tá tràng) thường đi tiêu phân đen; xuất huyết thấp từ hậu môn - trực tràng cho máu đỏ tươi."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 15, Mục 15.2.2.2, tr. 128): Tiêu phân đen gợi ý chảy máu từ đường tiêu hóa trên (thực quản, dạ dày, tá tràng); đi cầu máu đỏ tươi gợi ý chảy máu ở đại tràng chậu hông hoặc trực tràng - hậu môn."
+    },
+    {
+      "id": 27,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 3 • Câu 28",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Dấu hiệu Kehr:",
+      "options": [
+        "Đau lan lên cổ",
+        "Đau lan lên vai",
+        "Đau hạ sườn, không lan",
+        "Đau lan sau lưng"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai: Đau lan lên cổ không phải hướng lan điển hình của dấu hiệu Kehr.",
+        "Đúng: Máu đọng dưới vòm hoành trái kích thích thần kinh hoành gây đau quy chiếu lan lên vai trái.",
+        "Sai: Đặc trưng của dấu hiệu Kehr là tính chất đau lan lên vai trái, đặc biệt khi nằm đầu thấp.",
+        "Sai: Đau lan ra sau lưng điển hình cho bệnh lý tụy (viêm tụy cấp, ung thư tụy) hoặc loét mặt sau dạ dày."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 6, Mục 6.4.2.3, tr. 54 & Bài 11, tr. 95): Dấu hiệu Kehr là hiện tượng bệnh nhân đau ở vùng vai trái sau chấn thương bụng do máu đọng dưới hoành trái kích thích dây thần kinh hoành."
+    },
+    {
+      "id": 28,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 3 • Câu 29",
+      "isTrap": true,
+      "errataNote": "Bẫy cực kỳ dễ nhầm giữa 'chạm đầu ngón tay' (gián tiếp) và 'chạm mặt lòng/cạnh ngón tay' (trực tiếp). Câu dẫn ghi 'chạm mặt lòng ngón tay' nên đáp án là Thoát vị bẹn trực tiếp.",
+      "question": "Bệnh nhân vào viện vì khối phồng vùng bẹn khám, thăm khám lâm sàng, ghi nhận khối phồng ấn xẹp, nghiệm pháp chạm ngón, khối phồng chạm mặt lòng ngón tay, chẩn đoán là gì:",
+      "options": [
+        "Thoát vị bẹn gián tiếp",
+        "Thoát vị bẹn trực tiếp",
+        "Thoát vị đùi",
+        "Bướu mỡ vùng bẹn"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai: Thoát vị bẹn gián tiếp chui qua lỗ bẹn sâu đi dọc ống bẹn nên sẽ chạm vào 'đầu ngón tay'.",
+        "Đúng: Thoát vị bẹn trực tiếp đẩy thẳng từ sau ra trước qua hố bẹn trong nên chạm vào 'mặt lòng' (hoặc cạnh) ngón tay.",
+        "Sai: Thoát vị đùi chui qua vòng đùi nằm dưới dây chằng bẹn, không đi vào lỗ bẹn nông.",
+        "Sai: Bướu mỡ vùng bẹn ấn không xẹp và không đẩy chạm vào ngón tay khi ho."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 8, Mục 8.3.2 - Nghiệm pháp chạm đầu ngón tay, tr. 71): Đưa ngón trỏ qua lỗ bẹn nông vào ống bẹn và bảo bệnh nhân ho; khối phồng chạm đầu ngón tay là thoát vị bẹn gián tiếp, chạm mặt lòng/cạnh ngón tay là thoát vị bẹn trực tiếp."
+    },
+    {
+      "id": 29,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 3 • Câu 30",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Nguyên nhân của sự thiếu hụt thể tích tuần hoàn trong viêm phúc mạc:",
+      "options": [
+        "Nước bị mất vào khoang thứ ba",
+        "Bệnh nhân không uống được",
+        "Tất cả đúng",
+        "Nước bị mất ra ngoài cơ thể"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Sai (Chưa đủ): Dịch tiết ứ đọng nhiều trong xoang phúc mạc và lòng ruột liệt (khoang thứ ba) chỉ là một cơ chế.",
+        "Sai (Chưa đủ): Đau bụng, chướng bụng và nôn ói làm bệnh nhân không ăn uống bù nước được.",
+        "Đúng: Thiếu hụt thể tích tuần hoàn trong viêm phúc mạc do phối hợp cả 3 yếu tố: mất vào khoang thứ ba, mất ra ngoài (nôn, sốt, thở nhanh) và không uống được.",
+        "Sai (Chưa đủ): Mất nước ra ngoài qua nôn ói, sốt cao vã mồ hôi chỉ là một phần nguyên nhân."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9 - Hội chứng viêm phúc mạc): Bệnh nhân viêm phúc mạc bị giảm thể tích tuần hoàn nặng do dịch thoát vào khoang phúc mạc và lòng ruột (khoang thứ ba), mất qua nôn ói/sốt và không thể bổ sung qua đường uống."
+    },
+    {
+      "id": 30,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 3 • Câu 32",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Dấu hiệu khi khám bệnh bệnh nhân viêm phúc mạc:",
+      "options": [
+        "Tất cả đúng",
+        "Nghe: âm ruột tăng",
+        "Nhìn: Bụng trướng bè và không tham gia hô hấp",
+        "Sờ: đề kháng hay phản ứng thành bụng"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Sai: Vì phương án B sai (trong viêm phúc mạc có liệt ruột cơ năng nên âm ruột giảm hoặc mất, không tăng).",
+        "Sai: Viêm phúc mạc gây liệt ruột làm nhu động ruột giảm hoặc mất hoàn toàn (bụng im lặng).",
+        "Sai: Bụng trướng căng (không phải trướng bè như cổ trướng xơ gan) và kém/không tham gia nhịp thở.",
+        "Đúng: Sờ bụng phát hiện đề kháng thành bụng hoặc co cứng thành bụng là dấu hiệu thực thể có giá trị chẩn đoán cao nhất."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.4.1, tr. 78–79): Khi khám bệnh nhân viêm phúc mạc, sờ thấy đề kháng thành bụng hoặc co cứng thành bụng là dấu hiệu quyết định; nghe bụng thấy nhu động ruột giảm hoặc mất."
+    },
+    {
+      "id": 31,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 3 • Câu 33",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Bệnh nhân nữ, 50 tuổi, cách nhập viện 5 giờ bệnh nhân đi xe máy đụng xe máy ngược chiều té xuống đường, sau té bệnh nhân tỉnh tự về nhà, 4 giờ sau người nhà phát hiện bệnh nhân tiếp xúc chậm, đau bụng, vã mồ hôi, người nhà đưa vào nhập viện. Khám: mạch 110 lần/phút, huyết áp 90/60 mmHg, nhiệt độ 37°C, nhịp thở 24 lần/phút; bụng to, ấn đau nhiều 1/2 bụng trái. Cần làm gì tiếp theo:",
+      "options": [
+        "Truyền dịch chỉ định chụp CT scan có cản quang khẩn",
+        "Truyền dịch và theo dõi sát sinh hiệu",
+        "Truyền dịch và khám lại mỗi 1 giờ",
+        "Truyền dịch, xét nghiệm công thức máu và siêu âm có trọng điểm tại giường khẩn"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Sai: Bệnh nhân đang sốc mất máu (mạch 110, HA 90/60, tiếp xúc chậm), không được chuyển đi chụp CT vì dễ tử vong trên bàn chụp.",
+        "Sai: Chỉ truyền dịch theo dõi mà không tìm nguyên nhân chảy máu (nghi vỡ lách 2 thì) sẽ bỏ lỡ thời gian vàng phẫu thuật.",
+        "Sai: Bệnh nhân đã có biểu hiện sốc rõ ràng, không trì hoãn chờ khám lại mỗi 1 giờ.",
+        "Đúng: Vừa hồi sức tích cực (truyền dịch, lấy máu xét nghiệm/nhóm máu), vừa làm siêu âm FAST tại giường khẩn để xác định dịch ổ bụng."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 11, Mục 11.5.3 & 11.5.4, tr. 97–98): Với bệnh nhân chấn thương bụng kín nghi vỡ lách đang có huyết động không ổn định (sốc), siêu âm có trọng tâm tại giường (FAST) là phương tiện đầu tay nhanh nhất, không đưa bệnh nhân đi chụp CT."
+    },
+    {
+      "id": 32,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 3 • Câu 35",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Nguyên tắc điều trị chung của sốc chấn thương:",
+      "options": [
+        "Điều trị sớm toàn diện và kiên trì",
+        "Điều trị cấp cứu",
+        "Điều trị chuyên khoa sâu",
+        "Điều trị nhanh"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng: Nguyên tắc kinh điển trong điều trị sốc chấn thương là điều trị sớm, toàn diện và kiên trì ngay từ tuyến đầu.",
+        "Sai: Chưa bao quát đủ tính chất phối hợp đa phương thức và theo dõi liên tục.",
+        "Sai: Phải cấp cứu chống sốc ngay tại hiện trường và tuyến đầu trước khi chuyển tuyến chuyên khoa sâu.",
+        "Sai: Điều trị vội vàng không toàn diện hoặc ngừng hồi sức sớm sẽ khiến sốc tái phát và chuyển sang không hồi phục."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 5, Mục 5.4 - Điều trị sốc chấn thương, tr. 45): Nguyên tắc chung của điều trị sốc chấn thương là phải điều trị sớm, toàn diện và kiên trì."
+    },
+    {
+      "id": 33,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 3 • Câu 37",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Trong nhiễm trùng ngoại khoa, yếu tố nguy cơ của nhiễm trùng vết mổ là:",
+      "options": [
+        "Số lượng vi khuẩn > 10^5 gây nhiễm trùng vết mổ",
+        "Bệnh nhân đái tháo đường ít nguy cơ bị nhiễm trùng vết mổ",
+        "Chỉ đa sợi ít gây nhiễm trùng hơn chỉ đơn sợi",
+        "Tuổi càng trẻ càng dễ bị nhiễm trùng vết mổ"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng: Khi mật độ vi khuẩn vượt quá 10^5 vi khuẩn/gam mô (hoặc ml dịch), hàng rào miễn dịch tại chỗ bị phá vỡ gây nhiễm trùng vết mổ.",
+        "Sai: Bệnh nhân đái tháo đường có nguy cơ nhiễm trùng vết mổ rất cao do suy giảm miễn dịch và tưới máu kém.",
+        "Sai: Chỉ đa sợi (như silk, vicryl) có các khe kẽ dễ cho vi khuẩn ẩn náu nên dễ gây nhiễm trùng hơn chỉ đơn sợi.",
+        "Sai: Người lớn tuổi (suy giảm miễn dịch, nhiều bệnh nền) dễ bị nhiễm trùng vết mổ hơn người trẻ."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 2 - Nhiễm trùng ngoại khoa & Bài 3): Nhiễm trùng vết mổ xảy ra khi số lượng vi khuẩn tại vết mổ > 10^5 vi khuẩn/gam mô, đặc biệt ở người già, đái tháo đường hoặc dùng chỉ đa sợi."
+    },
+    {
+      "id": 34,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 4 • Câu 38",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Yếu tố chính góp phần tạo nên nguy cơ nhiễm khuẩn trong ngoại khoa:",
+      "options": [
+        "Urê máu",
+        "Sức đề kháng của bệnh nhân",
+        "Suy dinh dưỡng",
+        "Bệnh nhân và nhân viên bệnh viện"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai: Tăng urê máu chỉ là một yếu tố làm suy giảm miễn dịch thứ phát.",
+        "Đúng: Sức đề kháng của cơ thể bệnh nhân (cùng với độc lực và số lượng vi khuẩn) là yếu tố quyết định nguy cơ nhiễm khuẩn ngoại khoa.",
+        "Sai: Suy dinh dưỡng là yếu tố thuận lợi làm giảm sức đề kháng.",
+        "Sai: Bệnh nhân và nhân viên y tế là nguồn lây nhiễm khuẩn chéo, không phải yếu tố nội tại quyết định chính."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 2, Mục 2.2 - Các yếu tố nguy cơ của nhiễm trùng ngoại khoa): Sự hình thành nhiễm trùng phụ thuộc vào sự cân bằng giữa vi khuẩn (số lượng, độc lực) và sức đề kháng của bệnh nhân."
+    },
+    {
+      "id": 35,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 4 • Câu 39",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Hội chứng 3 giảm gồm các triệu chứng:",
+      "options": [
+        "Rung thanh giảm hoặc mất, gõ vang, rì rào phế nang giảm hoặc mất",
+        "Rung thanh giảm hoặc mất, gõ đục, rì rào phế nang giảm hoặc mất",
+        "Rung thanh tăng, gõ đục, rì rào phế nang giảm hoặc mất",
+        "Rung thanh tăng, gõ vang, rì rào phế nang giảm hoặc mất"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai: Gõ vang là triệu chứng của tràn khí màng phổi (Tam chứng Galliard).",
+        "Đúng: Khi có dịch hoặc máu trong khoang màng phổi sẽ làm giảm dẫn truyền âm thanh và rung động tạo nên Hội chứng 3 giảm.",
+        "Sai: Rung thanh tăng gặp trong hội chứng đông đặc phổi (viêm phổi thùy).",
+        "Sai: Cả rung thanh tăng và gõ vang đều không có trong hội chứng 3 giảm."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 17, tr. 153): Hội chứng 3 giảm gặp trong tràn máu/tràn dịch màng phổi, gồm: sờ rung thanh giảm hoặc mất, gõ đục vùng thấp, nghe rì rào phế nang giảm hoặc mất."
+    },
+    {
+      "id": 36,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 4 • Câu 40",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Bệnh nhân bị thông động tĩnh mạch, khám lâm sàng có triệu chứng, NGOẠI TRỪ:",
+      "options": [
+        "Sờ có rung miu",
+        "Nhìn thấy khối phồng đập",
+        "Nghe có âm thổi liên tục",
+        "Tim đập nhanh"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai (Có trong thông Đ-TM): Máu chảy xoáy liên tục qua lỗ thông tạo cảm giác rung miu liên tục ngay trên vùng tổn thương.",
+        "Đúng (Câu cần chọn): Nhìn thấy khối phồng đập và giãn nở theo nhịp tim là dấu hiệu của phình động mạch, không phải thông động tĩnh mạch.",
+        "Sai (Có trong thông Đ-TM): Nghe thấy âm thổi liên tục mạnh lên ở thì tâm thu là dấu hiệu kinh điển.",
+        "Sai (Có trong thông Đ-TM): Máu chảy tắt làm giảm sức cản ngoại biên khiến tim đập nhanh (sẽ chậm lại khi làm dấu Branham)."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 18, Mục 18.1.2.2, tr. 163): Thông động tĩnh mạch có sờ rung miu, nghe âm thổi liên tục và tim đập nhanh; khối phồng đập và giãn nở theo nhịp tim là dấu hiệu của phồng động mạch."
+    },
+    {
+      "id": 37,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 4 • Câu 42",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Nguyên nhân gây tắc ruột non từ ngoài thành ruột:",
+      "options": [
+        "Lồng hồi – hồi tràng",
+        "Ung thư ruột non",
+        "Thoát vị: bẹn, đùi, rốn",
+        "Sỏi mật"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Sai: Lồng ruột là tổn thương do đoạn ruột chui vào lòng đoạn ruột kế cận.",
+        "Sai: Ung thư ruột non phát sinh từ lớp niêm mạc/thành ruột làm bít hẹp lòng ruột (nguyên nhân tại thành ruột).",
+        "Đúng: Các lỗ thoát vị (bẹn, đùi, rốn) nghẹt siết chặt quai ruột từ bên ngoài là nguyên nhân điển hình ngoài thành ruột.",
+        "Sai: Sỏi mật lớn rơi xuống ruột non gây bít tắc từ bên trong lòng ruột."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 10, Mục 10.4.2, tr. 88): Thoát vị bẹn, thoát vị đùi, thoát vị rốn nghẹt là những nguyên nhân thường gặp gây tắc ruột non dạng thắt từ bên ngoài thành ruột."
+    },
+    {
+      "id": 38,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 4 • Câu 43",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Tư thế thường gặp của bệnh nhân viêm phúc mạc:",
+      "options": [
+        "Nằm yên, hai chân co",
+        "Cò súng",
+        "Nằm ngửa, ưỡn cong người, hai chân duỗi thẳng",
+        "Lăn lộn, chổng mông"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng: Bệnh nhân nằm bất động và co hai chân để làm chùng cơ thành bụng, giảm sức căng lên lá phúc mạc bị viêm.",
+        "Sai: Tư thế cò súng (nằm nghiêng, đầu ngửa, chân co sát bụng) là tư thế kinh điển của hội chứng màng não.",
+        "Sai: Ưỡn cong người, duỗi thẳng chân làm căng cứng thành bụng khiến đau tăng dữ dội hơn.",
+        "Sai: Lăn lộn, chổng mông giảm đau gặp trong cơn đau quặn do sỏi mật, giun chui ống mật hoặc cơn đau quặn thận."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 9, Mục 9.4.1.1): Trong viêm phúc mạc, đau tăng lên khi cử động hoặc ho nên bệnh nhân thường nằm yên một chỗ, hai chân co lại cho đỡ căng thành bụng."
+    },
+    {
+      "id": 39,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 4 • Câu 44",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Nghiệm pháp chặn lỗ bẹn sâu, NGOẠI TRỪ:",
+      "options": [
+        "Khối thoát vị không xuất hiện là thoát vị bẹn gián tiếp.",
+        "Khối thoát vị xuất hiện là thoát vị bẹn trực tiếp",
+        "Khối thoát vị không xuất hiện là thoát vị bẹn trực tiếp",
+        "Dùng đầu ngón tay trỏ chặn lỗ bẹn sâu và yêu cầu bệnh nhân ho hoặc rặn hoặc đứng lên"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Sai (Đúng với nghiệm pháp): Chặn lỗ bẹn sâu sẽ ngăn tạng chui qua ống bẹn nên thoát vị bẹn gián tiếp không xuất hiện.",
+        "Sai (Đúng với nghiệm pháp): Thoát vị bẹn trực tiếp đi qua hố bẹn trong (không qua lỗ bẹn sâu) nên vẫn phồng ra khi ho.",
+        "Đúng (Câu cần chọn): Nếu khối thoát vị không xuất hiện khi chặn lỗ bẹn sâu thì đó là thoát vị bẹn gián tiếp, không phải trực tiếp.",
+        "Sai (Đúng kỹ thuật): Dùng đầu ngón trỏ chặn điểm giữa nếp bẹn (trên dây chằng bẹn 1,5–2 cm) và bảo bệnh nhân ho/rặn."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 8, Câu 1 lượng giá, tr. 73): Khi chặn lỗ bẹn sâu, nếu khối thoát vị không xuất hiện là thoát vị bẹn gián tiếp; nếu khối thoát vị vẫn xuất hiện là thoát vị bẹn trực tiếp."
+    },
+    {
+      "id": 40,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 4 • Câu 45",
+      "isTrap": true,
+      "errataNote": "Lưu ý đề gốc ra sai kiến thức so với giáo trình: Sách ghi 'kẹp ngang động mạch chủ' (đặc biệt phía trên động mạch thân tạng/động mạch thận) là yếu tố nguy cơ; nhưng đáp án chuẩn của bộ đề là B (vì kẹp dưới động mạch thận ít gây thiếu máu thận trực tiếp hơn kẹp trên động mạch thận).",
+      "question": "Nguy cơ rối loạn chức năng thận sau mổ, NGOẠI TRỪ:",
+      "options": [
+        "Các thuốc độc cho thận như aminoglycosides",
+        "Kẹp động mạch chủ bụng dưới động mạch thận",
+        "Tăng creatinin và BUN trước mổ",
+        "Suy tim sung huyết"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai (Là yếu tố nguy cơ): Thuốc kháng sinh nhóm aminoglycosides, NSAIDs và thuốc cản quang gây độc trực tiếp ống thận.",
+        "Đúng (Câu cần chọn): Suy thận cấp xảy ra cao khi phẫu thuật phình ĐMC bụng phía trên động mạch thân tạng/động mạch thận; kẹp dưới động mạch thận không cắt trực tiếp dòng máu nuôi thận.",
+        "Sai (Là yếu tố nguy cơ): Tăng BUN và creatinin trước mổ cho thấy chức năng thận đã suy giảm sẵn.",
+        "Sai (Là yếu tố nguy cơ): Suy tim sung huyết làm giảm cung lượng tim và giảm tưới máu thận chu phẫu."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 4, Mục 4.1.2.4, tr. 32–33): Các yếu tố thúc đẩy suy thận cấp sau mổ gồm tăng BUN và creatinin trước mổ, suy tim sung huyết, tuổi cao, tụt huyết áp, kẹp ngang động mạch chủ (trên động mạch thận) và thuốc độc thận như aminoglycosides."
+    },
+    {
+      "id": 41,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 4 • Câu 46",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Dấu hiệu Kehr dựa trên nguyên lý của kiểu đau bụng:",
+      "options": [
+        "Đau tạng",
+        "Đau quy chiếu",
+        "Cả 3 đều sai",
+        "Đau thành"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai: Đau tạng có tính chất mơ hồ, âm ỉ ở đường giữa (thượng vị, quanh rốn, hạ vị) do căng giãn tạng rỗng.",
+        "Đúng: Dấu hiệu Kehr là đau quy chiếu (kích thích thần kinh hoành C3–C5 ở cơ hoành nhưng não bộ cảm nhận đau ở vùng da vai trái cùng đốt tủy).",
+        "Sai: Vì đáp án B chính xác về mặt sinh lý thần kinh.",
+        "Sai: Đau thành (đau bản thể) khu trú rõ nét ngay tại vùng phúc mạc thành bị kích thích."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 11, tr. 95 & Bài 14): Máu tụ dưới vòm hoành trái kích thích dây thần kinh hoành (xuất phát từ rễ cổ C3–C5) gây đau quy chiếu lên vùng vai trái."
+    },
+    {
+      "id": 42,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 4 • Câu 47",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Áp lực khoang màng phổi thì hít vào:",
+      "options": [
+        "-6 đến -15 cmH2O",
+        "-2 đến -5 cmH2O",
+        "-30 đến -60 cmH2O",
+        "-8 đến -10 cmH2O"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Sai: Mức -15 cmH2O chỉ đạt được khi hít vào gắng sức tối đa.",
+        "Sai: Khoảng -2 đến -5 cmH2O là áp lực âm trong khoang màng phổi ở thì thở ra bình thường.",
+        "Sai: Đây là mức áp lực âm rất mạnh chỉ tạo ra khi hít vào gắng sức chống lại đường thở bị tắc nghẽn.",
+        "Đúng: Ở thì hít vào bình thường, lồng ngực giãn rộng làm áp lực khoang màng phổi âm hơn, đạt mức -8 đến -10 cmH2O (hoặc -6 đến -10 cmH2O)."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 17, Mục 17.1 - Sơ lược sinh lý hô hấp, tr. 151): Khi hít vào bình thường áp lực khoang màng phổi xuống khoảng -8 đến -10 cmH2O; khi thở ra bình thường khoảng -2 đến -5 cmH2O."
+    },
+    {
+      "id": 43,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 4 • Câu 48",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Dấu hiệu chèn ép tim cấp trên siêu âm tim là:",
+      "options": [
+        "Dấu đè sụp thất phải",
+        "Giảm động thành sau thất trái",
+        "Tràn dịch màng tim lượng nhiều",
+        "Cơ tim co bóp không đồng bộ"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng: [Ngoài giáo trình] Áp lực dịch/máu trong khoang màng ngoài tim vượt quá áp lực buồng tim phải làm thành tự do thất phải bị đè sụp ở thì tâm trương.",
+        "Sai: [Ngoài giáo trình] Giảm động thành thất trái là dấu hiệu của thiếu máu cục bộ hoặc nhồi máu cơ tim.",
+        "Sai: Tràn dịch màng tim lượng nhiều mạn tính (tiến triển chậm) có thể không gây chèn ép tim nếu màng ngoài tim kịp giãn nở.",
+        "Sai: [Ngoài giáo trình] Co bóp không đồng bộ gặp trong rối loạn dẫn truyền nội thất (block nhánh) hoặc thiếu máu cơ tim."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 17, tr. 154): Vỡ tim hoặc vết thương tim gây tràn máu xoang màng tim cấp tính; trên siêu âm tim cấp cứu, dấu hiệu đặc trưng nhất của chèn ép tim cấp là đè sụp nhĩ phải cuối tâm trương và đè sụp thất phải đầu tâm trương."
+    },
+    {
+      "id": 44,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 4 • Câu 49",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Thăm trực tràng sờ được polyp trực tràng đánh giá kích thước polyp dựa vào gì:",
+      "options": [
+        "Đầu polyp",
+        "Cuống polyp",
+        "Cổ polyp",
+        "Tất cả các ý trên"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng: Đầu polyp là phần khối u nhô vào lòng trực tràng, quyết định kích thước thực tế của polyp khi thăm khám.",
+        "Sai: Cuống polyp là phần nối giữa đầu polyp và niêm mạc trực tràng, phản ánh độ di động chứ không phải kích thước khối.",
+        "Sai: Cổ polyp là vùng chuyển tiếp hẹp giữa đầu và cuống polyp.",
+        "Sai: Kích thước của polyp được đo dựa trên đường kính của phần đầu polyp."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 7, Mục 7.3.3.1, tr. 64): Khi sờ polyp trực tràng, bác sĩ dựa vào phần đầu polyp để ước lượng kích thước, mật độ và tính chất bề mặt."
+    },
+    {
+      "id": 45,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 4 • Câu 50",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Dấu hiệu von Wahl còn có tên khác là:",
+      "options": [
+        "Quai ruột im lìm",
+        "Dấu quai ruột nổi",
+        "Cả 3 đều sai",
+        "Dấu hiệu rắn bò"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai: Thuật ngữ trong sách là 'quai ruột nổi nằm im', không gọi là 'quai ruột im lìm'.",
+        "Đúng: Dấu hiệu von Wahl chính là dấu hiệu quai ruột nổi căng chướng, nằm im lìm trên thành bụng (gặp trong tắc ruột thắt nghẹt/xoắn ruột).",
+        "Sai: Vì dấu hiệu von Wahl đồng nghĩa với dấu hiệu quai ruột nổi.",
+        "Sai: Dấu hiệu rắn bò là các quai ruột nổi di chuyển từng lúc như rắn bò (đặc hiệu cho tắc ruột cơ học do bít)."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 6, Mục 6.4.1.4 - Quai ruột nổi, dấu hiệu rắn bò, dấu hiệu von Wahl, tr. 53): Quai ruột nổi là triệu chứng nhìn thấy trên thành bụng những quai ruột nổi rõ, nằm im (dấu hiệu von Wahl)."
+    },
+    {
+      "id": 46,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 5 • Câu 51",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Tam chứng Galliard gồm các triệu chứng:",
+      "options": [
+        "Rung thanh tăng, gõ vang, rì rào phế nang giảm hoặc mất",
+        "Rung thanh tăng, gõ đục, rì rào phế nang giảm hoặc mất",
+        "Rung thanh giảm hoặc mất, gõ đục, rì rào phế nang giảm hoặc mất",
+        "Rung thanh giảm hoặc mất, gõ vang, rì rào phế nang giảm hoặc mất"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Sai: Khí trong khoang màng phổi cách ly nhu mô phổi với thành ngực nên rung thanh phải giảm hoặc mất, không tăng.",
+        "Sai: Cả rung thanh tăng và gõ đục đều sai với tràn khí màng phổi.",
+        "Sai: Đây là Hội chứng 3 giảm của tràn dịch/tràn máu màng phổi (gõ đục).",
+        "Đúng: Tràn khí màng phổi có lớp khí dưới thành ngực làm gõ vang, đồng thời cản trở truyền rung động và âm thở làm rung thanh và rì rào phế nang giảm/mất."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 17, tr. 149): Tam chứng Galliard gồm 3 dấu hiệu: rung thanh giảm hoặc mất, gõ vang và rì rào phế nang (phế âm) giảm hoặc mất."
+    },
+    {
+      "id": 47,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 5 • Câu 52",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Khi nói đến bệnh lý van tim liên quan đến biến chứng tim mạch chu phẫu, NGOẠI TRỪ:",
+      "options": [
+        "Hẹp van động mạch chủ làm tăng nguy cơ suy tim sung huyết lên 10 lần",
+        "Nên dùng kháng sinh dự phòng cho các thủ thuật ở răng miệng",
+        "Bệnh nhân khó thở khi gắng sức, thở nông, đau ngực, ngất hay âm thổi tâm thu không đặc hiệu nên được đánh giá kỹ lưỡng trước mổ chương trình",
+        "Nên dùng kháng sinh dự phòng cho mọi phẫu thuật có khả năng đưa vi trùng vào máu"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng (Câu cần chọn): Sách ghi rõ hẹp van động mạch chủ làm tăng nguy cơ suy tim sung huyết lên '14 lần', không phải 10 lần.",
+        "Sai (Đúng với sách): Bệnh nhân có bệnh lý van tim cần dùng kháng sinh dự phòng trước bất kỳ thủ thuật nào ở răng miệng.",
+        "Sai (Đúng với sách): Các triệu chứng này gợi ý hẹp van động mạch chủ nặng nên bắt buộc đánh giá kỹ trước mổ chương trình.",
+        "Sai (Đúng với sách): Cần dùng kháng sinh dự phòng trước mọi phẫu thuật có khả năng đưa vi khuẩn vào máu để ngừa viêm nội tâm mạc nhiễm khuẩn."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 4, Mục 4.1.2.1 - Bệnh lý van tim, tr. 29): Hẹp van động mạch chủ làm tăng nguy cơ suy tim sung huyết lên 14 lần (đề gài bẫy sửa thành 10 lần)."
+    },
+    {
+      "id": 48,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 5 • Câu 53",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Dấu hiệu/triệu chứng thường được dùng để phân biệt tắc ruột cơ năng và tắc ruột cơ học:",
+      "options": [
+        "Dấu quai ruột nổi",
+        "Dấu hiệu rắn bò",
+        "Bí trung đại tiện",
+        "Nôn ói"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai: Sách ghi rõ quai ruột nổi gặp trong cả tắc ruột cơ năng lẫn tắc ruột cơ học.",
+        "Đúng: Dấu hiệu rắn bò là do quai ruột tăng co bóp mạnh để vượt qua chỗ tắc; có dấu hiệu rắn bò chắc chắn là tắc ruột cơ học.",
+        "Sai: Bí trung đại tiện xuất hiện ở cả hai thể tắc ruột cơ năng (liệt ruột) và cơ học.",
+        "Sai: Nôn ói gặp trong cả liệt ruột cơ năng lẫn tắc ruột cơ học."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 6, Mục 6.4.1.4, tr. 53): Quai ruột nổi gặp ở cả tắc ruột cơ năng lẫn cơ học, nhưng dấu hiệu rắn bò đặc hiệu trong tắc ruột cơ học (có dấu hiệu rắn bò chắc chắn là tắc ruột cơ học)."
+    },
+    {
+      "id": 49,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 5 • Câu 54",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Tam chứng Beck trong hội chứng chèn ép tim cấp gồm các triệu chứng gì:",
+      "options": [
+        "Rung thanh giảm, đau ngực trái, huyết áp giảm",
+        "Huyết áp giảm, tĩnh mạch cổ nổi, tiếng tim xa xăm",
+        "Rung thanh giảm, tĩnh mạch cổ nổi, đau ngực trái",
+        "Đau ngực trái, huyết áp giảm, tiếng tim xa xăm"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai: Rung thanh giảm là triệu chứng của tổn thương khoang màng phổi, không thuộc tam chứng Beck.",
+        "Đúng: Tam chứng Beck kinh điển gồm tụt huyết áp động mạch, tĩnh mạch cổ nổi (tăng áp lực tĩnh mạch trung tâm) và tiếng tim mờ xa xăm.",
+        "Sai: Thiếu dấu hiệu tụt huyết áp và tiếng tim xa xăm.",
+        "Sai: Thiếu dấu hiệu tĩnh mạch cổ nổi; đau ngực trái là triệu chứng cơ năng không nằm trong tam chứng này."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 17, tr. 154) & kiến thức kinh điển về chèn ép tim cấp: Tam chứng Beck gồm 3 dấu hiệu thực thể là huyết áp giảm, tĩnh mạch cổ nổi và tiếng tim mờ xa xăm."
+    },
+    {
+      "id": 50,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 5 • Câu 55",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Phân chia vùng bụng trong khám bụng nhằm mục đích:",
+      "options": [
+        "Là cơ sở khoa học trong thống nhất thuật ngữ lâm sàng.",
+        "Giúp cho việc phát hiện thương tổn tương ứng bên dưới vùng khám và từ đó gợi ý chẩn đoán",
+        "Giúp cho việc trao đổi thông tin được thuận tiện hơn.",
+        "Tất cả đều đúng"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Sai (Chưa đủ): Thống nhất thuật ngữ giải phẫu - lâm sàng chỉ là một trong các mục đích.",
+        "Sai (Chưa đủ): Định vị tạng tổn thương bên dưới thành bụng chỉ là một phần ý nghĩa.",
+        "Sai (Chưa đủ): Thuận tiện trong hội chẩn và ghi chép hồ sơ bệnh án là hệ quả đi kèm.",
+        "Đúng: Phân khu thành bụng trước (4 khu hoặc 9 khu) đáp ứng đầy đủ cả 3 mục đích trên."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 6, Mục 6.1 - Phân khu thành bụng trước): Việc phân chia thành bụng thành 4 vùng hoặc 9 vùng giúp thống nhất thuật ngữ lâm sàng, thuận tiện trao đổi thông tin và định hướng cơ quan tổn thương bên dưới."
+    },
+    {
+      "id": 51,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 5 • Câu 56",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Yếu tố nguy cơ tim mạch cao bao gồm, NGOẠI TRỪ:",
+      "options": [
+        "Dãn tĩnh mạch chi dưới",
+        "Tiền sử bệnh lý mạch máu não",
+        "Thiếu máu cục bộ cơ tim",
+        "Suy tim"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Đúng (Câu cần chọn): Dãn tĩnh mạch chi dưới là bệnh lý hệ tĩnh mạch nông ngoại biên, không phải yếu tố nguy cơ biến chứng tim mạch nặng chu phẫu.",
+        "Sai (Là yếu tố nguy cơ): Tiền sử tai biến mạch máu não/đột quỵ nằm trong nhóm nguy cơ tim mạch chu phẫu.",
+        "Sai (Là yếu tố nguy cơ): Thiếu máu cục bộ cơ tim (đau thắt ngực, nhồi máu cơ tim) là yếu tố nguy cơ tim mạch hàng đầu.",
+        "Sai (Là yếu tố nguy cơ): Suy tim sung huyết là yếu tố tiên lượng biến chứng tim mạch chu phẫu rất nặng."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 4, Mục 4.1.2.1 - Đánh giá nguy cơ tim mạch chu phẫu, tr. 28–29): Các yếu tố nguy cơ tim mạch gồm bệnh mạch vành/thiếu máu cơ tim, suy tim sung huyết, đái tháo đường, suy thận và tiền sử bệnh mạch máu não."
+    },
+    {
+      "id": 52,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 5 • Câu 57",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Thăm túi cùng âm đạo đau, rút găng có máu có thể nghĩ đến bệnh cảnh:",
+      "options": [
+        "Áp-xe phần phụ",
+        "Thai ngoài tử cung vỡ",
+        "U xơ tử cung dưới thanh mạc",
+        "Viêm phần phụ"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai: Áp-xe phần phụ gây đau túi cùng bên, thường kèm sốt cao và khí hư/mủ hôi.",
+        "Đúng: Sách ghi nguyên văn 'Túi cùng âm đạo đau, có khi phồng, rút tay có máu theo găng là triệu chứng của thai ngoài tử cung vỡ'.",
+        "Sai: U xơ tử cung dưới thanh mạc sờ thấy khối chắc ở thân tử cung, không gây chảy máu qua âm đạo hay đau chói túi cùng.",
+        "Sai: Viêm phần phụ thăm khám thấy túi cùng hai bên đau kèm theo nhiều khí hư hôi."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 6, Mục 6.4.5 - Thăm trực tràng hay âm đạo, tr. 56): Túi cùng âm đạo đau, có khi phồng, rút tay có máu theo găng là triệu chứng điển hình của thai ngoài tử cung vỡ."
+    },
+    {
+      "id": 53,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 5 • Câu 58",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Vi khuẩn chính gây nên nhiễm khuẩn chéo trong ngoại khoa là:",
+      "options": [
+        "Escherichia coli",
+        "Proteus",
+        "Pneumonia",
+        "Staphylococcus aureus"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Sai: Escherichia coli là tác nhân hàng đầu gây nhiễm trùng nội sinh từ đường tiêu hóa (viêm phúc mạc thủng tạng rỗng).",
+        "Sai: Proteus thường gặp trong nhiễm trùng đường tiết niệu hoặc nhiễm trùng vết thương phối hợp.",
+        "Sai: Phế cầu (Streptococcus pneumoniae) chủ yếu gây viêm phổi, viêm màng não.",
+        "Đúng: Tụ cầu vàng (Staphylococcus aureus) kháng thuốc phổ biến ở da, mũi họng bệnh nhân và nhân viên y tế, là tác nhân chính gây nhiễm khuẩn chéo bệnh viện."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 2 & Bài 3 - Vô khuẩn và tiệt khuẩn trong ngoại khoa): Staphylococcus aureus (tụ cầu vàng) là tác nhân chính gây nhiễm khuẩn vết mổ và nhiễm khuẩn chéo trong bệnh viện."
+    },
+    {
+      "id": 54,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 5 • Câu 59",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Đặc điểm của phương pháp chọc dịch ổ bụng, NGOẠI TRỪ:",
+      "options": [
+        "Có thể dương tính giả nếu chọc phải mạch máu lớn trong ổ bụng",
+        "Có thể bơm nước cất vào sau đó rút ra để làm rõ thêm chẩn đoán",
+        "Có thể chọc ở nhiều vị trí",
+        "Ở nam giới có thể chọc qua thành trước trực tràng"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai (Đúng với sách): Dương tính giả xảy ra khi chọc nhầm vào mạch máu hoặc vào lòng ống tiêu hóa.",
+        "Đúng (Câu cần chọn): Khi chọc rửa ổ bụng phải dùng nước muối sinh lý vô trùng (NaCl 0,9%), tuyệt đối không bơm nước cất (gây tan máu và tổn thương thanh mạc).",
+        "Sai (Đúng với sách): Nếu chọc một chỗ chưa thấy máu/dịch thì không vội kết luận âm tính mà phải chọc nhiều chỗ.",
+        "Sai (Đúng với sách): Ở nam giới muốn thăm dò túi cùng Douglas có thể chọc dò qua thành trước trực tràng (ở nữ chọc qua túi cùng sau âm đạo)."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 6, Mục 6.4.6, tr. 56–57 & Bài 11, tr. 99): Khi thực hiện chọc rửa ổ bụng chẩn đoán, dung dịch truyền vào xoang bụng là 500–1000 ml nước muối sinh lý vô trùng, không dùng nước cất."
+    },
+    {
+      "id": 55,
+      "category": "minmin",
+      "sourceLabel": "Đề 2 – Trạm 5 • Câu 60",
+      "isTrap": false,
+      "errataNote": null,
+      "question": "Đối với các trường hợp gãy xương vỡ tạng, xử trí ban đầu nào là rất quan trọng:",
+      "options": [
+        "Vận chuyển",
+        "Bất động",
+        "Garo",
+        "Cầm máu"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sai: Vận chuyển phải hết sức nhẹ nhàng nhưng chỉ thực hiện sau khi đã sơ cứu bất động và chống sốc ổn định.",
+        "Đúng: Bất động tốt ổ gãy xương giúp giảm đau dữ dội, ngăn ngừa sốc chấn thương và tránh đầu xương di lệch đâm rách thêm mạch máu, thần kinh.",
+        "Sai: Garo chỉ áp dụng hạn chế cho vết thương đứt động mạch lớn ở chi mà băng ép không cầm được máu.",
+        "Sai: Cầm máu áp dụng cho vết thương chảy máu ngoài; trong gãy xương vỡ tạng thì bất động là khâu sơ cứu quan trọng nhất."
+      ],
+      "mainExplanation": "Theo Giáo trình Ngoại cơ sở Tập 1 (Bài 5, Mục 5.4.1 - Sơ cứu chống sốc chấn thương, tr. 45): Bất động chi gãy tốt ngay tại tuyến đầu là biện pháp cực kỳ quan trọng để giảm đau, cầm máu ổ gãy và ngăn chặn sốc tiến triển."
+    }
+  ],
+  "mergedPairs": [
+    {
+      "targetId": 2,
+      "mergedFrom": "Trạm 1 Câu 2 & Trạm 2 Câu 18",
+      "summary": "Tiêu chuẩn chọc rửa ổ bụng dương tính (ngoại trừ Hồng cầu > 1.000.000/mm3; chuẩn là > 100.000/ml)."
+    },
+    {
+      "targetId": 4,
+      "mergedFrom": "Trạm 1 Câu 4 & Trạm 3 Câu 31",
+      "summary": "Vị trí chọc dò ổ bụng an toàn nhất tìm máu không đông là 1/4 bụng dưới bên trái."
+    },
+    {
+      "targetId": 8,
+      "mergedFrom": "Trạm 1 Câu 8, Trạm 4 Câu 30 & Trạm 4 Câu 33",
+      "summary": "Triệu chứng điển hình chắc chắn nhất của tràn khí màng phổi hở là tiếng phì phò nơi vết thương ngực."
+    },
+    {
+      "targetId": 10,
+      "mergedFrom": "Trạm 1 Câu 10 & Trạm 4 Câu 41",
+      "summary": "Biểu hiện lâm sàng tắc ruột cơ học: giai đoạn đầu bệnh nhân vẫn còn trung tiện được."
+    },
+    {
+      "targetId": 15,
+      "mergedFrom": "Trạm 2 Câu 15 & Trạm 3 Câu 36",
+      "summary": "Thao tác nhìn vùng bẹn đùi (ngoại trừ soi đèn — thuộc thao tác khám thực thể chuyên biệt)."
+    },
+    {
+      "targetId": 17,
+      "mergedFrom": "Trạm 2 Câu 17 & Trạm 3 Câu 34",
+      "summary": "Chọc dò/chọc rửa ổ bụng dương tính về đại thể trong chảy máu trong khi hút ra máu không đông."
+    }
+  ],
+  "goldenRules": [
+    {
+      "topic": "Chọc rửa ổ bụng dương tính (DPL)",
+      "value": "HC > 100.000/ml; BC > 500/ml; Amylase > 19 IU/L; Bilirubin > 0,01 mg/dl; ALP > 2 UI/L",
+      "note": "Dung dịch truyền rửa là 500–1000 ml NaCl 0,9% vô trùng (không dùng nước cất). Đại thể dương tính khi ra máu không đông (Tr. 99–100)."
+    },
+    {
+      "topic": "Khám bẹn - đùi phân biệt thoát vị",
+      "value": "Chặn lỗ bẹn sâu: không xuất hiện = Gián tiếp; xuất hiện = Trực tiếp",
+      "note": "Nghiệm pháp chạm ngón: chạm đầu ngón = Gián tiếp; chạm mặt lòng/cạnh ngón = Trực tiếp. Zieman: ngón trỏ = trực tiếp, giữa = gián tiếp, áp út = đùi (Tr. 71–73)."
+    },
+    {
+      "topic": "Hội chứng khoang màng phổi & Tim",
+      "value": "Galliard = Tràn khí; 3 giảm = Tràn dịch/máu; Beck = Chèn ép tim cấp",
+      "note": "Áp lực màng phổi hít vào bình thường: -8 đến -10 cmH2O (thở ra: -2 đến -5 cmH2O). Vết thương ngực hở điển hình bởi tiếng phì phò (Tr. 149–155)."
+    },
+    {
+      "topic": "Nguy cơ tim mạch & Thận chu phẫu",
+      "value": "Hẹp van ĐMC tăng nguy cơ suy tim 14 lần; Lọc máu trước mổ trong vòng 24 giờ",
+      "note": "Bẫy số hay gặp: đề sửa 14 lần thành 10 lần; 'Hầu hết' biến chứng suy thận do bệnh kèm sửa thành 'Tất cả' (Tr. 29, 32–33)."
+    },
+    {
+      "topic": "Dấu hiệu kinh điển ổ bụng",
+      "value": "Kehr = đau quy chiếu vai trái (TK hoành); von Wahl = quai ruột nổi nằm im",
+      "note": "Rắn bò = đặc hiệu tắc ruột cơ học. Thăm âm đạo đau túi cùng + máu dính găng = thai ngoài tử cung vỡ. Hct giảm rõ sau 4–6 giờ mất máu (Tr. 53–56, 95–96)."
+    }
+  ]
+}
